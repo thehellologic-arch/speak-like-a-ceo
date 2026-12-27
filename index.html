@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speak Like a CEO — Interactive Course, Book &amp; Community</title>
+  <meta name="description" content="Speak Like a CEO: Padhne Wali Nahi, Bolne Wali Book. Minimal interactive leadership speaking course with built-in script editor, camera recorder, YouTube Short embed, and community." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Ultra-Minimal Top Navigation -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <button id="menuBtn" class="icon-btn mobile-only" type="button" aria-label="Toggle chapter list">&#9776;</button>
+          <a href="#course" id="brandLink" class="brand">
+            <span class="brand-title">Speak Like a CEO</span>
+            <span class="brand-sub desktop-only">Action Course</span>
+          </a>
+        </div>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-tab active" data-view="course" id="tabCourse">Course</button>
+          <button type="button" class="nav-tab" data-view="book" id="tabBook">Book</button>
+          <button type="button" class="nav-tab" data-view="community" id="tabCommunity">Community</button>
+        </nav>
+
+        <div class="header-right">
+          <span id="progressPill" class="progress-text" title="Chapters completed">0/11 done</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Backdrop -->
+    <div id="sidebarBackdrop" class="backdrop hidden"></div>
+
+    <!-- Main Container -->
+    <div class="workspace">
+      <!-- Minimal Chapter Sidebar (used in Course & Book views) -->
+      <aside id="chapterSidebar" class="sidebar" aria-label="Chapters">
+        <div class="sidebar-top">
+          <span class="sidebar-label">Curriculum</span>
+          <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close chapters">&times;</button>
+        </div>
+        <div id="chapterList" class="chapter-list"></div>
+      </aside>
+
+      <!-- Active View Content -->
+      <main id="mainContent" class="main-content" tabindex="-1">
+        <!-- Rendered dynamically by js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimal Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/chapters-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/recorder.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
