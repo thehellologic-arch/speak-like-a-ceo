@@ -88,7 +88,7 @@
       const isActive = ch.id === st.activeChapterId;
       const isDone = ch.hasExercise && chState.completed;
 
-      let statusGlyph = String(ch.num <= 10 ? ch.num : "★");
+      let statusGlyph = ch.hasExercise ? String(ch.num) : "★";
       if (isDone) statusGlyph = "✓";
       else if (!unlocked) statusGlyph = "🔒";
 
@@ -540,7 +540,6 @@
             <button type="button" id="fontUp" class="btn btn-sm">A+</button>
           </div>
           <div class="btn-row">
-            <a href="book/Speak-Like-a-CEO.epub" download class="btn btn-sm">&#8595; Download EPUB</a>
             <button type="button" id="switchToCourseBtn" class="btn btn-primary btn-sm">Do Exercise in Course &rarr;</button>
           </div>
         </div>

@@ -2,7 +2,7 @@
 ### *Padhne Wali Nahi, Bolne Wali Book*
 
 > **No Gyaan. Only Action.**
-> *10 Chapters to Sound, Think, and Lead Like a CEO — Meetings se Boardroom tak.*
+> *12 Chapters to Sound, Think, and Lead Like a CEO — Meetings, KT Sessions se Boardroom tak.*
 
 ---
 
@@ -17,8 +17,10 @@
 * **Chapter 6:** Hard Feedback Kaise Dein *(Direct & Respectful — Without Breaking Trust)*
 * **Chapter 7:** Hard Decisions Kaise Lein & Communicate Karein *(Empathy + Conviction)*
 * **Chapter 8:** Presentation Ke Opening Notes Kaise Rakhein *(First 30 Seconds Hook)*
-* **Chapter 9:** Tough Questions, Pushback & "I Don't Know" Handle Karna *(Composure Under Fire)*
-* **Chapter 10:** Before vs. After — The Leader Operating System *(Proof of Growth & 30-Day Habit)*
+* **Chapter 9:** KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein *(Services, Requirements & What Worked/Failed)*
+* **Chapter 10:** Presenter Q&A Mastery — Known, Doubt, "I Don't Know" & Appreciating Questions *(Composure Under Fire)*
+* **Chapter 11:** Audience Perspective — Smart Questions, "Dumb" Questions & Follow-ups Like a CEO *(How to Ask & Stand Out)*
+* **Chapter 12:** Before vs. After — The CEO Operating System *(Proof of Growth & 30-Day Habit)*
 * **Bonus Appendix:** The 1-Page CEO Cheat Sheet *(Print & Stick Near Your Desk)*
 
 ---
@@ -1265,123 +1267,117 @@ Audience ko brain-map de do taaki unhe pata ho kitna time lagega aur kya milega:
 ---
 ---
 
-# CHAPTER 9: Tough Questions, Pushback & "I Don't Know" Handle Karna
-### *Under Pressure Shant Aur Sharp Kaise Rahein*
+# CHAPTER 9: KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein
+### *Services, Business Requirements & "Kya Kaam Kiya / Kya Nahi" Ko Impactful Banana*
 
 > [!CAUTION]
 > ### STOP! ACCOUNTABILITY GATE #9
-> **Second-last chapter!** Sirf ek step door ho finish line se.
-> **Check:** Kya **`SLAC - Ch8 - Presentation Opening HMP`** video khade hokar shoot aur upload ho gaya?
+> **Check karo:** Kya **`SLAC - Ch8 - Presentation Opening HMP`** video khade hokar shoot aur upload ho chuka hai?
 >
-> Agar nahi hua, toh ruk jao. Presentation ka opening hi nahi practice kiya, toh presentation ke baad aane wale tough questions kya handle karoge? **No video = No next chapter.**
+> Agar nahi hua, toh ruk jao. Jab tak tum pehle 30 seconds mein room capture karne ki practice nahi karoge, 45-minute ka KT session ya tech walkthrough sirf ek boring screen-share ban kar reh jayega.
 >
-> **5 minute do, Ch8 ka video upload karo, aur phir apni aakhri combat skill seekho.**
+> **5 minute do, Ch8 ka video complete karo, aur phir aage aao — aaj tum seekhoge ki complex tech, services aur business requirements ko itna crisp kaise samjhana hai ki seniors aur juniors dono impressed ho jayein.**
 
 ---
 
 ## 1. The Real Scene
 
-Tumhari presentation khatam hui. Bahut badiya gaya.
-Tabhi conference room ke kone se CFO ya ek senior VP ek sharp, thoda uncomfortable question daagta hai:
-*"Ye sab slides par acha lag raha hai, par agar ye Q3 mein fail ho gaya toh? Aur pichle saal ke similar experiment ka exact churn number kya tha?"*
+Office mein Friday 3 PM hai. Tumhe 12 logon ki team (jisme developers, QA, PM aur ek Engineering Manager hain) ko ek **KT (Knowledge Transfer) / Service Walkthrough** dena hai — ya explain karna hai ki **pichla project kaise build kiya, kaunsi business requirement solve hui, aur kya cheez fail hui thi.**
 
-**90% log yahan 3 mein se 1 trap mein gir jaate hain:**
-1. **The Panic / Defensive Trap:** *"Nahi sir fail nahi hoga, humne bahut mehnat ki hai, aap aise kyun bol rahe hain..."* (Lagta hai tum emotionally rattle ho gaye.)
-2. **The Fake-It / Bluff Trap:** Answer nahi pata, phir bhi 2 minute tak gol-gol ghumate rehna. (Seniors 5 second mein pakad lete hain ki tum bluff kar rahe ho — **instant trust killer!**)
-3. **The Freeze Trap:** *"Ummm... sir... sorry mujhe nahi pata... main dekh kar batata hoon..."* (Sharminda aur chhote lagte ho.)
+**90% Engineers / Professionals Kaise KT Dete Hain (The Code-Dump Trap):**
+Screen share on ki, seedha VS Code ya 40-box architecture diagram khola, aur bolna shuru kiya:
+*"Haan toh guys, ye humari OrderService hai, isme ye `OrderController.java` hai, phir ye Kafka topic `order.created.v2` par push karta hai, phir line 142 par humne retry lagaya hai... oh wait ye old repo hai... haan toh basically aise chalta hai..."*
 
-**Ab dekho Leader kaise handle karta hai:**
-*(2 second ka calm pause — smile/nod — zero panic):*
-*"That's a fair and important question. Isko do parts mein answer karta hoon. **First (Failure risk par):** Humne 2 safety gates rakhe hain — Day 15 par agar conversion 10% se kam raha, toh hum full rollout se pehle hi rollback kar sakte hain, so downside capped hai. **Second (Last year ke exact churn number par):** Mere paas abhi exact decimal figure saamne nahi hai aur main guess nahi karna chahta. Aaj shaam 4 baje tak main exact verified number aapko email kar dunga."*
+**Result:**
+* 5 minute ke andar 80% log mental checkout kar chuke hain.
+* Product Manager aur naye joiners ko **ghanta kuch samajh nahi aaya** ki ye service business ke liye *karti kya hai*.
+* End mein jab tum puchte ho *"Any questions?"* — **pin-drop silence.** Kyunki kisi ko itna bhi samajh nahi aaya ki woh sawaal puch sake!
 
-**Pure room mein pin-drop respect.** Answer na pata hote hue bhi tum **room ke sabse credible insaan** ban gaye!
+**Ab dekho CEO-Mindset Tech Leader Kaise KT / Walkthrough Deta Hai:**
+*"Team, aaj ke 20-minute KT ka clear goal hai: is session ke baad aap bina kisi ki help ke **OrderService ka end-to-end flow samajh sakoge aur production issue aane par 5 minute mein root cause pakad sakoge.** Hum 4 layers mein chalenge — **pehle 2 minute: Business Problem** (ye service kyun exist karti hai), **phir 8 minute: High-Level Flow** (3 boxes mein, code se pehle), **phir 5 minute: Kya Kaam Kiya aur Kya Fail Hua** (jo galtiyan humne ki taaki aap repeat na karo), aur **last 5 minute: Live Code/Demo + Q&A.** Beech mein koi bhi clarity doubt aaye toh turant pucho — deep-dive topics hum last 5 minute mein lenge. Chaliye start karte hain Business Problem se..."*
+
+**Difference dekha?** Tumne code nahi dikhaya — tumne **clarity aur mental model** diya.
 
 ---
 
 ## 2. Why It Matters
 
-Log tumhe tab judge nahi karte jab sab smooth chal raha ho.
-Log tumhe tab judge karte hain jab **pressure aata hai — jab koi pushback karta hai, cross-question karta hai, ya tumhe koi data nahi pata hota.**
+Corporate aur software engineering mein **tumhara career sirf kitna acha code/kaam karte ho usse grow nahi hota — isse grow hota hai ki tum complex cheez ko kitna simple samjha sakte ho.**
 
-Yaad rakho:
-* **"I don't know" bolna weakness nahi hai.**
-* **Bluff karna ya panic karna weakness hai.**
-* Jo insaan pressure mein apni heart-rate aur voice slow rakh sakta hai, duniya use automatically **Senior Leader** maanti hai.
+KT sessions, service walkthroughs, aur business requirement discussions mein 3 sabse badi galtiyan hoti hain:
+1. **Zoom-In First (Curse of Knowledge):** Tumhe service 6 mahine se pata hai, par audience ko 6 second hue hain. Seedha code ya edge cases par kood jaana audience ko instant lose kar deta hai.
+2. **Hiding What Didn't Work:** Log sirf success story sunate hain. Par asli seniority tab dikhti hai jab tum honestly batao: *"Humne Approach A try kiya tha, woh high load par fail hua kyunki X, isliye humne Approach B chuna."*
+3. **Zero Pulse Checks:** 30 minute lagataar bolte rehna bina check kiye ki audience saath chal rahi hai ya kho chuki hai.
 
 ---
 
-## 3. How To Do It — The "P.V.A.C." Under-Fire Formula
+## 3. How To Do It — The "B.F.T.W." Walkthrough Formula
 
-Jab bhi koi tough, skeptical, ya unexpected sawaal aaye — autopilot par ye **4 steps** chalao:
+Chahe tum **KT session** le rahe ho, **kisi microservice / program ko padha rahe ho**, **business requirement discuss kar rahe ho**, ya **project retrospective** present kar rahe ho — hamesha **Zoom-Out → Zoom-In** order mein ye **4 steps** chalao:
 
-1. **P — Pause (2 Seconds — Don't React, Respond):**
-   * Kabhi bhi 0.1 second mein defensive reply mat fire karo. 2 second ruko, saans lo, sawaal poora suno. Isse tum calm aur in-control lagte ho.
-2. **V — Validate (Neutralize the Tension):**
-   * Sawaal poochne wale ko enemy mat banao. Unka concern acknowledge karo:
-     * *"That's a valid concern."*
-     * *"I'm glad you asked that — ye risk humein zaroor dekhna chahiye."*
-3. **A — Answer (Crisp BLUF) OR Own the Unknown:**
-   * **Agar answer pata hai:** Seedha 2-sentence bottom line do (ramblings nahi!).
-   * **Agar answer nahi pata — Use the "CEO I Don't Know" Formula:**
-     > *"Mere paas abhi uska exact data nahi hai aur main guess nahi karna chahta. Main aaj shaam 5 PM tak verify karke aapko exact number bhej dunga."*
-4. **C — Check / Close the Loop:**
-   * *"Kya isse aapka main concern address hua?"* (Isse tum wapas conversation ka control apne haath mein le lete ho.)
-
-> **Hostile / Unfair Question Ko Reframe Karne Ki Trick:**
-> Agar koi aggressively bole: *"Ye project toh completely slow aur waste lag raha hai!"*
-> Tum unke negative words repeat mat karo! Calmly **reframe** karo:
-> *"Agar main sahi samajh raha hoon, toh aapka main concern **delivery speed aur ROI** hai — right? Chaliye seedha un dono numbers par aate hain."*
-> Tumne ek personal attack ko ek **logical business discussion** mein badal diya!
+1. **B — Business "Why" & Big Picture (Pehle 2 Minutes — Zero Jargon):**
+   * Service ya project **exist kyun karta hai?** Kaunsi real customer/business problem solve hoti hai?
+   * *Rule:* Ye part itna simple hona chahiye ki ek non-tech stakeholder bhi 60 seconds mein samajh jaye.
+2. **F — Core Flow First, Details Later (3-Box Mental Model):**
+   * Screen par code kholne se pehle **sirf 3–4 steps mein high-level flow** batao: *Input kya aata hai → Core logic kya karta hai → Output kahan jaata hai.*
+   * Uske baad hi code, APIs, ya database tables mein jao!
+3. **T — Trade-offs: Kya Kaam Kiya & Kya Fail Hua (Real Gold!):**
+   * Har KT / project walkthrough mein 2 minute is par do:
+     * *"Jo cheez super smooth chali: ..."*
+     * *"Jo cheez kaam nahi ki / jahan hum phanse: ... aur isse humne kya seekha."*
+   * Ye ek section tumhe average presenter se **Staff Engineer / Tech Lead / CEO-level thinker** bana deta hai.
+4. **W — Wrap-Up, Resources & Pulse Checks (Mid-Session + End):**
+   * Har 7–8 minute ke baad 1 **Pulse Check** karo: *"Yahan tak high-level flow clear hai, ya main is part ko ek example se dobara dikhaun?"*
+   * **Mid-Session Questions Rule:** Session ke start mein hi set kar do:
+     > *"Agar koi cheez samajh na aaye (clarity question), toh mujhe beech mein turant rok do. Agar koi deep architecture ya future-scope discussion hai, toh hum usse last 10 minutes ke Q&A mein park karenge taaki flow na toote."*
+   * End mein 3-bullet summary + docs/repo link share karo.
 
 ---
 
 ## 4. Cheat Sheet: Mat Bolo ❌ vs. Aise Bolo ✅
 
-| Tough Situation | Mat Bolo ❌ (Panic / Bluff) | Aise Bolo ✅ (P.V.A.C. Composure) |
+| KT / Walkthrough Moment | Mat Bolo ❌ (Code-Dump / Confusing) | Aise Bolo ✅ (B.F.T.W. Impactful) |
 | :--- | :--- | :--- |
-| Answer nahi pata | *"Ummm sorry mujhe yaad nahi aa raha, shayad 12% ya 20% tha..."* | *"Exact number abhi mere paas nahi hai aur main guess nahi karna chahta. Aaj 5 PM tak verified figure bhej dunga."* |
-| Aggressive pushback | *"Nahi aisa nahi hai! Aap galat samajh rahe ho!"* | *"I hear your concern on timeline. Do cheezein jo risk ko control karti hain, main share karta hoon..."* |
-| Sawaal samajh nahi aaya | *(Kuch bhi random bol dena)* | *"Just to make sure main exact cheez answer karun — kya aap Q2 cost par pooch rahe hain ya hiring timeline par?"* |
-| Off-topic tough question | *(10 minute usi mein ulajh jaana)* | *"Important point hai — kyunki iska answer deep data maangta hai, kya hum isko aaj 3 PM par 10-min 1:1 mein solve karein?"* |
-| Someone challenges your authority | *(Defensively justify karte rehna)* | *"Fair pushback. Yahan hamare paas 2 trade-offs hain — aao data ke basis par compare karte hain."* |
+| KT start karna | *"Haan toh screen dikh rahi hai? Ye repo hai, chalo `main.go` se dekhte hain..."* | *"Code kholne se pehle 90 seconds mein samajhte hain ye service business ke liye kya karti hai aur iske 3 main parts kya hain."* |
+| Business requirement explain | *"Client ne bola tha ye button chahiye aur ye 4 API fields add karni hain..."* | *"Business goal ye hai ki checkout drop-off 15% kam ho. Iske liye user flow mein 2 exact changes aayenge..."* |
+| Failure / hurdle batana | *"Woh purana approach bekaar tha, kaafi bugs aaye, chhodo ab naya dekho..."* | *"Pehle humne sync API try ki thi, par peak traffic par 4-second latency aayi — isliye hum async queue par shift hue. Ye trade-off yaad rakhna."* |
+| Mid-session deep question | *(15 minute usi ek edge case mein kho jaana, baaki agenda miss)* | *"Super sharp edge case hai — main isse board par park kar raha hoon, 5 minute mein core flow wrap karke seedha is par aate hain."* |
+| Understanding check | *"Sab samajh aa gaya na? Okay next..."* | *"Code mein jaane se pehle quick pause — is 3-step flow mein koi bhi step jo blurry lag raha ho?"* |
 
 ---
 
 ## 5. The Impact
 
-* Tumhe ab Q&A rounds ya leadership reviews se **darr nahi lagta** — balki tum unka wait karte ho, kyunki wahi tumhara shine karne ka moment hota hai.
-* Seniors ko dikhta hai ki tum **executive composure** rakhte ho — yaani tum bade clients aur boardrooms ko handle karne ke liye ready ho.
+* Tumhare KT sessions log **record karke naye joiners ko onboard** karne ke liye use karne lagte hain.
+* Business teams aur engineering teams dono ko lagta hai ki tum **dono duniya ki bhasha samajhte ho** — jo Tech Lead, Director, aur CTO/CEO banne ka sabse bada superpower hai.
 
 ---
 
 ## Action Arena — Chapter 9 (Page 1: Reflect & Script)
 
 ### Part A: Quick Reflection
-1. Mujhe apni job/field mein kis type ke tough question se sabse zyada darr lagta hai (budget, delay, failure risk, ya data gap)?
+1. Mera aisa kaun sa project, service, tool, ya business process hai jiske baare mein log mujhse aksar puchte hain (ya mujhe KT deni padti hai)?
    `___________________________________________________________________`
-2. Pressure aane par mera purana reflex kya tha? *(Defensive hona / Bluff karna / Freeze hona / Fast bolna)*
+2. Pichle KT ya walkthrough mein maine kya galti ki? *(Seedha details/code mein ghus gaya / Business "Why" skip kiya / Failures nahi bataye)*
    `___________________________________________________________________`
 
-### Part B: Worked Demo Script (P.V.A.C. + CEO "I Don't Know" — 50 Seconds)
-> **Tough Question (Asked to you):** *"Tumhara plan slow lag raha hai — aur competitor ke exact pricing ke comparison mein hum kahan stand karte hain?"*
+### Part B: Worked Demo Script (B.F.T.W. 60-Second Walkthrough Intro)
+> **Topic:** Payment Retry Service ka KT / Project Walkthrough.
 >
-> *(2-second calm pause, steady eyes)*
-> **V (Validate):** *"That's a very fair question — speed aur competitive pricing dono critical hain."*
-> **A1 (Answer Part 1 — Crisp):** *"Speed par: humne launch ko 2 phases mein break kiya hai, jisse core product sirf 3 weeks mein live ho jayega, full 3 months wait nahi karna padega."*
-> **A2 (CEO "I Don't Know" — Part 2):** *"Jahan tak competitor ke is month ke revised enterprise pricing ka sawaal hai — mere paas abhi unka verified latest sheet nahi hai aur main guess nahi karna chahta. Kal subah 11 AM tak main exact comparison table aapke inbox mein bhej dunga."*
-> **C (Check):** *"Kya phased launch se speed wala concern clear hua?"*
+> **B (Business Why):** *"Team, code kholne se pehle 60 seconds mein is service ka big picture dekhte hain. Hamare 8% UPI payments bank timeout ki wajah se fail ho jaate the — ye Payment Retry Service un failed orders ko automatically recover karti hai, jisse har mahine ₹25 lakh revenue bachta hai."*
+> **F (3-Box Core Flow):** *"High level par sirf 3 steps hain: Step 1 — Gateway failure event aata hai; Step 2 — Hamara Retry Worker smart 30-second gap par status verify karta hai; Step 3 — Order confirm ya safe refund trigger hota hai."*
+> **T (What Failed & Trade-off):** *"Ek important lesson: shuruat mein humne immediate 2-second retry rakha tha, jo fail hua kyunki bank server tab tak down rehta tha — isliye exponential backoff choose kiya."*
+> **W (Ground Rule for Questions):** *"Aaj agar kisi step mein clarity doubt aaye toh beech mein turant rokna; deep edge cases hum last 10 minute ke Q&A mein lenge. Chaliye Step 1 se start karte hain."*
 
-### Part C: Fill-in-the-Blanks P.V.A.C. Script (Apna Tough Q&A Banao)
-*Apni industry ka 1 real tough question upar likho:*
-**Question:** `___________________________________________________________`
+### Part C: Fill-in-the-Blanks B.F.T.W. Script (Apna KT / Walkthrough Banao)
+*Apni job ka koi bhi 1 project, service, feature, ya process chuno:*
 
-* *(2-second silent pause!)*
-* **V (Validate):** *"That's a fair and important question — `___________________________` zaroor clear hona chahiye."*
-* **A1 (What you know — Crisp):** *"Iska main answer ye hai: `___________________________________`."*
-* **A2 (Own one unknown like a CEO):** *"Aur jahan tak `___________________________` ke exact figure ka sawaal hai — abhi mere paas verified data saamne nahi hai aur main guess nahi karna chahta. Main `_______________` (exact day/time) tak aapko exact details bhej dunga."*
-* **C (Check):** *"Kya isse aapka main concern address hua?"*
+* **B (Business Why — Zero Jargon):** *"Details mein jaane se pehle big picture dekhte hain. Ye `_______________________` (service/project) isliye exist karta hai kyunki `___________________________________` (business problem)."*
+* **F (3-Step Core Flow):** *"High level par ye sirf 3 steps mein kaam karta hai: pehla `___________________`, doosra `___________________`, aur teesra `___________________`."*
+* **T (What Worked / What Failed):** *"Ek key lesson jo humne seekha: pehle humne `___________________` try kiya tha jo kaam nahi kiya kyunki `___________________` — isliye humne `___________________` final kiya."*
+* **W (Question Rule):** *"Beech mein koi clarity doubt aaye toh turant pucho; deep-dive topics hum end ke Q&A mein lenge."*
 
-### Part D: Apni Final 50-Second Tough Q&A Script Likho
+### Part D: Apni Final 60-Second KT Walkthrough Opening Script Likho
 `_______________________________________________________________________`
 `_______________________________________________________________________`
 `_______________________________________________________________________`
@@ -1393,57 +1389,378 @@ Jab bhi koi tough, skeptical, ya unexpected sawaal aaye — autopilot par ye **4
 ## Action Arena — Chapter 9 (Page 2: Shoot, Score & Apply)
 
 ### Today's Mandatory Video Challenge (`#SLAC-Ch09`)
-* **Task:** Video ke first 5 seconds mein pehle tough question padho (ya screen ke bahar se kisi ne poocha ho aisa act karo), phir **2-second calm pause** lo aur **P.V.A.C. response** 45–55 seconds mein deliver karo!
-* **Title on YouTube:** `SLAC - Ch9 - Tough Questions PVAC` (`Unlisted` mandatory | `Public` optional)
+* **Task:** Camera ko apni 10-member cross-functional team (tech + product + manager) maano aur apni **B.F.T.W. KT / Service Walkthrough Opening** 55–60 seconds mein deliver karo — **zero jargon, crystal-clear 3-step flow, aur 1 honest failure/trade-off ke saath!**
+* **Title on YouTube:** `SLAC - Ch9 - KT Walkthrough BFTW` (`Unlisted` mandatory | `Public` optional)
 
 ### Action Checklist
-* [ ] Script mein Validation + Crisp Answer + CEO "I Don't Know" + Check include kiya
-* [ ] Video record kiya *(Max 3 takes — check your face during the 2-second pause: zero panic!)*
-* [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
-* [ ] Video dekha aur neeche scorecard bhara
+* [ ] Business "Why" ko non-tech simple language mein likha
+* [ ] High-level 3-step flow + 1 honest "what didn't work" trade-off include kiya
+* [ ] Video record kiya *(Max 3 takes — calm teacher/leader energy)*
+* [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
 
 ### Objective 4-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
-| 1 | Kya maine jawab dene se pehle **2-second ka calm pause** liya? | `[ ] Yes  [ ] No` |
-| 2 | Kya maine bina defensive hue sawaal ko **validate** kiya? | `[ ] Yes  [ ] No` |
-| 3 | Kya maine **"I don't know" + exact follow-up time** bina apology/sharam ke bola? | `[ ] Yes  [ ] No` |
-| 4 | Kya meri voice steady thi (fast ya defensive nahi hui)? | `[ ] Yes  [ ] No` |
+| 1 | Kya maine details/code se pehle **Business "Why"** simple words mein samjhaya? | `[ ] Yes  [ ] No` |
+| 2 | Kya maine poora flow **3–4 clear steps** mein break kiya (bina jargon dump ke)? | `[ ] Yes  [ ] No` |
+| 3 | Kya maine ek honest **"kya kaam nahi kiya / trade-off"** share kiya? | `[ ] Yes  [ ] No` |
+| 4 | Kya maine questions ke liye clear **ground rule** set kiya? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
 
 ### 48-Hour Real-World Micro-Mission
-* [ ] Agle 48 ghante mein jab bhi koi sawaal puche jiska exact jawab tumhe 100% na pata ho — **bluff mat karo, panic mat karo.** Seedha bolo: *"Main guess nahi karna chahta — [exact time] tak verify karke bhejta hoon."*
+* [ ] Agle 48 ghante mein jab bhi kisi teammate ko koi code, service, doc, ya requirement explain karo — **screen share karne se pehle 30 seconds mein uska Business "Why" aur 3-Step Flow** muh se batao!
 
-> **Website Bridge:** Scan QR → `speaklikeaceo.app/ch09` — Apna Tough Q&A video post karo aur dekho community ke logon ne sabse tough questions kaise handle kiye!
+> **Website Bridge:** Apna KT Walkthrough video Community tab mein share karo aur dekho non-tech peers ko bhi tumhara explanation samajh aaya ya nahi!
 
 ---
 ---
 
-# CHAPTER 10: Before vs. After — The Leader Operating System
+# CHAPTER 10: Presenter Q&A Mastery — Known, Doubt, "I Don't Know" & Appreciating Questions
+### *Presentation Ke Dauraan Har Type Ke Sawaal Ko CEO Composure Se Handle Karna*
+
+> [!CAUTION]
+> ### STOP! ACCOUNTABILITY GATE #10
+> **Ruk jao!** Kya tumhara **`SLAC - Ch9 - KT Walkthrough BFTW`** video record aur upload ho chuka hai?
+>
+> Agar nahi hua, toh yaad rakho — sirf slides ya notes padhne se Q&A ka confidence nahi aata. Pehle Chapter 9 ka walkthrough video shoot karo, scorecard tick karo, aur phir Presenter Q&A Mastery unlock karo!
+
+---
+
+## 1. The Real Scene
+
+Tumhara KT session ya leadership presentation khatam hua. Ab Q&A open hai — aur 3 alag-alag sawaal aate hain:
+1. Ek teammate ek **basic/known question** puchta hai jo tumhe 100% pata hai.
+2. Ek senior architect ek **partial-doubt question** puchta hai jisme tumhe 70% pata hai par 30% par slight doubt hai.
+3. Ek VP ya CFO ek **hard/unknown question** daagta hai: *"Pichle saal ke similar rollout ka exact failure rate kya tha, aur agar Q3 mein ye fail hua toh backup kya hai?"*
+
+**90% Presenters Yahan 4 Galtiyan Karte Hain:**
+1. **Known Answer Par Ramble Karna:** Jawab pata hone ki khushi mein 4 minute ka lecture de dena — sawaal poochne wala khud bore ho gaya!
+2. **Partial Doubt Mein Bluff Karna:** 70% pata tha, baaki 30% par *"Haan haan shayad ho jayega"* bol kar guess maar diya — aur baad mein pakde gaye (**instant trust killer!**).
+3. **Unknown Answer Par Panic / Freeze:** *"Ummm sorry mujhe nahi pata..."* bol kar chhote pad jaana.
+4. **Fake "Good Question" Loop:** Har sawaal par robotic *"Good question"* bolna ya basic sawaal par halka sa irritated face banana — jisse audience aage sawaal puchna hi band kar deti hai!
+
+**Ab dekho CEO-Level Presenter Kaise Handle Karta Hai:**
+*(2 second ka calm pause — genuine eye contact & nod)*:
+*"Vikram, **thank you for bringing up the rollback edge case** — bahut teams launch plan banati hain par failure gate miss kar jaati hain. Isko do parts mein answer karta hoon. **First (Backup plan — 100% clear):** Humne Day-15 safety gate rakha hai; agar conversion 10% se neeche raha toh feature flag se 2 minute mein rollback ho jayega. **Second (Last year ka exact failure rate):** Mujhe ballpark yaad hai ki woh ~4% ke aas-paas tha, **lekin exact verified figure abhi mere saamne nahi hai aur main guess nahi karna chahta.** Aaj shaam 4 PM tak verified data aapko mail kar dunga. Kya isse rollback wala concern clear hua?"*
+
+**Result:** Questioner ko laga *"Wah, meri baat ko kitni respect mili"* — aur poore room ko laga *"Ye banda pressure mein bhi rock-solid hai!"*
+
+---
+
+## 2. Why It Matters
+
+Presentation ke dauraan **asli trust slides se nahi, Q&A se banta hai.**
+Jab audience sawaal puchti hai, unke dimaag mein 2 cheezein chal rahi hoti hain:
+1. **Emotional check:** *"Kya ye presenter mujhe dumb feel karayega, ya mere sawaal ki value karega?"*
+2. **Credibility check:** *"Kya ye banda sach bolta hai jab use nahi pata, ya bluff karta hai?"*
+
+Agar tum **audience ko genuinely appreciate** karte ho + **teeno cases (Known / Doubt / Unknown)** ko cleanly handle karte ho, toh audience tumhari ally ban jaati hai!
+
+---
+
+## 3. How To Do It — The "P.V.A.C." Formula + 3-Case Answer Playbook
+
+Har sawaal par autopilot mein **P.V.A.C.** chalao:
+
+1. **P — Pause (2 Seconds — Don't React, Respond):**
+   * Sawaal poora suno (beech mein mat kaato!). 2 second saans lo — isse nervousness khatam hoti hai aur tum in-control lagte ho.
+2. **V — Validate & Specifically Appreciate (Kill Generic "Good Question"!):**
+   * Sirf *"Good question"* bolna lazy lagta hai. **Specifically batao unka sawaal acha kyun tha:**
+     * *Basic / KT question par:* **"Glad you asked that — 5 aur logon ke dimaag mein yahi doubt hoga, clear karna zaroori hai."**
+     * *Sharp / edge-case question par:* **"Great catch on the retry limit — ye exact woh jagah hai jahan production bugs aate hain."**
+     * *Tough / skeptical pushback par:* **"Fair pushback — speed aur cost ka balance zaroor check hona chahiye."**
+   * *Impact:* Sawaal poochne wale ka confidence double ho jaata hai aur room mein safe learning culture banta hai.
+3. **A — Answer Using the 3-Case Playbook:**
+
+| Case | Jab Situation Ho... | Exact CEO Response Formula |
+| :--- | :--- | :--- |
+| **Case 1: 100% Known** | Jawab poora pata hai | **Crisp 30-Second Answer (BLUF):** Seedha jawab pehli line mein + 1 short reason/example + ruk jao! (Rambling mana hai.) |
+| **Case 2: Partial Doubt** | Aadha pata hai, thoda doubt hai | **Separate Fact from Verification:** *"Jo part confirmed hai woh ye hai: [Fact]. Jo [exact detail] wala part hai, uspe mujhe halka doubt hai — main guess nahi karunga, aaj 5 PM tak verify karke thread par confirm kar dunga."* |
+| **Case 3: 0% Known ("I Don't Know")** | Bilkul nahi pata | **CEO "I Don't Know" + SME Loop:** *"Honest answer — abhi mere paas iska exact data nahi hai aur main bluff nahi karna chahta. Option A: Main kal 11 AM tak verify karke share karunga. (Ya agar room mein expert ho): Priya is module ko own karti hain — Priya, kya aap is par quick context add karna chahengi?"* |
+
+4. **C — Check & Close the Loop (Follow-Up Welcome Karo):**
+   * Jawab dene ke baad bolo: **"Kya isse aapka doubt clear hua, ya is par koi follow-up hai?"**
+   * Agar follow-up aaye aur woh deep/off-topic ho: **"Important follow-up hai — kyunki isme 10 minute ka deep dive lagega, kya hum call ke turant baad 1-on-1 mein isse solve karein taaki baaki logon ka time safe rahe?"**
+
+> **Hostile / Aggressive Question Ko Reframe Karne Ki Trick:**
+> Agar koi gusse mein bole: *"Ye architecture toh completely slow aur waste lag raha hai!"*
+> Unke negative words repeat mat karo — calmly **reframe** karo:
+> *"Agar main sahi samajh raha hoon, toh aapka core concern **latency aur scale cost** hai — right? Chaliye seedha un dono benchmarks par aate hain."*
+
+---
+
+## 4. Cheat Sheet: Mat Bolo ❌ vs. Aise Bolo ✅
+
+| Q&A Situation | Mat Bolo ❌ (Weak / Fake / Defensive) | Aise Bolo ✅ (CEO Presenter Mastery) |
+| :--- | :--- | :--- |
+| Basic/simple sawaal | *"Ye toh maine slide 2 pe bataya tha..."* *(Audience shuts down!)* | *"Glad you asked — ye core concept hai, main 20 seconds mein ek simple example se dobara clear karta hoon."* |
+| 100% known answer | *(4 minute tak puri history aur code sunate rehna)* | *"Short answer: Yes, ye idempotent hai. Har request par unique key check hoti hai toh duplicate charge nahi hota. Clear?"* |
+| Thoda doubt hai | *"Haan haan I think 500 TPS handle kar lega probably..."* | *"300 TPS par humne load-test verify kiya hai. 500 TPS par mujhe thoda doubt hai — main aaj shaam load report check karke exact number share karunga."* |
+| Bilkul nahi pata | *"Ummm sorry sir mujhe nahi pata..."* *(Awkward silence)* | *"Mere paas abhi exact figure nahi hai aur main guess nahi karna chahta. Kal subah 11 AM tak verified answer bhej dunga."* |
+| Follow-up nahi aata | *(Panic karke topic badal dena)* | *"Sharp follow-up — ye edge case abhi hamare docs mein covered nahi hai. Great catch, main isse aaj verify karke sabko update dunga."* |
+
+---
+
+## 5. The Impact
+
+* Audience tumhare sessions mein **actively participate** karti hai kyunki unhe pata hai unke sawaal ki izzat hogi.
+* Seniors tumhari **intellectual honesty** (fact vs. doubt clearly alag karna) par 100% bharosa karne lagte hain.
+
+---
+
+## Action Arena — Chapter 10 (Page 1: Reflect & Script)
+
+### Part A: Quick Reflection
+1. Q&A mein sabse zyada darr mujhe kis case se lagta hai? *(Partial doubt / Bilkul nahi pata / Aggressive pushback / Follow-up question)*
+   `___________________________________________________________________`
+2. Kya main aksar *"Good question"* bol kar aage badh jaata hoon, ya genuinely batata hoon ki sawaal acha kyun tha?
+   `___________________________________________________________________`
+
+### Part B: Worked Demo Script (All 3 Elements: Specific Appreciation + Known + Partial Doubt — 55 Seconds)
+> **Audience Question:** *"Kya ye nayi notification service peak sale par 10x traffic handle kar legi, aur SMS vendor ka exact fallback timeout kya hai?"*
+>
+> *(2-second calm pause, warm nod)*
+> **V (Specific Appreciation):** *"Thank you for asking that — peak sale resilience aur fallback timeout dono exact woh cheezein hain jo live outage rok sakti hain."*
+> **A1 (Known Part — Crisp):** *"10x traffic par: Yes — humne kal staging par 12x load test pass kiya hai, auto-scaling 45 seconds mein kick in ho jaati hai."*
+> **A2 (Partial Doubt / Unknown — Honest):** *"SMS vendor ke exact fallback timeout par mujhe halka doubt hai — mujhe lagta hai woh 8 seconds configured hai, lekin main guess nahi karna chahta. Aaj shaam 4 PM tak config verify karke Slack thread par exact value daal dunga."*
+> **C (Check):** *"Kya scaling wala part clear hua, ya is par koi follow-up hai?"*
+
+### Part C: Fill-in-the-Blanks Presenter Q&A Script
+*Apne kaam/KT ka 1 realistic two-part question likho (ek part tumhe pata hai, doosre par doubt/unknown hai):*
+**Question:** `___________________________________________________________`
+
+* *(2-second calm pause!)*
+* **V (Specific Appreciation):** *"Glad you brought up `___________________________` — ye bahut important angle hai kyunki `___________________________`."*
+* **A1 (Known — Crisp):** *"Jo part 100% clear hai: `___________________________________`."*
+* **A2 (Partial Doubt / Unknown — Zero Bluff):** *"Aur jahan tak `___________________________` ka sawaal hai — is par mujhe exact verification chahiye aur main guess nahi karna chahta. Main `_______________` (exact time) tak verify karke update kar dunga."*
+* **C (Check):** *"Kya isse aapka main concern clear hua, ya koi follow-up hai?"*
+
+### Part D: Apni Final 55-Second Presenter Q&A Script Likho
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+
+---
+
+## Action Arena — Chapter 10 (Page 2: Shoot, Score & Apply)
+
+### Today's Mandatory Video Challenge (`#SLAC-Ch10`)
+* **Task:** Pehle 5 seconds mein audience ka tough two-part question padho, phir **2-second calm pause** lo aur **Specific Appreciation + Crisp Known Answer + Honest Partial Doubt/Unknown + Follow-up Check** 50–60 seconds mein deliver karo!
+* **Title on YouTube:** `SLAC - Ch10 - Presenter QA Mastery` (`Unlisted` mandatory | `Public` optional)
+
+### Action Checklist
+* [ ] Generic "Good question" ki jagah **specific appreciation** likhi
+* [ ] Known part crisp rakha + Doubt/Unknown part par zero bluff + exact follow-up time diya
+* [ ] Video record kiya *(Max 3 takes — warm, unshaken energy)*
+* [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
+
+### Objective 4-Point Video Scorecard
+| # | Check | Yes / No |
+| :---: | :--- | :---: |
+| 1 | Kya maine jawab se pehle **2-second ka calm pause** liya? | `[ ] Yes  [ ] No` |
+| 2 | Kya maine questioner ko **specifically appreciate** kiya (generic "good question" nahi)? | `[ ] Yes  [ ] No` |
+| 3 | Kya maine **Confirmed Fact vs. Need-to-Verify** bina bluff aur bina sharam ke alag rakha? | `[ ] Yes  [ ] No` |
+| 4 | Kya maine end mein **check-in / follow-up invite** kiya? | `[ ] Yes  [ ] No` |
+
+* **1 cheez jo best lagi:** `______________________________________________`
+* **1 cheez jo improve karni hai:** `_______________________________________`
+
+### 48-Hour Real-World Micro-Mission
+* [ ] Agle 48 ghante mein jab bhi koi tumse meeting/call mein sawaal puche — **specific appreciation** do (*"Glad you asked about X because Y"*) aur agar kisi detail par thoda bhi doubt ho toh seedha bolo: *"Main guess nahi karunga — [time] tak verify karke bhejta hoon."*
+
+> **Website Bridge:** Apna Presenter Q&A video Community tab mein share karo aur peer feedback lo ki tumhari tone welcoming aur confident lagi ya nahi!
+
+---
+---
+
+# CHAPTER 11: Audience Perspective — Smart Questions, "Dumb" Questions & Follow-ups Like a CEO
+### *Room Mein Baithe-Baithe Sabse Sharp Aur Confident Kaise Dikhein*
+
+> [!CAUTION]
+> ### STOP! ACCOUNTABILITY GATE #11
+> **Second-last chapter!**
+> Check karo: Kya tumhara **`SLAC - Ch10 - Presenter QA Mastery`** video upload ho chuka hai?
+>
+> Agar nahi hua, toh ruk jao — pichle chapter mein tumne **Presenter** banna seekha, aur is chapter mein tum **Audience** bankar room dominate karna seekhoge. **Pehle Ch10 complete karo, tabhi aage badho!**
+
+---
+
+## 1. The Real Scene
+
+Tum ek 15-person KT session ya Business Requirement Review mein audience mein baithe ho.
+Presenter ek complex flow samjha raha hai. Tumhare dimaag mein ek **basic sawaal** aaya — *"Wait, ye service customer ka data DB se leti hai ya cache se? Aur agar cache fail ho jaye toh kya hoga?"*
+
+**90% Audience Members Yahan 2 Galtiyan Karte Hain:**
+1. **The Silent Fear Trap:** Tum sochte ho: *"Yaar itna basic sawaal puchunga toh log mujhe dumb samjhenge, chhodo baad mein Google/Slack kar lunga."*
+   *(Result: 6 aur logon ko wahi confusion tha, koi nahi bola, aur 2 hafte baad production mein bug aa gaya! Aur meeting mein tum invisible rahe.)*
+2. **The Self-Sabotage Opener:** Tum himmat karke bolte ho:
+   *"Umm sorry, maybe this is a really dumb/stupid question... mujhe shayad samajh nahi aaya... par ye cache wala kaise chalta hai?"*
+   *(Result: Tumne khud hi pure room ko bol diya ki tumhe serious mat lo!)*
+
+**Ab dekho CEO-Mindset Audience Member Wahi Basic Sawaal Kaise Puchta Hai:**
+*"Quick mental-model check taaki main 100% aligned rahoon — jab user checkout click karta hai, toh ye service pehle cache hit karti hai ya seedha DB? **Aur ek chhota follow-up:** agar peak time par cache miss ho jaye, toh fallback behavior kya hoga?"*
+
+**Notice the magic?**
+Same "basic" doubt. Zero *"Sorry stupid question."*
+Pure room ne mud kar tumhe dekha aur socha: **"Damn, ye banda kitna clear aur systems-level sochta hai!"**
+
+---
+
+## 2. Why It Matters
+
+Bahut kam log ye secret jaante hain:
+> **You don't need to be the speaker to lead the room. The person who asks the clearest questions often looks smarter than the person with the slides.**
+
+Seniors, VPs, aur CEOs sabse zyada **basic aur fundamental sawaal** puchte hain (*"Ye kaam kyun kar raha hai?", "User ko isse kya fayda?", "Worst case mein kya tootega?"*) — fark sirf itna hai ki woh unhe **apologize karke nahi, clarity aur curiosity ke saath** puchte hain.
+
+---
+
+## 3. How To Do It — The "C.Q.F." Audience Question Playbook
+
+### Skill 1: "Dumb / Basic" Question Ko CEO Style Mein Kaise Poochein (Kill "Sorry Stupid Question!")
+Kabhi bhi apna sawaal **"Sorry, dumb question..."** ya **"Maybe I missed this..."** se start mat karo!
+In 3 high-status openers mein se koi 1 use karo:
+1. **The Mental-Model Check (KT / Tech Sessions Ke Liye Best):**
+   * *"Quick sanity check taaki mera mental model clear ho: jab X hota hai, toh kya Y trigger hota hai?"*
+2. **The Alignment Check (Business Requirements Ke Liye Best):**
+   * *"Just to make sure hum sab same page par hain — kya is requirement mein [edge case] bhi in-scope hai?"*
+3. **The First-Principles Question (Big Picture Ke Liye):**
+   * *"Ek step back leke puchna chahunga — agar ye feature launch nahi hota toh user ko sabse bada pain kya hoga?"*
+
+### Skill 2: The "C.Q." Framing Rule (Context → Crisp Question)
+Bina context ke vague sawaal mat pheko (*"Ye scale kaise karega?"*). 1 line ka context do, phir crisp sawaal:
+* **C (Context — 1 Line):** *"Abhi aapne bataya ki payment service async queue use karti hai."*
+* **Q (Crisp Question):** *"Agar queue 5 minute ke liye lag ho jaye, toh user ko UI par kya status dikhega?"*
+*(Isse presenter ko bhi exact jawab dena aasaan hota hai — aur tum ultra-sharp sound karte ho!)*
+
+### Skill 3: Sharp & Respectful Follow-Up Kaise Poochein (Jab Pehla Answer Poora Clear Na Ho)
+Bahut baar presenter tumhare sawaal ka adhoora ya gol-mol jawab de deta hai. Log awkwardly *"Okay thanks"* bol kar chup ho jaate hain — aur doubt wahi reh jaata hai!
+
+**Bina rude hue Follow-Up poochne ka 3-Step Move (Acknowledge → Bridge → Narrow Follow-Up):**
+1. **Acknowledge what they clarified:** *"Got it — retry limit wala part bilkul clear ho gaya, thanks!"*
+2. **Bridge cleanly:** *"Usi se juda ek chhota follow-up tha..."*
+3. **Narrow Follow-Up (1 Specific Point):** *"...agar 3 retries ke baad bhi bank respond na kare, toh kya alert support team ko jaata hai ya auto-refund hota hai?"*
+
+> **Bonus — Jab Presenter Ko Tumhara Follow-Up Nahi Pata Ho (Be a Classy Audience Member!):**
+> Agar presenter bole *"Mujhe abhi exact detail verify karni padegi"*, toh unhe corner mat karo! Bolo:
+> **"No rush at all — jab verify ho jaye toh bas Slack thread par drop kar dena. Thanks for walking us through this!"**
+> Ye classy reaction pure room mein tumhari leadership maturity dikha deta hai.
+
+---
+
+## 4. Cheat Sheet: Mat Bolo ❌ vs. Aise Bolo ✅
+
+| Audience Moment | Mat Bolo ❌ (Self-Sabotage / Aggressive) | Aise Bolo ✅ (C.Q.F. CEO Audience) |
+| :--- | :--- | :--- |
+| Basic / "dumb" doubt | *"Sorry, ye bahut stupid question hai, shayad maine dhyan nahi diya..."* | *"Quick mental-model check taaki main sahi samjhoon — kya ye step synchronous hai ya async?"* |
+| Vague / confusing sawaal | *"Ye architecture sahi chalega kya future mein?"* | *"Abhi 10k daily users hain — jab traffic 5x hoga toh sabse pehla bottleneck DB hoga ya API?"* |
+| Answer clear nahi hua (Follow-up) | *"Nahi aapne mera sawaal samjha nahi!"* OR *(Chup ho jaana)* | *"Got it, part A bilkul clear hai. Ek chhota follow-up part B par: agar user beech mein refresh kar de toh kya hoga?"* |
+| KT mein gap dikha | *"Aapne ye toh socha hi nahi!"* | *"Great walkthrough! Ek edge case par curiosity thi — agar upstream API 500 de de toh fallback kya hai?"* |
+| Presenter ko jawab nahi pata | *(Awkward pressure daalte rehna)* | *"Makes total sense — offline verify karke Slack par daal dena, no rush!"* |
+
+---
+
+## 5. The Impact
+
+* Tum bina presenter bane hi har KT, design review, aur business meeting mein **visible aur respected** ho jaate ho.
+* Tumhara basic sawaal 5 aur silent logon ki madad karta hai — aur teams mein **psychological safety** badhti hai.
+* Managers aur VPs notice karte hain: *"Ye banda sirf suntā nahi, ye critical thinking karta hai."*
+
+---
+
+## Action Arena — Chapter 11 (Page 1: Reflect & Script)
+
+### Part A: Quick Reflection
+1. Pichle 2 weeks mein kaun si meeting ya KT session thi jahan mujhe ek doubt tha, par maine *"Log kya sochenge"* soch kar sawaal nahi poocha?
+   `___________________________________________________________________`
+2. Kya main aksar *"Sorry, basic/dumb question..."* bol kar apni credibility khud kam kar leta hoon?
+   `___________________________________________________________________`
+
+### Part B: Worked Demo Script (C.Q.F. — Basic Question + Respectful Follow-Up — 50 Seconds)
+> **Scenario:** Tum ek KT / Business Requirement session mein audience mein baithe ho.
+>
+> **Part 1 — Asking a "Basic" Question Like a CEO:**
+> *"Thanks for the clear walkthrough, Rahul. **Quick mental-model check** taaki main 100% aligned rahoon — aapne bataya ki user jab plan upgrade karta hai toh billing service webhook bhejti hai. Kya naye features immediately unlock hote hain ya webhook confirm hone ke baad?"*
+>
+> *(Imagine presenter replies: "Webhook confirm hone ke baad.")*
+>
+> **Part 2 — Respectful Sharp Follow-Up:**
+> *"Got it, that makes the flow super clear — thanks! **Usi par ek chhota follow-up:** agar payment gateway se webhook 2–3 minute delay ho jaye, toh kya user ko UI par 'Processing' state dikhegi taaki woh dobara pay na kar de?"*
+
+### Part C: Fill-in-the-Blanks C.Q.F. Script (Apna Audience Question + Follow-Up Banao)
+*Kisi bhi real KT, architecture review, ya product meeting ko imagine karo:*
+
+* **Mental-Model Opener + Context (C):** *"Thanks for walking us through this. Quick sanity check taaki mera mental model clear ho — aapne bataya ki `___________________________________`."*
+* **Crisp Question (Q):** *"Mera sawaal ye hai: `___________________________________`?"*
+* **Acknowledge + Respectful Follow-Up (F):** *"Got it, `_______________________` bilkul clear ho gaya! Ek chhota follow-up usi par: agar `___________________________` (edge case) ho jaye, toh kya hoga?"*
+
+### Part D: Apni Final 50-Second Audience Question & Follow-Up Script Likho
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+
+---
+
+## Action Arena — Chapter 11 (Page 2: Shoot, Score & Apply)
+
+### Today's Mandatory Video Challenge (`#SLAC-Ch11`)
+* **Task:** Camera mein dekh kar aise act karo ki tum ek team KT / Requirement meeting mein baithe ho — **deliver your Mental-Model "Basic" Question + 2-sec pause + Respectful Follow-Up** in 45–55 seconds. Zero *"Sorry / dumb question"*!
+* **Title on YouTube:** `SLAC - Ch11 - Audience Questions CQF` (`Unlisted` mandatory | `Public` optional)
+
+### Action Checklist
+* [ ] Script mein zero *"Sorry / stupid / dumb question"* words hain
+* [ ] 1-line Context + Crisp Question + Respectful Follow-Up include kiya
+* [ ] Video record kiya *(Max 3 takes — curious, confident, zero-ego tone)*
+* [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
+
+### Objective 4-Point Video Scorecard
+| # | Check | Yes / No |
+| :---: | :--- | :---: |
+| 1 | Kya maine bina *"Sorry / dumb question"* bole confident opener use kiya? | `[ ] Yes  [ ] No` |
+| 2 | Kya maine sawaal se pehle **1-line context** diya taaki question crisp ho? | `[ ] Yes  [ ] No` |
+| 3 | Kya mera **follow-up** pehle answer ko acknowledge karke respectfully poocha gaya? | `[ ] Yes  [ ] No` |
+| 4 | Kya meri tone **curious aur collaborative** thi (interrogative ya rude nahi)? | `[ ] Yes  [ ] No` |
+
+* **1 cheez jo best lagi:** `______________________________________________`
+* **1 cheez jo improve karni hai:** `_______________________________________`
+
+### 48-Hour Real-World Micro-Mission
+* [ ] Agle 48 ghante mein apni next KT, standup, ya product/team call mein **kam se kam 1 clarifying question** `Quick mental-model check...` opener ke saath zaroor pucho (chup mat baithna!).
+
+> **Website Bridge:** Apna Audience Question video Community tab mein share karo — aur kisi 1 peer ke video par apna thoughtful follow-up feedback do!
+
+---
+---
+
+# CHAPTER 12: Before vs. After — The CEO Operating System
 ### *Proof of Transformation, 30-Day Habit & Welcome to the Top 1%*
 
 > [!CAUTION]
-> ### FINAL ACCOUNTABILITY GATE #10
+> ### FINAL ACCOUNTABILITY GATE #12
 > **STOP.** Ye aakhri gate hai.
-> Apna YouTube channel kholo aur count karo:
-> **Kya tumhare paas Video #0 se lekar Video #9 tak (total 10 videos) uploaded hain?**
+> Apna YouTube channel ya Course progress check karo:
+> **Kya tumhare paas Video #0 se lekar Video #11 tak (total 12 videos) uploaded hain?**
 >
 > * Agar **NAHI** — toh ye chapter tumhare liye nahi khula hai. Wapas jao, jo bhi chapter missing hai uska video complete karo. Adhoora kaam leaders nahi karte.
-> * Agar **HAAN** — toh ek second ruk kar khud par garv karo. **95% log jo self-help books khareedte hain, woh Chapter 2 ke aage action nahi lete. Tum un top 5% mein ho jinhone sirf padha nahi — KAR KE DIKHAYA.**
+> * Agar **HAAN** — toh ek second ruk kar khud par garv karo. **95% log jo self-help books aur courses start karte hain, woh Chapter 2 ke aage action nahi lete. Tum un top 5% mein ho jinhone sirf padha nahi — KAR KE DIKHAYA.**
 
 ---
 
-## 1. The Moment of Truth: Video #0 vs. Video #9 Comparison
+## 1. The Moment of Truth: Video #0 vs. Video #11 Comparison
 
 Abhi, isi waqt, apna phone uthao aur ye **5-Minute Forensic Audit** karo:
 1. Pehle apna **`SLAC - Ch0 - Baseline`** video play karo (jo tumne Day 1 par record kiya tha).
-2. Turant uske baad apna **`SLAC - Ch9 - Tough Questions PVAC`** video play karo.
+2. Turant uske baad apna **`SLAC - Ch11 - Audience Questions CQF`** (ya **Ch10 Presenter Q&A**) video play karo.
 
-**Ab khud apni aankhon se farq note karo (Book mein likho):**
+**Ab khud apni aankhon se farq note karo:**
 
-| Transformation Check | Video #0 (Day 1) | Video #9 (Today) |
+| Transformation Check | Video #0 (Day 1) | Video #11 (Today) |
 | :--- | :--- | :--- |
 | **Voice Pace & Confidence** | `_____________________` | `_____________________` |
 | **Filler Words (*umm, actually*)** | `_____________________` | `_____________________` |
@@ -1454,19 +1771,19 @@ Abhi, isi waqt, apna phone uthao aur ye **5-Minute Forensic Audit** karo:
 `_______________________________________________________________________`
 `_______________________________________________________________________`
 
-*Yaad rakhna: Koi motivation video tumhe woh confidence nahi de sakta jo **khud ka proof** deta hai. Ab tumhare paas video proof hai ki tum leader ki tarah bol sakte ho.*
+*Yaad rakhna: Koi motivation video tumhe woh confidence nahi de sakta jo **khud ka proof** deta hai. Ab tumhare paas video proof hai ki tum CEO-level clarity ke saath bol sakte ho.*
 
 ---
 
-## 2. How to Never Lose This Skill — The 30-Day Leader Operating System
+## 2. How to Never Lose This Skill — The 30-Day CEO Operating System
 
 Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas weak ho jaoge. Isliye agle **30 days** ke liye sirf ye **3 simple weekly habits** lock karo:
 
 1. **The Weekly 60-Second Short (Every Sunday — Mandatory):**
-   * Har Sunday ko 1 minute ka video record karo (Unlisted ya Public) — us hafte ki apni **1 sabse badi leadership learning** ya kisi real meeting ki practice.
+   * Har Sunday ko 1 minute ka video record karo (Unlisted ya Public) — us hafte ki apni **1 sabse badi leadership learning**, ek KT summary, ya kisi real meeting ki practice.
 2. **The Pre-Meeting 2-Minute Prep (Before Important Calls):**
-   * Kisi bhi important meeting se 2 minute pehle sticky note par sirf 2 cheezein likho:
-     * *Mera 1-sentence Bottom Line (BLUF) kya hai?*
+   * Kisi bhi important meeting ya KT se 2 minute pehle sticky note par sirf 2 cheezein likho:
+     * *Mera 1-sentence Bottom Line (BLUF) ya Business "Why" kya hai?*
      * *Is meeting ka desired Outcome kya hai?*
 3. **The Community Gym (Speak Like a CEO Website):**
    * Akela insaan jaldi thak jaata hai. Community mein raho — hafte mein kam se kam **1 video post karo** aur **2 logon ko constructive feedback do.** Doosron ko feedback dene se tumhari apni communication 2x fast sharp hoti hai!
@@ -1474,28 +1791,28 @@ Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas we
 ### Your 30-Day Weekly Habit Tracker (Tick as You Complete)
 * **Week 1:** `[ ] 1 Short Recorded` | `[ ] Used BLUF/CAO in 2 real meetings` | `[ ] Gave 1 S.B.I.N. feedback`
 * **Week 2:** `[ ] 1 Short Recorded` | `[ ] Handled 1 disagreement with A.C.P.` | `[ ] Sent 2 D.O.D.R. briefs`
-* **Week 3:** `[ ] 1 Short Recorded` | `[ ] Opened 1 presentation with H.M.P.` | `[ ] Used CEO "I Don't Know" once`
-* **Week 4:** `[ ] 1 Short Recorded` | `[ ] Reviewed 2 peers in Speak Like a CEO Community` | `[ ] Ready for Public Shorts Challenge!`
+* **Week 3:** `[ ] 1 Short Recorded` | `[ ] Delivered 1 KT/Update using B.F.T.W.` | `[ ] Asked 2 Mental-Model questions (C.Q.F.)`
+* **Week 4:** `[ ] 1 Short Recorded` | `[ ] Used 3-Case Q&A + Specific Appreciation` | `[ ] Ready for Public Shorts Challenge!`
 
 ---
 
-## Action Arena — Chapter 10 (Final Capstone Video #10)
+## Action Arena — Chapter 12 (Final Capstone Video #12)
 
-### Your Graduation Challenge (`#SLAC-Ch10`)
+### Your Graduation Challenge (`#SLAC-Ch12`)
 * **Task:** Apna **Final 60-Second Capstone Video** record karo:
-  1. **Hook:** *"10 chapters pehle meri sabse badi communication problem thi..."*
-  2. **Proof:** *"Is book ke 10 videos aur real meetings ke baad jo sabse bada change aaya woh hai..."*
+  1. **Hook:** *"12 chapters pehle meri sabse badi communication problem thi..."*
+  2. **Proof:** *"Is course ke 12 videos aur real meetings ke baad jo sabse bada change aaya woh hai..."*
   3. **Commitment:** *"Agle 30 days mein mera next leadership goal hai..."*
 * **Challenge:** Agar tumne ab tak saare videos **Unlisted** rakhe the — toh aaj **ek baar** courage dikhao aur is Graduation Video ko **Speak Like a CEO Community** (ya Public YouTube/LinkedIn) par share karo! *(Still optional — par try karo, tum ready ho!)*
-* **Title on YouTube:** `SLAC - Ch10 - Speak Like a CEO Graduation`
+* **Title on YouTube:** `SLAC - Ch12 - Speak Like a CEO Graduation`
 
 ### Final Graduation Checklist
-* [ ] Video #0 vs Video #9 comparison complete kiya
-* [ ] Capstone Video #10 record aur upload kiya
-* [ ] **Speak Like a CEO Community** (`speaklikeaceo.app/graduate`) par apna Graduation Badge claim kiya!
+* [ ] Video #0 vs Video #11 comparison complete kiya
+* [ ] Capstone Video #12 record aur upload kiya
+* [ ] **Speak Like a CEO Community** mein apna Graduation Video share kiya!
 
 ### Official Completion Sign-Off
-**Mainne sirf ye book padhi nahi — maine 10 chapters ke saare actions aur videos complete kiye hain.**
+**Mainne sirf ye course/book padhi nahi — maine 12 chapters ke saare actions aur videos complete kiye hain.**
 
 * **Name:** `_____________________________`
 * **Completion Date:** `____/____/202__`
@@ -1505,7 +1822,7 @@ Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas we
 ---
 
 # BONUS APPENDIX: The 1-Page CEO Cheat Sheet
-### *(Is Page Ko Tear/Print Karo Aur Apne Desk Ya Monitor Ke Paas Lagao)*
+### *(Bookmark Karo Ya Print Karke Apne Desk Ke Paas Lagao)*
 
 | Situation | Framework | Quick Steps (Remember in 5 Seconds) |
 | :--- | :---: | :--- |
@@ -1517,7 +1834,9 @@ Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas we
 | **Give Hard Feedback** | **S.B.I.N.** | **S**ituation (when) · **B**ehavior (fact) · **I**mpact (effect) · **N**ext step + Listen |
 | **Deliver Hard Decision** | **D.W.E.N.** | **D**ecision first · **W**hy (own it!) · **E**mpathy (no over-apology) · **N**ext steps + Q&A |
 | **Open a Presentation** | **H.M.P.** | *(2-sec silence)* → **H**ook (Stat/Story/Question) · **M**ap (3 pts) · **P**romise/Payoff |
-| **Handle Tough Q&A** | **P.V.A.C.** | **P**ause (2 sec) · **V**alidate · **A**nswer or *"I don't know + exact time"* · **C**heck |
+| **KT / Tech & Project Walkthrough** | **B.F.T.W.** | **B**usiness "Why" first · **F**low in 3 boxes · **T**rade-offs (what failed) · **W**rap-up + Q&A rule |
+| **Presenter Q&A Mastery** | **P.V.A.C. + 3-Case** | **P**ause 2s · **V**alidate & Appreciate specifically · **A**nswer (Known / Doubt / *"I don't know + time"*) · **C**heck |
+| **Audience Questions & Follow-ups** | **C.Q.F.** | Kill *"Sorry dumb question"* → **C**ontext (1 line) · **Q**uestion (Mental-Model check) · **F**ollow-up (Acknowledge + Narrow ask) |
 
 ---
 

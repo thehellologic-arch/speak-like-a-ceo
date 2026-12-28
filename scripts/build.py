@@ -203,12 +203,12 @@ def extract_course_parts(body_md: str, ch_id: str):
         starter_lines = [
             "Hi, mera naam [Apna Naam] hai aur main abhi [Role / Kaam] karta/karti hoon.",
             "Communication mein meri sabse badi challenge abhi ye hai: [Challenge].",
-            "Speak Like a CEO ke 10 chapters complete karne ke baad main [Goal] banna chahta/chahti hoon."
+            "Speak Like a CEO ke 12 chapters complete karne ke baad main [Goal] banna chahta/chahti hoon."
         ]
-    elif ch_id == "chapter-10":
+    elif ch_id == "chapter-12":
         starter_lines = [
-            "10 chapters pehle meri sabse badi communication problem thi: [Before].",
-            "10 videos aur real-world practice ke baad sabse bada shift jo aaya: [After].",
+            "12 chapters pehle meri sabse badi communication problem thi: [Before].",
+            "12 videos aur real-world practice ke baad sabse bada shift jo aaya: [After].",
             "Agle 30 days mein mera next CEO-level communication goal hai: [Next Goal]."
         ]
 
@@ -229,8 +229,8 @@ def extract_course_parts(body_md: str, ch_id: str):
         video_task = clean_plain(m_task.group(1))
     elif ch_id == "chapter-0":
         video_task = "60-second Baseline Video #0: Apna naam, current communication challenge, aur is course ke end tak ka goal bolo."
-    elif ch_id == "chapter-10":
-        video_task = "60-second Graduation Video #10: Video #0 vs Video #9 comparison ke baad apna real transformation share karo."
+    elif ch_id == "chapter-12":
+        video_task = "60-second Graduation Video #12: Video #0 vs Video #11 comparison ke baad apna real transformation share karo."
 
     m_yt = re.search(r"\*\*Title on YouTube:\*\*\s*`([^`]+)`", arena_md)
     if m_yt:
@@ -252,10 +252,10 @@ def extract_course_parts(body_md: str, ch_id: str):
                 "Maine 45-60 sec Baseline Video #0 record kiya (Max 3 takes)",
                 "Maine video YouTube par upload kiya (Unlisted ya Public) aur link attach kiya",
             ]
-        elif ch_id == "chapter-10":
+        elif ch_id == "chapter-12":
             scorecard = [
-                "Maine Video #0 aur Video #9 side-by-side compare kiya",
-                "Maine Capstone Video #10 record aur upload kiya",
+                "Maine Video #0 aur Video #11 side-by-side compare kiya",
+                "Maine Capstone Video #12 record aur upload kiya",
                 "Maine agle 30 days ka weekly video habit lock kiya",
             ]
 
@@ -310,7 +310,7 @@ def parse_manuscript(raw_md: str):
             badge = "Cheat Sheet"
             short_title = first_line.replace("BONUS APPENDIX:", "").strip()
             ch_id = "appendix"
-            ch_num = 11
+            ch_num = 13
 
         words = len(re.findall(r"\w+", body_md))
         read_min = max(2, round(words / 180))
@@ -326,125 +326,22 @@ def parse_manuscript(raw_md: str):
                 "words": words,
                 "readMin": read_min,
                 "fullBookHtml": md_to_html(body_md),
-                "epubHtml": md_to_html(body_md, is_epub=True),
                 **course_parts,
             }
         )
     return chapters
 
 
-def build_epub(chapters, out_path: Path):
-    book_uuid = str(uuid.uuid4())
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    css = """
-body { font-family: Georgia, serif; line-height: 1.75; margin: 1.2em; color: #171717; }
-h1 { font-size: 1.65em; line-height: 1.25; margin-bottom: 0.25em; }
-h2 { font-size: 1.2em; margin-top: 1.5em; border-bottom: 1px solid #e5e5e5; padding-bottom: 0.25em; }
-h3 { font-size: 1.05em; margin-top: 1.2em; }
-p { margin: 0.7em 0; }
-.badge { font-family: sans-serif; font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.1em; color: #9a4408; font-weight: bold; }
-.subtitle { font-style: italic; color: #525252; margin-top: 0; margin-bottom: 1.4em; }
-.gate-box { border: 2px solid #b45309; background: #fffbeb; padding: 1em; border-radius: 8px; margin: 1.2em 0; }
-blockquote { border-left: 3px solid #9a4408; background: #fafaf9; padding: 0.7em 1em; margin: 1em 0; }
-table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.9em; }
-th, td { border: 1px solid #d4d4d4; padding: 0.55em; text-align: left; vertical-align: top; }
-th { background: #f5f5f5; font-weight: bold; }
-ul.checklist { list-style: none; padding-left: 0; }
-.writing-box { border: 1px dashed #a3a3a3; padding: 0.5em 0.8em; margin: 0.8em 0; }
-.write-line { border-bottom: 1px solid #d4d4d4; margin: 0.9em 0; }
-.cover { text-align: center; padding-top: 24%; }
-.cover h1 { font-size: 2.3em; }
-.cover .tagline { font-style: italic; font-size: 1.15em; color: #9a4408; }
-"""
-
-    def xhtml(title: str, body: str) -> str:
-        body = re.sub(r"<br\s*/?>", "<br />", body)
-        body = re.sub(r"<hr([^>]*)/?>", lambda m: f"<hr{m.group(1).rstrip('/')} />", body)
-        return (
-            '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html>\n'
-            '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">\n'
-            f'<head><meta charset="UTF-8" /><title>{html.escape(title)}</title>'
-            '<link rel="stylesheet" type="text/css" href="styles.css" /></head>\n'
-            f'<body>{body}</body>\n</html>'
-        )
-
-    cover_body = (
-        '<div class="cover">'
-        '<p class="badge">Action-First Leadership Playbook</p>'
-        '<h1>SPEAK LIKE A CEO</h1>'
-        '<p class="tagline">Padhne Wali Nahi, Bolne Wali Book</p>'
-        '<p>No Gyaan. Only Action.<br />10 Chapters to Sound, Think, and Lead Like a CEO.</p>'
-        '</div>'
-    )
-
-    nav_items = ['<li><a href="cover.xhtml">Cover</a></li>']
-    manifest = [
-        '<item id="css" href="styles.css" media-type="text/css"/>',
-        '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
-        '<item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>',
-    ]
-    spine = ['<itemref idref="cover"/>']
-    files = []
-
-    for i, ch in enumerate(chapters):
-        fn = f"ch{i:02d}.xhtml"
-        nav_items.append(f'<li><a href="{fn}">{html.escape(ch["badge"] + ": " + ch["title"])}</a></li>')
-        manifest.append(f'<item id="ch{i:02d}" href="{fn}" media-type="application/xhtml+xml"/>')
-        spine.append(f'<itemref idref="ch{i:02d}"/>')
-        sub = f'<p class="subtitle">{html.escape(ch["subtitle"])}</p>' if ch["subtitle"] else ""
-        body = f'<p class="badge">{html.escape(ch["badge"])}</p><h1>{html.escape(ch["title"])}</h1>{sub}{ch["epubHtml"]}'
-        files.append((fn, xhtml(f'{ch["badge"]}: {ch["title"]}', body)))
-
-    nav_xhtml = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html>\n'
-        '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">\n'
-        '<head><meta charset="UTF-8" /><title>Contents</title><link rel="stylesheet" type="text/css" href="styles.css" /></head>\n'
-        f'<body><nav epub:type="toc" id="toc"><h1>Contents</h1><ol>{"".join(nav_items)}</ol></nav></body></html>'
-    )
-    opf = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="pub-id">\n'
-        '  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">\n'
-        f'    <dc:identifier id="pub-id">urn:uuid:{book_uuid}</dc:identifier>\n'
-        '    <dc:title>Speak Like a CEO: Padhne Wali Nahi, Bolne Wali Book</dc:title>\n'
-        '    <dc:language>en</dc:language>\n'
-        '    <dc:creator>Speak Like a CEO</dc:creator>\n'
-        f'    <meta property="dcterms:modified">{now_iso}</meta>\n'
-        '  </metadata>\n'
-        f'  <manifest>\n    {chr(10).join("    " + m for m in manifest)}\n  </manifest>\n'
-        f'  <spine>\n    {chr(10).join("    " + s for s in spine)}\n  </spine>\n'
-        '</package>'
-    )
-    container = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">\n'
-        '  <rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles>\n'
-        '</container>'
-    )
-
-    with zipfile.ZipFile(out_path, "w") as zf:
-        zf.writestr("mimetype", "application/epub+zip", compress_type=zipfile.ZIP_STORED)
-        zf.writestr("META-INF/container.xml", container, compress_type=zipfile.ZIP_DEFLATED)
-        zf.writestr("OEBPS/styles.css", css, compress_type=zipfile.ZIP_DEFLATED)
-        zf.writestr("OEBPS/content.opf", opf, compress_type=zipfile.ZIP_DEFLATED)
-        zf.writestr("OEBPS/nav.xhtml", nav_xhtml, compress_type=zipfile.ZIP_DEFLATED)
-        zf.writestr("OEBPS/cover.xhtml", xhtml("Speak Like a CEO", cover_body), compress_type=zipfile.ZIP_DEFLATED)
-        for fn, content in files:
-            zf.writestr(f"OEBPS/{fn}", content, compress_type=zipfile.ZIP_DEFLATED)
-
-
 def main():
     raw_md = SRC_MD.read_text(encoding="utf-8")
     chapters = parse_manuscript(raw_md)
-    build_epub(chapters, OUT_EPUB)
 
-    web_data = [{k: v for k, v in ch.items() if k != "epubHtml"} for ch in chapters]
     js_content = (
         "// Auto-generated from book/speak-like-a-ceo.md via scripts/build.py\n"
-        f"window.SLAC_CHAPTERS = {json.dumps(web_data, ensure_ascii=False)};\n"
+        f"window.SLAC_CHAPTERS = {json.dumps(chapters, ensure_ascii=False)};\n"
     )
     OUT_JS.write_text(js_content, encoding="utf-8")
-    print(f"Built {len(chapters)} chapters -> {OUT_EPUB.name} ({OUT_EPUB.stat().st_size} B) & {OUT_JS.name} ({OUT_JS.stat().st_size} B)")
+    print(f"Built {len(chapters)} chapters -> {OUT_JS.name} ({OUT_JS.stat().st_size} B)")
 
 
 if __name__ == "__main__":

@@ -3,52 +3,40 @@
 ### *Padhne Wali Nahi, Bolne Wali Book*
 
 > **No Gyaan. Only Action.**
-> Minimal Interactive Course + Paper-Feel eBook + Community Practice Hub — built in Hinglish for aspiring leaders, managers, and founders.
+> Minimal Interactive Course + Paper-Feel Web Book + Community Practice Hub — built in Hinglish for software engineers, managers, and founders.
 
 ---
 
-## Live Links
+## Live Website
 
 - **Open Website (Course + Book + Community):** [https://thehellologic-arch.github.io/speak-like-a-ceo/](https://thehellologic-arch.github.io/speak-like-a-ceo/)
-- **Download EPUB3 eBook:** [`book/Speak-Like-a-CEO.epub`](book/Speak-Like-a-CEO.epub)
-- **Read Full Markdown Manuscript:** [`book/speak-like-a-ceo.md`](book/speak-like-a-ceo.md)
+- **Full Markdown Manuscript:** [`book/speak-like-a-ceo.md`](book/speak-like-a-ceo.md)
 
 ---
 
-## What's Inside (V1 — Zero-Friction GitHub Pages MVP)
+## Curriculum (Chapters 0–12 + 1-Page CEO Cheat Sheet)
 
-1. **Interactive Course (`Course` tab):**
-   - **Step 1 — Read:** Focused lesson + blunt Accountability Gate + *Mat Bolo vs. Aise Bolo* dialogues.
-   - **Step 2 — Script Editor:** Built-in auto-saving editor with collapsible Worked Demo Script and 1-click Fill-in-the-Blanks Starter Template.
-   - **Step 3 — Camera Studio & YouTube Short Embed:** Built-in WebRTC camera recorder (60s timer, Max-3-Takes rule, floating Script Cue Card, 1-click download) + paste any Unlisted/Public YouTube Short link to embed it natively inside the lesson.
-   - **Accountability Lock:** Next chapter unlocks after completing your script + video + 4-point scorecard (with an honest *Emergency Skip* option).
-2. **Paper-Feel eBook (`Book` tab):**
-   - Clean Light / Paper (Sepia) / Dark reading modes, adjustable serif typography, and 1-click EPUB3 download.
-3. **Practice Community (`Community` tab):**
-   - View attached chapter videos with embedded YouTube players and give structured 3-point feedback (**Clarity / Confidence / Hook**).
-   - Built on a clean `js/storage.js` adapter (`localStorage` in V1) so upgrading to **Firebase Auth + Firestore** in V2 requires zero UI rewrite.
+| # | Chapter | Framework |
+| :-: | :--- | :---: |
+| **0** | Ye Book Padhne Ke Liye Nahi Hai *(Manifesto, Contract & Camera Protocol)* | Max-3-Takes |
+| **1** | Leader Jaisa Sound Kaise Karein *(Voice, Pace, Pauses & Fillers)* | **P.A.C.E.** |
+| **2** | Apne Thoughts Clearly Kaise Share Karein *(Rambling Band Karo)* | **BLUF / PREP** |
+| **3** | Meeting Kaise Start Karein *(First 60 Seconds)* | **C.A.O.** |
+| **4** | Meeting Mein Discuss Kaise Karein *(Smart Disagreement & Floor-Holding)* | **A.C.P.** |
+| **5** | Meeting Ke Baad Team Ko Brief Kaise Karein *(Zero Confusion)* | **D.O.D.R.** |
+| **6** | Hard Feedback Kaise Dein *(Direct & Respectful)* | **S.B.I.N.** |
+| **7** | Hard Decisions Kaise Lein & Communicate Karein *(Empathy + Conviction)* | **D.W.E.N.** |
+| **8** | Presentation Ke Opening Notes Kaise Rakhein *(First 30 Seconds Hook)* | **H.M.P.** |
+| **9** | KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein | **B.F.T.W.** |
+| **10** | Presenter Q&A Mastery *(Known, Doubt, "I Don't Know" & Appreciating Questions)* | **P.V.A.C. + 3-Case** |
+| **11** | Audience Perspective *(Smart Questions, "Dumb" Questions & Follow-ups)* | **C.Q.F.** |
+| **12** | Before vs. After — The CEO Operating System *(Video #0 vs #11 + 30-Day Habit)* | **30-Day OS** |
+| **★** | Bonus Appendix: The 1-Page CEO Cheat Sheet | Quick Ref |
 
 ---
 
-## Project Structure
+## Rebuilding Web Data After Editing the Manuscript
 
-```text
-speak-like-a-ceo/
-├── index.html                  # Semantic HTML shell
-├── styles.css                  # Minimal editorial Vanilla CSS design system
-├── js/
-│   ├── storage.js              # Data adapter (localStorage now -> Firestore in V2)
-│   ├── chapters-data.js        # Auto-generated from book/speak-like-a-ceo.md
-│   ├── recorder.js             # In-browser WebRTC camera studio
-│   └── app.js                  # Course, Book & Community UI logic
-├── book/
-│   ├── speak-like-a-ceo.md     # Complete Hinglish manuscript
-│   └── Speak-Like-a-CEO.epub   # Validated EPUB3 eBook
-└── scripts/
-    └── build.py                # Rebuilds EPUB3 + js/chapters-data.js from manuscript
-```
-
-### Rebuilding After Editing the Book
 ```bash
 python3 scripts/build.py
 ```
