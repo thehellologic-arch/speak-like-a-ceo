@@ -220,8 +220,16 @@
     const stepBody = document.getElementById("stepBody");
 
     if (step === "read") {
+      const prevState = prevCh ? Store.getChapter(prevCh.id) : null;
+      const prevNotDone = !!(prevCh && prevCh.hasExercise && !prevState.completed);
+      const gateBlock = prevNotDone
+        ? (ch.gateHtml || "")
+        : (prevCh && prevCh.hasExercise
+            ? `<div class="gate-passed">&#10003; ${escapeHtml(prevCh.badge)} completed — welcome to ${escapeHtml(ch.badge)}.</div>`
+            : "");
+
       stepBody.innerHTML = `
-        ${ch.gateHtml || ""}
+        ${gateBlock}
         <div class="prose">${ch.lessonHtml}</div>
         <div class="step-footer">
           ${prevCh ? `<button type="button" id="prevChBtn" class="btn">&larr; ${escapeHtml(prevCh.badge)}</button>` : `<span></span>`}
@@ -345,9 +353,9 @@
           </div>
           <p class="panel-desc">Apna YouTube Short / Video link yahan paste karo — woh seedha course ke andar native player ki tarah embed ho jayega.</p>
 
-          <div style="display:grid; grid-template-columns: 1fr auto auto; gap:8px;">
+          <div class="yt-input-row">
             <input id="ytUrlInput" type="url" class="input" placeholder="https://youtube.com/shorts/..." value="${escapeHtml(chState.youtubeUrl || "")}" />
-            <select id="ytVisSelect" class="select" style="width:auto;">
+            <select id="ytVisSelect" class="select">
               <option value="Unlisted" ${chState.visibility === "Unlisted" ? "selected" : ""}>Unlisted</option>
               <option value="Public" ${chState.visibility === "Public" ? "selected" : ""}>Public</option>
             </select>
@@ -357,7 +365,7 @@
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">3. Objective Self-Scorecard (${checkedCount}/${ch.scorecard.length})</h2>
+          <h2 id="scorecardHeading" class="panel-title">3. Objective Self-Scorecard (${checkedCount}/${ch.scorecard.length})</h2>
           <p class="panel-desc">Apna video pura dekho aur honestly tick karo:</p>
           <div class="check-list">
             ${ch.scorecard.map((item, i) => `
@@ -426,9 +434,15 @@
         Store.updateChapter(ch.id, { visibility: ytVis.value });
       });
 
+      const scorecardHeading = document.getElementById("scorecardHeading");
       stepBody.querySelectorAll(".sc-check").forEach(chk => {
         chk.addEventListener("change", () => {
           Store.setScorecard(ch.id, chk.dataset.idx, chk.checked);
+          const cur = Store.getChapter(ch.id);
+          const doneNow = ch.scorecard.filter((_, i) => cur.scorecard[i]).length;
+          if (scorecardHeading) {
+            scorecardHeading.textContent = `3. Objective Self-Scorecard (${doneNow}/${ch.scorecard.length})`;
+          }
         });
       });
 
@@ -464,13 +478,18 @@
         const latest = Store.getChapter(ch.id);
         const hasVideo = !!Store.extractYouTubeId(latest.youtubeUrl) || !!latest.recordedLocally;
         const hasScript = (latest.script || "").trim().length >= 10;
+        const scDone = ch.scorecard.filter((_, i) => latest.scorecard[i]).length;
 
         if (!hasScript && !hasVideo) {
-          showToast("Accountability Check: Kam se kam apni script likho ya video record/attach karo!");
+          showToast("Accountability Check: Kam se kam apni script likho aur video record/attach karo!");
           return;
         }
         if (!hasVideo) {
           showToast("Video missing! Camera Studio mein record karo ya YouTube Short link attach karo.");
+          return;
+        }
+        if (ch.scorecard.length > 0 && scDone < ch.scorecard.length) {
+          showToast(`Self-Scorecard checklist poori tick karo (${scDone}/${ch.scorecard.length} done).`);
           return;
         }
 
