@@ -1122,7 +1122,7 @@
   function renderMetricSvg(items, key, maxRef, unit, targetLine) {
     const valid = items.filter(x => x[key] !== "" && !isNaN(Number(x[key])));
     if (!valid.length) {
-      return `<p class="panel-desc" style="margin:6px 0 0;">Abhi koi data nahi — kisi chapter ke <em>Record &amp; Unlock</em> step mein metrics record/enter karo, chart khud ban jayega.</p>`;
+      return `<p class="panel-desc" style="margin:6px 0 0;">Abhi koi data nahi — kisi chapter ke <em>Record &amp; Finish</em> step mein metrics record/enter karo, chart khud ban jayega.</p>`;
     }
     const maxVal = Math.max(maxRef, ...valid.map(x => Number(x[key]))) * 1.15;
     const w = 460;
