@@ -11,6 +11,7 @@
 
 - **Open Website (Course + Book + Community):** [https://thehellologic-arch.github.io/speak-like-a-ceo/](https://thehellologic-arch.github.io/speak-like-a-ceo/)
 - **Full Markdown Manuscript:** [`book/speak-like-a-ceo.md`](book/speak-like-a-ceo.md)
+- **Notion Press / Paperback Print Kit (PDF + 300 DPI Cover + Metadata):** [`print-kit/NOTION-PRESS-UPLOAD-KIT.md`](print-kit/NOTION-PRESS-UPLOAD-KIT.md)
 
 ---
 
