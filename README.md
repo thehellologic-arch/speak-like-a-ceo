@@ -10,6 +10,7 @@
 ## Live Website
 
 - **Open Website (Course + Book + Community):** [https://thehellologic-arch.github.io/speak-like-a-ceo/](https://thehellologic-arch.github.io/speak-like-a-ceo/)
+- **Download Full Book PDF (with Front & Back Cover — Ready to Share):** [`Speak-Like-a-CEO-Full-Book-Shareable.pdf`](https://github.com/thehellologic-arch/speak-like-a-ceo/raw/main/print-kit/Speak-Like-a-CEO-Full-Book-Shareable.pdf)
 - **Full Markdown Manuscript:** [`book/speak-like-a-ceo.md`](book/speak-like-a-ceo.md)
 - **Notion Press / Paperback Print Kit (PDF + 300 DPI Cover + Metadata):** [`print-kit/NOTION-PRESS-UPLOAD-KIT.md`](print-kit/NOTION-PRESS-UPLOAD-KIT.md)
 

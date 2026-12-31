@@ -2,11 +2,13 @@
   "author": "Gaurav Saini",
   "trimSizeInches": "5.5 x 8.5",
   "interiorPages": 130,
+  "shareableFullBookPages": 132,
   "paper": "cream",
   "spineWidthInches": 0.325,
   "fullWrapCoverInches": "11.575 x 8.75",
   "frontCover300DpiPx": "1688 x 2625",
   "interiorPdfBytes": 1895570,
+  "shareablePdfBytes": 1918160,
   "wrapPdfBytes": 67118,
   "frontPngBytes": 1165001
 }

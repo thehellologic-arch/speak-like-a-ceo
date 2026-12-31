@@ -1037,6 +1037,128 @@ def count_pdf_pages(pdf_path: Path) -> int:
     return len(re.findall(rb"/Type\s*/Page\b", data))
 
 
+def build_shareable_full_html(chapters, author_name: str) -> str:
+    """Single shareable PDF: Full-bleed Front Cover + Complete Interior + Full-bleed Back Cover."""
+    interior = build_interior_html(chapters, author_name, add_trailing_blank=False)
+    author_esc = html.escape(author_name.upper())
+    author_reg = html.escape(author_name)
+
+    cover_css = f"""
+  @page cover {{
+    size: {TRIM_W_IN}in {TRIM_H_IN}in;
+    margin: 0;
+    @top-center {{ content: none; }}
+    @bottom-center {{ content: none; }}
+  }}
+  .pdf-cover-front, .pdf-cover-back {{
+    page: cover;
+    break-after: page;
+    width: {TRIM_W_IN}in;
+    height: {TRIM_H_IN}in;
+    overflow: hidden;
+    color: #F8F7F4;
+    font-family: "Liberation Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }}
+  .pdf-cover-front {{
+    background: radial-gradient(circle at 82% 16%, #232B3D 0%, #10131A 56%, #090B10 100%);
+    padding: 0.58in 0.5in 0.55in 0.5in;
+  }}
+  .pdf-cover-back {{
+    break-before: page;
+    break-after: auto;
+    background: linear-gradient(135deg, #161B26 0%, #10131A 52%, #0B0E14 100%);
+    padding: 0.62in 0.52in 0.55in 0.52in;
+  }}
+  .cf-top {{ display: flex; align-items: center; gap: 8pt; }}
+  .cf-line {{ width: 28pt; height: 2pt; background: #D8A94B; }}
+  .cf-top span {{ font-size: 8.5pt; font-weight: 700; letter-spacing: 0.2em; color: #D8A94B; }}
+  .cf-title {{ margin-top: 26pt; font-size: 46pt; line-height: 0.96; font-weight: 700; color: #FFF; }}
+  .cf-ceo {{ font-size: 62pt; line-height: 0.95; font-weight: 700; color: #D8A94B; margin-top: 4pt; }}
+  .cf-sub {{
+    font-family: "Liberation Serif", Georgia, serif; font-style: italic;
+    font-size: 14pt; color: #E2E5EC; margin-top: 11pt;
+  }}
+  .cf-hinglish {{
+    display: inline-block; background: #D8A94B; color: #10131A;
+    font-size: 8.8pt; font-weight: 700; letter-spacing: 0.12em;
+    padding: 4pt 10pt; border-radius: 2.5pt; margin-top: 11pt;
+  }}
+  .cf-div {{ width: 100%; height: 1pt; background: linear-gradient(90deg, #D8A94B 0%, rgba(216,169,75,0.12) 100%); margin: 14pt 0 12pt; }}
+  .cf-pillars {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; }}
+  .cf-pil {{ border-left: 1.5pt solid #D8A94B; padding-left: 6pt; }}
+  .cf-pil .n {{ font-size: 13pt; font-weight: 700; color: #FFF; }}
+  .cf-pil .l {{ font-size: 7pt; color: #B5BCCB; margin-top: 2pt; line-height: 1.25; }}
+  .cf-foot {{ display: flex; flex-direction: column; gap: 8pt; }}
+  .cf-badge {{
+    display: inline-block; align-self: flex-start;
+    border: 0.8pt solid rgba(216,169,75,0.65); color: #E8C77B;
+    font-size: 7pt; font-weight: 700; letter-spacing: 0.12em;
+    padding: 4pt 8pt; border-radius: 2pt;
+  }}
+  .cf-author {{ font-size: 13.5pt; font-weight: 700; letter-spacing: 0.14em; color: #FFF; margin-top: 4pt; }}
+  .cb-hook {{ font-size: 14pt; font-weight: 700; line-height: 1.32; color: #D8A94B; margin-bottom: 12pt; }}
+  .cb-p {{ font-family: "Liberation Serif", Georgia, serif; font-size: 9.8pt; line-height: 1.52; color: #E2E5EC; margin-bottom: 10pt; }}
+  .cb-list {{ list-style: none; margin: 4pt 0 12pt; padding: 0; }}
+  .cb-list li {{ font-size: 9pt; line-height: 1.46; color: #F2F4F8; margin-bottom: 6.5pt; padding-left: 12pt; position: relative; }}
+  .cb-list li::before {{ content: "\\25A0"; color: #D8A94B; position: absolute; left: 0; top: 0; font-size: 7pt; }}
+  .cb-foot {{
+    border-top: 0.8pt solid rgba(216,169,75,0.45);
+    padding-top: 9pt; font-size: 8.5pt; line-height: 1.5; color: #C2C8D6;
+  }}
+  .cb-foot a {{ color: #D8A94B; text-decoration: none; }}
+"""
+
+    front_div = f"""
+  <section class="pdf-cover-front">
+    <div>
+      <div class="cf-top"><div class="cf-line"></div><span>NO GYAAN. ONLY ACTION.</span></div>
+      <div class="cf-title">SPEAK<br />LIKE A</div>
+      <div class="cf-ceo">CEO</div>
+      <div class="cf-sub">Padhne Wali Nahi, Bolne Wali Book</div>
+      <div class="cf-hinglish">IN HINGLISH &middot; HINDI + ENGLISH</div>
+      <div class="cf-div"></div>
+      <div class="cf-pillars">
+        <div class="cf-pil"><div class="n">13</div><div class="l">Executive<br />Frameworks</div></div>
+        <div class="cf-pil"><div class="n">65</div><div class="l">Normal vs Pro<br />Scenarios</div></div>
+        <div class="cf-pil"><div class="n">8 Wks</div><div class="l">Measurable<br />Action Plan</div></div>
+      </div>
+    </div>
+    <div class="cf-foot">
+      <div class="cf-badge">FREE INTERACTIVE PRACTICE WEB APP INSIDE</div>
+      <div class="cf-author">{author_esc}</div>
+    </div>
+  </section>
+"""
+
+    back_div = f"""
+  <section class="pdf-cover-back">
+    <div>
+      <div class="cb-hook">Meeting mein dimaag mein best idea hota hai — par bolte waqt aawaz ruk jaati hai?</div>
+      <p class="cb-p">YouTube videos dekhkar aur communication books padhkar koi leader nahi banta — <strong>bolne se banta hai.</strong> <em>Speak Like a CEO</em> ek theory book nahi, ek <strong>8-Week Action Gym</strong> hai jo Indian engineers, managers, aur founders ke liye Hinglish mein likhi gayi hai.</p>
+      <ul class="cb-list">
+        <li><strong>13 Executive Frameworks:</strong> P.A.C.E. (voice), BLUF &amp; PREP, C.A.O. (meetings), A.C.P. (disagreement), D.O.D.R., S.B.I.N. (hard feedback), D.W.E.N., H.M.P., B.F.T.W. (KT sessions), P.V.A.C. (Q&amp;A), C.Q.F., S.C.R.L. (storytelling) &amp; S.C.Q.A. (2-min VP updates).</li>
+        <li><strong>65 "Normal vs Pro" Real Scenarios:</strong> Standups, client calls, KT walkthroughs, skip-level reviews, interviews — dekho normal insaan kya bolta hai aur CEO-level speaker kya bolta hai.</li>
+        <li><strong>Action Arenas &amp; 8-Week Measurable Plan:</strong> Har chapter mein script templates, video exercises, 5-point scorecards, aur free interactive web app access.</li>
+      </ul>
+    </div>
+    <div class="cb-foot">
+      <strong style="color:#FFF;">{author_reg}</strong><br />
+      Free Interactive Practice Web App:<br />
+      <a href="https://thehellologic-arch.github.io/speak-like-a-ceo/">https://thehellologic-arch.github.io/speak-like-a-ceo/</a><br />
+      Hinglish Edition &middot; Business &amp; Leadership Communication
+    </div>
+  </section>
+"""
+
+    doc = interior.replace("</style>", cover_css + "\n</style>", 1)
+    doc = doc.replace("<body>", "<body>\n" + front_div, 1)
+    doc = doc.replace("</body>", back_div + "\n</body>", 1)
+    return doc
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--author", default="Gaurav Saini", help="Author name printed on title, copyright, and cover")
@@ -1047,7 +1169,7 @@ def main():
     raw_md = SRC_MD.read_text(encoding="utf-8")
     chapters = parse_chapters(raw_md)
 
-    # 1. Build Interior PDF (ensure even page count for paperback printing)
+    # 1. Build Print-Only Interior PDF (no cover, even page count for Notion Press / Pothi)
     interior_pdf = OUT_DIR / "Speak-Like-a-CEO-Interior-5.5x8.5.pdf"
     html_doc = build_interior_html(chapters, args.author, add_trailing_blank=False)
     chrome_pdf(html_doc, interior_pdf)
@@ -1067,15 +1189,23 @@ def main():
     wrap_pdf = OUT_DIR / "Speak-Like-a-CEO-Full-Cover-Wrap.pdf"
     chrome_pdf(wrap_html, wrap_pdf)
 
+    # 4. Build Shareable Full Book PDF (Front Cover + Complete Interior + Back Cover)
+    share_pdf = OUT_DIR / "Speak-Like-a-CEO-Full-Book-Shareable.pdf"
+    share_html = build_shareable_full_html(chapters, args.author)
+    chrome_pdf(share_html, share_pdf)
+    share_pages = count_pdf_pages(share_pdf)
+
     specs = {
         "author": args.author,
         "trimSizeInches": f"{TRIM_W_IN} x {TRIM_H_IN}",
         "interiorPages": pages,
+        "shareableFullBookPages": share_pages,
         "paper": args.paper,
         "spineWidthInches": spine_in,
         "fullWrapCoverInches": f"{wrap_w} x {wrap_h}",
         "frontCover300DpiPx": f"{fw} x {fh}",
         "interiorPdfBytes": interior_pdf.stat().st_size,
+        "shareablePdfBytes": share_pdf.stat().st_size,
         "wrapPdfBytes": wrap_pdf.stat().st_size,
         "frontPngBytes": front_png.stat().st_size,
     }
