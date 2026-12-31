@@ -658,6 +658,7 @@ def build_interior_html(chapters, author_name: str, add_trailing_blank: bool = F
     <div class="kicker">NO GYAAN. ONLY ACTION.</div>
     <h1>SPEAK LIKE<br />A CEO</h1>
     <p class="sub">Padhne Wali Nahi, Bolne Wali Book</p>
+    <p style="font-family: 'Liberation Sans', sans-serif; font-size: 8.5pt; font-weight: 700; letter-spacing: 0.14em; display: inline-block; border: 1pt solid #111; padding: 4pt 10pt; margin: 0 0 14pt;">HINGLISH EDITION (HINDI + ENGLISH)</p>
     <div class="rule"></div>
     <p class="meta-line">13 FRAMEWORKS &middot; 65 REAL SCENARIOS &middot; 8-WEEK ACTION PLAN</p>
     <p class="author">{author_esc}</p>
@@ -735,13 +736,21 @@ def build_front_cover_html(author_name: str) -> str:
     position: relative;
   }}
   .top-bar {{
-    display: flex; align-items: center; gap: 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 22px;
   }}
-  .top-bar .line {{ width: 92px; height: 6px; background: #D8A94B; }}
-  .top-bar span {{
-    font-size: 34px; font-weight: 700; letter-spacing: 0.22em; color: #D8A94B;
+  .top-left {{ display: flex; align-items: center; gap: 20px; }}
+  .top-left .line {{ width: 70px; height: 6px; background: #D8A94B; }}
+  .top-left span {{
+    font-size: 32px; font-weight: 700; letter-spacing: 0.18em; color: #D8A94B;
   }}
-  .title-block {{ margin-top: 90px; }}
+  .hinglish-pill {{
+    display: inline-block; align-self: flex-start;
+    background: #D8A94B; color: #10131A;
+    font-size: 36px; font-weight: 700; letter-spacing: 0.12em;
+    padding: 16px 34px; border-radius: 8px;
+    margin-top: 44px;
+  }}
+  .title-block {{ margin-top: 72px; }}
   .title-main {{
     font-size: 192px; line-height: 0.96; font-weight: 700; letter-spacing: -0.02em; color: #FFFFFF;
   }}
@@ -755,11 +764,11 @@ def build_front_cover_html(author_name: str) -> str:
     font-size: 58px;
     line-height: 1.3;
     color: #E2E5EC;
-    margin-top: 56px;
+    margin-top: 46px;
   }}
   .divider {{
     width: 100%; height: 3px; background: linear-gradient(90deg, #D8A94B 0%, rgba(216,169,75,0.12) 100%);
-    margin: 72px 0 54px;
+    margin: 56px 0 48px;
   }}
   .pillars {{
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
@@ -770,7 +779,7 @@ def build_front_cover_html(author_name: str) -> str:
   .pillar .num {{ font-size: 54px; font-weight: 700; color: #FFFFFF; line-height: 1.05; }}
   .pillar .lbl {{ font-size: 28px; color: #B5BCCB; margin-top: 8px; line-height: 1.25; }}
   .footer {{
-    margin-top: auto; padding-top: 90px;
+    margin-top: auto; padding-top: 70px;
     display: flex; flex-direction: column; gap: 22px;
   }}
   .badge {{
@@ -782,17 +791,18 @@ def build_front_cover_html(author_name: str) -> str:
   }}
   .author {{
     font-size: 56px; font-weight: 700; letter-spacing: 0.14em; color: #FFFFFF;
-    margin-top: 16px;
+    margin-top: 14px;
   }}
 </style></head>
 <body>
   <div class="cover">
     <div>
-      <div class="top-bar"><div class="line"></div><span>NO GYAAN. ONLY ACTION.</span></div>
+      <div class="top-bar"><div class="top-left"><div class="line"></div><span>NO GYAAN. ONLY ACTION.</span></div></div>
       <div class="title-block">
         <div class="title-main">SPEAK<br />LIKE A</div>
         <div class="title-ceo">CEO</div>
         <div class="subtitle">Padhne Wali Nahi, Bolne Wali Book</div>
+        <div class="hinglish-pill">IN HINGLISH &middot; HINDI + ENGLISH</div>
       </div>
       <div class="divider"></div>
       <div class="pillars">
@@ -802,7 +812,7 @@ def build_front_cover_html(author_name: str) -> str:
       </div>
     </div>
     <div class="footer">
-      <div class="badge">HINGLISH EDITION &middot; FREE INTERACTIVE WEB APP INSIDE</div>
+      <div class="badge">FREE INTERACTIVE PRACTICE WEB APP INSIDE</div>
       <div class="author">{author_esc}</div>
     </div>
   </div>
@@ -913,9 +923,16 @@ def build_full_wrap_cover_html(author_name: str, page_count: int, paper: str) ->
   .f-ceo {{ font-size: 62pt; line-height: 0.95; font-weight: 700; color: #D8A94B; margin-top: 4pt; }}
   .f-sub {{
     font-family: "Liberation Serif", Georgia, serif; font-style: italic;
-    font-size: 14pt; color: #E2E5EC; margin-top: 14pt;
+    font-size: 14pt; color: #E2E5EC; margin-top: 11pt;
   }}
-  .f-div {{ width: 100%; height: 1pt; background: linear-gradient(90deg, #D8A94B 0%, rgba(216,169,75,0.12) 100%); margin: 18pt 0 14pt; }}
+  .f-hinglish {{
+    display: inline-block;
+    background: #D8A94B; color: #10131A;
+    font-size: 8.8pt; font-weight: 700; letter-spacing: 0.12em;
+    padding: 4pt 10pt; border-radius: 2.5pt;
+    margin-top: 11pt;
+  }}
+  .f-div {{ width: 100%; height: 1pt; background: linear-gradient(90deg, #D8A94B 0%, rgba(216,169,75,0.12) 100%); margin: 14pt 0 12pt; }}
   .f-pillars {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; }}
   .f-pil {{ border-left: 1.5pt solid #D8A94B; padding-left: 6pt; }}
   .f-pil .n {{ font-size: 13pt; font-weight: 700; color: #FFF; }}
@@ -962,6 +979,7 @@ def build_full_wrap_cover_html(author_name: str, page_count: int, paper: str) ->
         <div class="f-title">SPEAK<br />LIKE A</div>
         <div class="f-ceo">CEO</div>
         <div class="f-sub">Padhne Wali Nahi, Bolne Wali Book</div>
+        <div class="f-hinglish">IN HINGLISH &middot; HINDI + ENGLISH</div>
         <div class="f-div"></div>
         <div class="f-pillars">
           <div class="f-pil"><div class="n">13</div><div class="l">Executive<br />Frameworks</div></div>
@@ -970,7 +988,7 @@ def build_full_wrap_cover_html(author_name: str, page_count: int, paper: str) ->
         </div>
       </div>
       <div class="f-foot">
-        <div class="f-badge">HINGLISH EDITION &middot; FREE WEB APP INSIDE</div>
+        <div class="f-badge">FREE INTERACTIVE PRACTICE WEB APP INSIDE</div>
         <div class="f-author">{author_esc}</div>
       </div>
     </div>
