@@ -66,10 +66,10 @@ Ab padhna band karo. Bolna shuru karo.
 
 ---
 
-## 4. Copy-Paste Author Bio Template (Edit Brackets Before Pasting)
+## 4. Copy-Paste Author Bio (Ready for Notion Press & Back Cover)
 
 ```text
-[Your Name] is a [Your Role, e.g., software engineer / engineering leader / builder] and communication practitioner who wrote "Speak Like a CEO" to solve one real gap in Indian workplaces: smart professionals losing visibility and leadership growth simply because nobody ever gave them a practical, Hinglish action system to practice speaking. Alongside this paperback, [he/she/they] built a free interactive practice web app so readers can turn frameworks into daily habits.
+Gaurav Saini is a Software Engineer by passion with real-world industry experience working across engineering and business teams. Over the years, he saw countless talented engineers and new joiners struggle—not because they lacked technical skill, but because nobody ever taught them how to communicate clearly in standups, KT sessions, design reviews, and leadership meetings. "Speak Like a CEO" brings together his practical industry learnings, real workplace mistakes observed on the job, and action-first frameworks so every professional can stop just reading theory and start speaking with clarity and confidence.
 ```
 
 ---

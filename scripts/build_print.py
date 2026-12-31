@@ -701,8 +701,8 @@ def build_interior_html(chapters, author_name: str, add_trailing_blank: bool = F
   <!-- End Matter: About the Author + Companion App -->
   <section class="front-page end-box">
     <h2>About the Author</h2>
-    <p><strong>{author_esc}</strong> is a practitioner, builder, and communication coach who created <em>Speak Like a CEO</em> to solve one real problem in Indian tech and corporate teams: brilliant professionals losing visibility and leadership opportunities simply because nobody ever taught them <em>how to practice speaking</em>—only how to read theory.</p>
-    <p>Combining global executive communication standards with everyday Indian workplace realities—from daily standups and KT walkthroughs to skip-level VP reviews and tough feedback—this book turns leadership speaking into an 8-week measurable habit.</p>
+    <p><strong>{author_esc}</strong> is a Software Engineer by passion with real-world industry experience working across engineering and business teams. Over the years, he saw countless talented engineers and new joiners hold back in meetings—not because they lacked technical skill, but because nobody ever taught them how to communicate clearly in standups, KT sessions, design reviews, and leadership calls.</p>
+    <p><em>Speak Like a CEO</em> is a collection of his practical industry learnings, mistakes observed on the job, and tested communication frameworks—built as an 8-week action system so every professional can stop just reading theory and start speaking with clarity and confidence.</p>
     <div class="web-card">
       <h3 style="margin-top:0;">Continue Your Practice Online (Free)</h3>
       <p style="margin-bottom:4pt;">Use the interactive Course, 65 Normal-vs-Pro Scenarios, Blind-Recall Trainer, Daily Drill Camera Studio, and Progress Charts at:</p>
@@ -1023,7 +1023,7 @@ def count_pdf_pages(pdf_path: Path) -> int:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--author", default="[Author Name]", help="Author name printed on title, copyright, and cover")
+    ap.add_argument("--author", default="Gaurav Saini", help="Author name printed on title, copyright, and cover")
     ap.add_argument("--paper", choices=["cream", "white"], default="cream", help="Paper type for spine calculation")
     args = ap.parse_args()
 
