@@ -70,6 +70,7 @@
       takesUsed,
       unlimited = false,
       maxSeconds = 60,
+      minSeconds = 5,
       onTakeComplete,
       onNotify
     } = opts;
@@ -233,6 +234,17 @@
         btnDownload.classList.remove("hidden");
 
         btnStop.classList.add("hidden");
+
+        if (minSeconds > 0 && elapsedSec < minSeconds) {
+          btnOpen.textContent = "Record Again";
+          btnOpen.classList.remove("hidden");
+          btnOpen.disabled = false;
+          statsBox.innerHTML = `<span style="font-size:12.5px; color:#b45309;"><strong>Recording bahut chhoti thi (${elapsedSec}s).</strong> Practice count hone ke liye kam se kam <strong>${minSeconds} seconds</strong> tak bolkar record karein.</span>`;
+          statsBox.classList.remove("hidden");
+          onNotify(`Kam se kam ${minSeconds} seconds bolkar record karein (abhi ${elapsedSec}s tha).`);
+          return;
+        }
+
         currentTakes += 1;
         btnOpen.textContent = currentTakes < MAX_TAKES ? "Record Another Take" : "Camera Done (3/3)";
         btnOpen.classList.remove("hidden");
@@ -260,9 +272,9 @@
           statsBox.classList.remove("hidden");
         }
 
-        if (onTakeComplete) onTakeComplete(currentTakes, stats);
+        if (onTakeComplete) onTakeComplete(currentTakes, stats, elapsedSec);
         onNotify(unlimited
-          ? `Drill take #${currentTakes} ready! Review playback & metrics.`
+          ? `Video take #${currentTakes} (${elapsedSec}s) recorded! Playback dekhein aur metrics check karein.`
           : `Take #${currentTakes} recorded! Watch playback, download, and upload as Unlisted/Public YouTube Short.`);
       };
 

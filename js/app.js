@@ -180,10 +180,12 @@
     const scriptDone = (chState.script || "").trim().length >= 20;
     const videoDone = !!Store.extractYouTubeId(chState.youtubeUrl) || !!chState.recordedLocally;
     const checkedCount = ch.scorecard.filter((_, i) => chState.scorecard[i]).length;
+    const MIN_PRACTICE_VIDEOS = 2;
+    const isScenarioVideoDone = (ps) => !!(ps && (ps.videoRecorded || Store.extractYouTubeId(ps.youtubeUrl)));
     const hasPractice = Array.isArray(ch.scenarios) && ch.scenarios.length > 0;
     const practiceState = chState.practice || {};
-    const practiceCount = hasPractice ? ch.scenarios.filter((_, i) => practiceState[i] && practiceState[i].done).length : 0;
-    const practiceDone = hasPractice && practiceCount === ch.scenarios.length;
+    const practiceCount = hasPractice ? ch.scenarios.filter((_, i) => isScenarioVideoDone(practiceState[i])).length : 0;
+    const practiceDone = hasPractice && practiceCount >= MIN_PRACTICE_VIDEOS;
     const step = (rawStep === "practice" && !hasPractice) ? "read" : rawStep;
 
     mainEl.innerHTML = `
@@ -260,49 +262,113 @@
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
     } else if (step === "practice") {
-      // Daily drill pool: scenarios from this chapter and all earlier chapters (spaced revision)
-      const pool = [];
-      CHAPTERS.forEach(c => {
-        if (c.num <= ch.num && Array.isArray(c.scenarios)) {
-          c.scenarios.forEach(s => pool.push({ ...s, badge: c.badge }));
-        }
-      });
+      let activeStudioIdx = null;
 
       const cardHtml = (s, i) => {
         const ps = practiceState[i] || {};
+        const vidDone = isScenarioVideoDone(ps);
+        const recallDone = !!(ps.recallDone && (ps.recallText || "").trim().length >= 20);
+        const takesLabel = ps.takes ? ` (${ps.takes} ${ps.takes === 1 ? "take" : "takes"})` : "";
+
         return `
           <div class="panel scenario" data-idx="${i}">
-            <p class="kicker">Scenario ${i + 1}${ps.done ? " · Practiced ✓" : ""}</p>
+            <div class="row-between" style="margin-bottom:6px;">
+              <p class="kicker" style="margin:0;">Scenario ${i + 1}</p>
+              <div class="pill-row">
+                <span class="status-pill ${vidDone ? "pill-ok" : "pill-req"}" data-vid-pill="${i}">
+                  ${vidDone ? `🎥 Video Recorded${takesLabel} ✓` : "🎥 Video Required"}
+                </span>
+                ${recallDone ? `<span class="status-pill pill-ok" data-rec-pill="${i}">✍️ Bina-Dekhe Likha ✓</span>` : `<span class="status-pill pill-muted hidden" data-rec-pill="${i}"></span>`}
+              </div>
+            </div>
             <h2 class="panel-title">${escapeHtml(s.title)}</h2>
             <p><strong>Situation:</strong> ${escapeHtml(s.situation)}</p>
             <p class="normal-line"><strong>❌ Normal banda:</strong> ${escapeHtml(s.normal)}</p>
-            <div class="field">
-              <label for="pr_${i}">Tumhari baari: framework use karke Pro version pehle <strong>zor se bolo</strong>, phir yahan likho</label>
-              <textarea id="pr_${i}" class="textarea pr-input" rows="3" data-idx="${i}" placeholder="Mera Pro version...">${escapeHtml(ps.text || "")}</textarea>
+
+            <div class="draft-wrap" data-draft-wrap="${i}">
+              <div class="field" style="margin-bottom:10px;">
+                <label for="pr_${i}">1. Pehli Try (Optional notes — bolne se pehle rough points likh sakte ho)</label>
+                <textarea id="pr_${i}" class="textarea pr-input" rows="2" data-idx="${i}" placeholder="Rough points ya pehli try...">${escapeHtml(ps.text || "")}</textarea>
+              </div>
             </div>
-            <details class="helper pro-reveal" ${ps.revealed ? "open" : ""} data-idx="${i}">
-              <summary>✅ ${escapeHtml(s.proLabel || "Pro aise bolta hai")} — compare karo</summary>
+
+            <div class="practice-video-bar">
+              <button type="button" class="btn ${vidDone ? "" : "btn-primary"} btn-sm open-sc-cam" data-idx="${i}">
+                ${vidDone ? "🎥 Re-record Video" : "🎥 Record Video to Practice (Mandatory)"}
+              </button>
+              <span class="panel-desc" style="margin:0; font-size:12.5px;">Min 5 sec recording required — bina video record kiye practice count nahi hogi.</span>
+            </div>
+            <div class="sc-studio-mount hidden" data-studio-mount="${i}"></div>
+
+            <details class="helper phone-fallback" style="margin-top:10px;">
+              <summary>Camera nahi hai? Phone par record karke YouTube link attach karo</summary>
+              <div class="helper-body">
+                <div class="yt-input-row">
+                  <input type="url" class="input sc-yt-inp" data-idx="${i}" placeholder="https://youtube.com/shorts/..." value="${escapeHtml(ps.youtubeUrl || "")}" />
+                  <button type="button" class="btn btn-sm sc-yt-save" data-idx="${i}">Attach Link</button>
+                </div>
+              </div>
+            </details>
+
+            <details class="helper pro-reveal" ${ps.revealed ? "open" : ""} data-idx="${i}" data-pro-box="${i}">
+              <summary>✅ ${escapeHtml(s.proLabel || "Pro aise bolta hai")} — dekhkar compare karo</summary>
               <div class="helper-body">
                 <p class="pro-line">${escapeHtml(s.pro)}</p>
                 ${s.why ? `<p class="panel-desc" style="margin:8px 0 0;"><strong>Kyun kaam karta hai:</strong> ${escapeHtml(s.why)}</p>` : ""}
               </div>
             </details>
-            <label class="check-row" style="margin-top:10px;">
-              <input type="checkbox" class="pr-done" data-idx="${i}" ${ps.done ? "checked" : ""} />
-              Maine ye scenario bolkar practice kar liya
-            </label>
+
+            <div class="recall-zone" data-recall-zone="${i}">
+              <div class="recall-locked ${ps.revealed ? "hidden" : ""}" data-recall-locked="${i}">
+                <p class="panel-desc" style="margin:0;">✍️ <strong>Firse Bina Dekhe Likho:</strong> Pehle upar <em>"✅ Pro aise bolta hai"</em> kholkar padho — uske baad bina dekhe likhne ka option unlock hoga.</p>
+              </div>
+
+              <div class="recall-unlocked ${ps.revealed ? "" : "hidden"}" data-recall-unlocked="${i}">
+                <div class="row-between" style="margin-bottom:8px;">
+                  <span style="font-size:13px; font-weight:600;">✍️ Firse Bina Dekhe Likho (Pro Version From Memory)</span>
+                  <button type="button" class="btn btn-sm start-recall-btn" data-idx="${i}">
+                    ${recallDone ? "✍️ Firse Try Karo (Blind Mode)" : "✍️ Start Bina-Dekhe Likho"}
+                  </button>
+                </div>
+
+                <div class="recall-editor hidden" data-recall-editor="${i}">
+                  <p class="recall-banner">🔒 Blind Mode ON — Pro version chhupa diya gaya hai. Ab bina dekhe apne words mein poora Pro response likho:</p>
+                  <textarea class="textarea recall-input" rows="3" data-idx="${i}" placeholder="Bina dekhe apna Pro version yahan likho (min 20 characters)...">${escapeHtml(ps.recallText || "")}</textarea>
+                  <div class="btn-row" style="margin-top:8px;">
+                    <button type="button" class="btn btn-primary btn-sm save-recall-btn" data-idx="${i}">✓ Save &amp; Compare with Pro</button>
+                    <button type="button" class="btn btn-ghost btn-sm cancel-recall-btn" data-idx="${i}">Cancel</button>
+                  </div>
+                </div>
+
+                <div class="recall-compare ${recallDone ? "" : "hidden"}" data-recall-compare="${i}">
+                  <div class="compare-two">
+                    <div class="compare-box">
+                      <div class="compare-label">✍️ Tumne Bina Dekhe Likha</div>
+                      <p class="recall-saved-text" data-recall-saved="${i}">${escapeHtml(ps.recallText || "")}</p>
+                    </div>
+                    <div class="compare-box">
+                      <div class="compare-label">✅ Pro Version</div>
+                      <p style="margin:0; font-size:13.5px;">${escapeHtml(s.pro)}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>`;
       };
 
       stepBody.innerHTML = `
         <div class="panel">
-          <h2 class="panel-title">Practice Arena — Normal vs Pro</h2>
-          <p class="panel-desc">Har scenario: Normal line padho → Pro version dekhne se <strong>pehle</strong> khud bolo → phir compare karo. Yahan unlimited takes hain.</p>
-          <div class="row-between">
-            <span class="panel-desc" style="margin:0;">${practiceCount}/${ch.scenarios.length} practiced</span>
-            <button type="button" id="drillBtn" class="btn btn-sm">🎲 Daily Drill: Random Scenario</button>
+          <div class="row-between" style="margin-bottom:6px;">
+            <h2 class="panel-title" style="margin:0;">Practice Arena — Normal vs Pro (Video Enforced)</h2>
+            <span id="practiceProgressBadge" class="progress-text">${practiceCount}/${ch.scenarios.length} videos recorded (min ${MIN_PRACTICE_VIDEOS} required)</span>
           </div>
-          <div id="drillBox"></div>
+          <p class="panel-desc" style="margin-bottom:10px;">
+            <strong>4-Step Loop:</strong> (1) Normal line padho → (2) <strong>Camera par apna video record karo</strong> (mandatory, unlimited takes) → (3) Pro version dekho → (4) <strong>Firse bina dekhe likho</strong> aur Pro version se compare karo!
+          </p>
+          <div class="btn-row">
+            <button type="button" id="goDailyDrillBtn" class="btn btn-sm">🎲 Open Daily Drill Gym &rarr;</button>
+          </div>
         </div>
         ${ch.scenarios.map(cardHtml).join("")}
         <div class="step-footer">
@@ -315,37 +381,204 @@
         const cur = { ...(Store.getChapter(ch.id).practice || {}) };
         cur[i] = { ...(cur[i] || {}), ...patch };
         Store.updateChapter(ch.id, { practice: cur });
+        return cur[i];
       };
+
+      const refreshPracticeProgress = () => {
+        const curP = Store.getChapter(ch.id).practice || {};
+        const cnt = ch.scenarios.filter((_, idx) => isScenarioVideoDone(curP[idx])).length;
+        const badge = document.getElementById("practiceProgressBadge");
+        if (badge) badge.textContent = `${cnt}/${ch.scenarios.length} videos recorded (min ${MIN_PRACTICE_VIDEOS} required)`;
+        const stepBtnNum = mainEl.querySelector('.step-btn[data-step="practice"] .step-num');
+        if (stepBtnNum) stepBtnNum.textContent = `Step 2 ${cnt >= MIN_PRACTICE_VIDEOS ? "· ✓" : `· ${cnt}/${ch.scenarios.length}`}`;
+      };
+
+      const markVideoDoneUI = (idx, ps) => {
+        const pill = stepBody.querySelector(`[data-vid-pill="${idx}"]`);
+        const takesTxt = ps.takes ? ` (${ps.takes} ${ps.takes === 1 ? "take" : "takes"})` : "";
+        if (pill) {
+          pill.className = "status-pill pill-ok";
+          pill.textContent = `🎥 Video Recorded${takesTxt} ✓`;
+        }
+        const camBtn = stepBody.querySelector(`.open-sc-cam[data-idx="${idx}"]`);
+        if (camBtn) {
+          camBtn.classList.remove("btn-primary");
+          camBtn.textContent = "🎥 Re-record Video";
+        }
+        refreshPracticeProgress();
+      };
+
+      // Rough draft auto-save
       stepBody.querySelectorAll(".pr-input").forEach(t => {
         t.addEventListener("input", () => savePractice(t.dataset.idx, { text: t.value }));
       });
-      stepBody.querySelectorAll(".pro-reveal").forEach(d => {
-        d.addEventListener("toggle", () => { if (d.open) savePractice(d.dataset.idx, { revealed: true }); });
-      });
-      stepBody.querySelectorAll(".pr-done").forEach(c => {
-        c.addEventListener("change", () => {
-          savePractice(c.dataset.idx, { done: c.checked });
-          renderCourse();
+
+      // Open in-card Camera Studio (only 1 camera active at a time)
+      stepBody.querySelectorAll(".open-sc-cam").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.idx);
+          const mountEl = stepBody.querySelector(`[data-studio-mount="${idx}"]`);
+          if (activeStudioIdx === idx && !mountEl.classList.contains("hidden")) {
+            Recorder.cleanup();
+            mountEl.innerHTML = "";
+            mountEl.classList.add("hidden");
+            activeStudioIdx = null;
+            return;
+          }
+          if (activeStudioIdx !== null) {
+            Recorder.cleanup();
+            const prevMount = stepBody.querySelector(`[data-studio-mount="${activeStudioIdx}"]`);
+            if (prevMount) { prevMount.innerHTML = ""; prevMount.classList.add("hidden"); }
+          }
+          activeStudioIdx = idx;
+          mountEl.classList.remove("hidden");
+          const psNow = (Store.getChapter(ch.id).practice || {})[idx] || {};
+          const s = ch.scenarios[idx];
+          Recorder.mount(mountEl, {
+            chapterId: `${ch.id}-sc${idx + 1}`,
+            ytTitle: `SLAC-${ch.badge.replace(/\s+/g, "")}-Scenario-${idx + 1}`,
+            scriptText: psNow.recallText || psNow.text || "",
+            takesUsed: psNow.takes || 0,
+            unlimited: true,
+            maxSeconds: 60,
+            minSeconds: 5,
+            onTakeComplete: (takes, stats, sec) => {
+              const updated = savePractice(idx, {
+                videoRecorded: true,
+                done: true,
+                takes,
+                lastDuration: sec,
+                lastWpm: stats ? stats.wpm : ""
+              });
+              markVideoDoneUI(idx, updated);
+              showToast(`Scenario ${idx + 1} video recorded (${sec}s) — Practiced ✓!`);
+            },
+            onNotify: showToast
+          });
+          mountEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
         });
       });
 
-      document.getElementById("drillBtn").addEventListener("click", () => {
-        const s = pool[Math.floor(Math.random() * pool.length)];
-        document.getElementById("drillBox").innerHTML = `
-          <div class="drill-card">
-            <p class="kicker">${escapeHtml(s.badge)} · 60-second drill</p>
-            <p><strong>${escapeHtml(s.title)}:</strong> ${escapeHtml(s.situation)}</p>
-            <p class="normal-line"><strong>❌ Normal:</strong> ${escapeHtml(s.normal)}</p>
-            <p class="panel-desc">Phone par record karke 60 second mein Pro version bolo. Phir dekho:</p>
-            <details class="helper"><summary>✅ Pro version</summary><div class="helper-body"><p class="pro-line">${escapeHtml(s.pro)}</p></div></details>
-          </div>`;
+      // Phone fallback: attach YouTube link for a scenario
+      stepBody.querySelectorAll(".sc-yt-save").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.idx);
+          const inp = stepBody.querySelector(`.sc-yt-inp[data-idx="${idx}"]`);
+          const url = (inp.value || "").trim();
+          if (!Store.extractYouTubeId(url)) {
+            showToast("Valid YouTube / Shorts URL paste karein (e.g. youtube.com/shorts/...).");
+            return;
+          }
+          const updated = savePractice(idx, { youtubeUrl: url, videoRecorded: true, done: true });
+          markVideoDoneUI(idx, updated);
+          showToast(`Scenario ${idx + 1} video link attached — Practiced ✓!`);
+        });
+      });
+
+      // Reveal Pro version -> unlock Blind Recall ("Firse Bina Dekhe Likho")
+      stepBody.querySelectorAll(".pro-reveal").forEach(d => {
+        d.addEventListener("toggle", () => {
+          if (d.open) {
+            const idx = d.dataset.idx;
+            savePractice(idx, { revealed: true });
+            const lockedEl = stepBody.querySelector(`[data-recall-locked="${idx}"]`);
+            const unlockedEl = stepBody.querySelector(`[data-recall-unlocked="${idx}"]`);
+            if (lockedEl) lockedEl.classList.add("hidden");
+            if (unlockedEl) unlockedEl.classList.remove("hidden");
+          }
+        });
+      });
+
+      // Start Blind Recall mode: hide Pro version + initial draft so user genuinely writes without looking
+      stepBody.querySelectorAll(".start-recall-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = btn.dataset.idx;
+          const proBox = stepBody.querySelector(`[data-pro-box="${idx}"]`);
+          const draftWrap = stepBody.querySelector(`[data-draft-wrap="${idx}"]`);
+          const ed = stepBody.querySelector(`[data-recall-editor="${idx}"]`);
+          const cmp = stepBody.querySelector(`[data-recall-compare="${idx}"]`);
+          if (proBox) { proBox.open = false; proBox.classList.add("hidden"); }
+          if (draftWrap) draftWrap.classList.add("hidden");
+          if (cmp) cmp.classList.add("hidden");
+          if (ed) {
+            ed.classList.remove("hidden");
+            const ta = ed.querySelector(".recall-input");
+            if (ta) ta.focus();
+          }
+          btn.classList.add("hidden");
+        });
+      });
+
+      stepBody.querySelectorAll(".cancel-recall-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = btn.dataset.idx;
+          const proBox = stepBody.querySelector(`[data-pro-box="${idx}"]`);
+          const draftWrap = stepBody.querySelector(`[data-draft-wrap="${idx}"]`);
+          const ed = stepBody.querySelector(`[data-recall-editor="${idx}"]`);
+          const startBtn = stepBody.querySelector(`.start-recall-btn[data-idx="${idx}"]`);
+          const cmp = stepBody.querySelector(`[data-recall-compare="${idx}"]`);
+          const psNow = (Store.getChapter(ch.id).practice || {})[idx] || {};
+          if (proBox) proBox.classList.remove("hidden");
+          if (draftWrap) draftWrap.classList.remove("hidden");
+          if (ed) ed.classList.add("hidden");
+          if (startBtn) startBtn.classList.remove("hidden");
+          if (cmp && psNow.recallDone) cmp.classList.remove("hidden");
+        });
+      });
+
+      stepBody.querySelectorAll(".save-recall-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = btn.dataset.idx;
+          const ed = stepBody.querySelector(`[data-recall-editor="${idx}"]`);
+          const ta = ed.querySelector(".recall-input");
+          const val = (ta.value || "").trim();
+          if (val.length < 20) {
+            showToast("Kam se kam 1-2 poori lines bina dekhe likho (min 20 characters).");
+            ta.focus();
+            return;
+          }
+          savePractice(idx, { recallText: val, recallDone: true });
+          const proBox = stepBody.querySelector(`[data-pro-box="${idx}"]`);
+          const draftWrap = stepBody.querySelector(`[data-draft-wrap="${idx}"]`);
+          const startBtn = stepBody.querySelector(`.start-recall-btn[data-idx="${idx}"]`);
+          const cmp = stepBody.querySelector(`[data-recall-compare="${idx}"]`);
+          const savedEl = stepBody.querySelector(`[data-recall-saved="${idx}"]`);
+          const recPill = stepBody.querySelector(`[data-rec-pill="${idx}"]`);
+
+          if (proBox) proBox.classList.remove("hidden");
+          if (draftWrap) draftWrap.classList.remove("hidden");
+          if (ed) ed.classList.add("hidden");
+          if (startBtn) { startBtn.textContent = "✍️ Firse Try Karo (Blind Mode)"; startBtn.classList.remove("hidden"); }
+          if (savedEl) savedEl.textContent = val;
+          if (cmp) cmp.classList.remove("hidden");
+          if (recPill) {
+            recPill.className = "status-pill pill-ok";
+            recPill.textContent = "✍️ Bina-Dekhe Likha ✓";
+          }
+          showToast("Saved! Apna blind version Pro version se compare karo — ab video re-record bhi kar sakte ho!");
+        });
+      });
+
+      document.getElementById("goDailyDrillBtn").addEventListener("click", () => {
+        Recorder.cleanup();
+        Store.setPref("view", "drill");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
       document.getElementById("backToRead").addEventListener("click", () => {
+        Recorder.cleanup();
         Store.setPref("activeStep", "read");
         renderCourse();
       });
       document.getElementById("nextToScriptP").addEventListener("click", () => {
+        const curP = Store.getChapter(ch.id).practice || {};
+        const cnt = ch.scenarios.filter((_, idx) => isScenarioVideoDone(curP[idx])).length;
+        if (cnt < MIN_PRACTICE_VIDEOS) {
+          showToast(`Pehle kam se kam ${MIN_PRACTICE_VIDEOS} scenarios video par record karo (${cnt}/${MIN_PRACTICE_VIDEOS} done)!`);
+          return;
+        }
+        Recorder.cleanup();
         Store.setPref("activeStep", "script");
         renderCourse();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -646,7 +879,14 @@
         const hasVideo = !!Store.extractYouTubeId(latest.youtubeUrl) || !!latest.recordedLocally;
         const hasScript = (latest.script || "").trim().length >= 10;
         const scDone = ch.scorecard.filter((_, i) => latest.scorecard[i]).length;
+        const practiceDoneCount = hasPractice
+          ? ch.scenarios.filter((_, i) => isScenarioVideoDone((latest.practice || {})[i])).length
+          : MIN_PRACTICE_VIDEOS;
 
+        if (hasPractice && practiceDoneCount < MIN_PRACTICE_VIDEOS) {
+          showToast(`Step 2 (Practice) mein kam se kam ${MIN_PRACTICE_VIDEOS} scenarios video par record karo (${practiceDoneCount}/${MIN_PRACTICE_VIDEOS} done)!`);
+          return;
+        }
         if (!hasScript && !hasVideo) {
           showToast("Accountability Check: Kam se kam apni script likho aur video record/attach karo!");
           return;
@@ -1037,18 +1277,19 @@
 
     const p = currentDrillPrompt;
     let lastDrillStats = null;
+    let drillVideoRecorded = false;
 
     mainEl.innerHTML = `
       <div class="container-narrow">
         <div class="lesson-header">
           <p class="kicker">Daily 5-Minute Gym · ${todayReps} reps today · ${totalReps} total reps</p>
           <h1 class="page-title">Daily Drill &amp; Progress</h1>
-          <p class="page-sub">Roz 5 minute impromptu practice (unlimited private takes), objective metrics chart, 8-week plan, aur real-world log.</p>
+          <p class="page-sub">Roz 5 minute impromptu practice (video recording mandatory — unlimited private takes), objective metrics chart, 8-week plan, aur real-world log.</p>
         </div>
 
         <div class="panel">
           <div class="row-between" style="margin-bottom:10px;">
-            <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → 60s Speak)</h2>
+            <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → Video Record)</h2>
             <div class="btn-row">
               <select id="drillPoolSel" class="select" style="width:auto; padding:5px 10px; font-size:12.5px;">
                 <option value="unlocked" ${drillPoolMode === "unlocked" ? "selected" : ""}>Unlocked (${unlockedScenarios.length})</option>
@@ -1060,23 +1301,58 @@
 
           ${p ? `
             <div class="drill-prompt-box">
-              <p class="kicker" style="margin-bottom:4px;">${escapeHtml(p.badge)} · ${escapeHtml(p.title)}</p>
+              <div class="row-between" style="margin-bottom:6px;">
+                <p class="kicker" style="margin:0;">${escapeHtml(p.badge)} · ${escapeHtml(p.title)}</p>
+                <span id="drillVidPill" class="status-pill pill-req">🎥 Video Required (min 5s)</span>
+              </div>
               <p style="margin:0 0 8px;"><strong>Situation:</strong> ${escapeHtml(p.situation)}</p>
               <p class="normal-line" style="margin:0 0 12px;"><strong>❌ Normal banda:</strong> ${escapeHtml(p.normal)}</p>
               <div class="row-between" style="margin-bottom:12px;">
                 <div class="btn-row">
                   <button type="button" id="thinkTimerBtn" class="btn btn-sm">⏱ Start 10s Think Timer</button>
-                  <button type="button" id="markDrillBtn" class="btn btn-primary btn-sm">✓ Mark Drill Done (+1 Rep)</button>
+                  <button type="button" id="markDrillBtn" class="btn btn-sm">🎥 Record Video First to Log Rep</button>
                 </div>
                 <span id="thinkTimerStatus" class="progress-text"></span>
               </div>
-              <details class="helper" style="margin-bottom:14px;">
-                <summary>✅ ${escapeHtml(p.proLabel || "Pro aise bolta hai")} — bolne ke BAAD compare karo</summary>
+              <details id="drillProDetails" class="helper" style="margin-bottom:12px;">
+                <summary>✅ ${escapeHtml(p.proLabel || "Pro aise bolta hai")} — video bolne ke BAAD compare karo</summary>
                 <div class="helper-body">
                   <p class="pro-line">${escapeHtml(p.pro)}</p>
                   ${p.why ? `<p class="panel-desc" style="margin:8px 0 0;"><strong>Kyun kaam karta hai:</strong> ${escapeHtml(p.why)}</p>` : ""}
                 </div>
               </details>
+
+              <div id="drillRecallZone" class="recall-zone" style="margin-bottom:14px;">
+                <div id="drillRecallLocked">
+                  <p class="panel-desc" style="margin:0;">✍️ <strong>Firse Bina Dekhe Likho:</strong> Pehle <em>"✅ Pro aise bolta hai"</em> kholkar padho — uske baad bina dekhe likhne ka option unlock hoga.</p>
+                </div>
+                <div id="drillRecallUnlocked" class="hidden">
+                  <div class="row-between" style="margin-bottom:6px;">
+                    <span style="font-size:13px; font-weight:600;">✍️ Firse Bina Dekhe Likho (Pro Version From Memory)</span>
+                    <button type="button" id="drillStartRecallBtn" class="btn btn-sm">✍️ Start Bina-Dekhe Likho</button>
+                  </div>
+                  <div id="drillRecallEditor" class="hidden">
+                    <p class="recall-banner">🔒 Blind Mode ON — Pro version chhupa diya gaya hai. Ab bina dekhe apna Pro response likho:</p>
+                    <textarea id="drillRecallInput" class="textarea" rows="3" style="min-height:80px;" placeholder="Bina dekhe apna Pro version likho (min 20 characters)..."></textarea>
+                    <div class="btn-row" style="margin-top:8px;">
+                      <button type="button" id="drillSaveRecallBtn" class="btn btn-primary btn-sm">✓ Save &amp; Compare with Pro</button>
+                      <button type="button" id="drillCancelRecallBtn" class="btn btn-ghost btn-sm">Cancel</button>
+                    </div>
+                  </div>
+                  <div id="drillRecallCompare" class="hidden">
+                    <div class="compare-two">
+                      <div class="compare-box">
+                        <div class="compare-label">✍️ Tumne Bina Dekhe Likha</div>
+                        <p id="drillRecallSaved" class="recall-saved-text"></p>
+                      </div>
+                      <div class="compare-box">
+                        <div class="compare-label">✅ Pro Version</div>
+                        <p style="margin:0; font-size:13.5px;">${escapeHtml(p.pro)}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           ` : ""}
 
@@ -1181,7 +1457,7 @@
       </div>
     `;
 
-    // Mount unlimited private recorder
+    // Mount unlimited private recorder (enforces min 5s before drill rep counts)
     Recorder.mount(document.getElementById("drillStudioMount"), {
       chapterId: p ? p.chId : "drill",
       ytTitle: p ? `SLAC-Drill-${p.title}` : "SLAC-Daily-Drill",
@@ -1189,11 +1465,77 @@
       takesUsed: 0,
       unlimited: true,
       maxSeconds: 60,
-      onTakeComplete: (_takes, stats) => {
+      minSeconds: 5,
+      onTakeComplete: (_takes, stats, sec) => {
         lastDrillStats = stats;
+        drillVideoRecorded = true;
+        const pill = document.getElementById("drillVidPill");
+        if (pill) {
+          pill.className = "status-pill pill-ok";
+          pill.textContent = `🎥 Video Recorded (${sec}s) ✓`;
+        }
+        const mBtn = document.getElementById("markDrillBtn");
+        if (mBtn) {
+          mBtn.classList.add("btn-primary");
+          mBtn.textContent = "✓ Mark Drill Done (+1 Rep)";
+        }
       },
       onNotify: showToast
     });
+
+    // Post-Pro Blind Recall inside Drill tab
+    const drillPro = document.getElementById("drillProDetails");
+    const drillRecLocked = document.getElementById("drillRecallLocked");
+    const drillRecUnlocked = document.getElementById("drillRecallUnlocked");
+    const drillStartRec = document.getElementById("drillStartRecallBtn");
+    const drillRecEditor = document.getElementById("drillRecallEditor");
+    const drillRecInput = document.getElementById("drillRecallInput");
+    const drillRecCompare = document.getElementById("drillRecallCompare");
+    const drillRecSaved = document.getElementById("drillRecallSaved");
+
+    if (drillPro) {
+      drillPro.addEventListener("toggle", () => {
+        if (drillPro.open) {
+          if (drillRecLocked) drillRecLocked.classList.add("hidden");
+          if (drillRecUnlocked) drillRecUnlocked.classList.remove("hidden");
+        }
+      });
+    }
+    if (drillStartRec) {
+      drillStartRec.addEventListener("click", () => {
+        if (drillPro) { drillPro.open = false; drillPro.classList.add("hidden"); }
+        if (drillRecCompare) drillRecCompare.classList.add("hidden");
+        drillRecEditor.classList.remove("hidden");
+        drillStartRec.classList.add("hidden");
+        drillRecInput.focus();
+      });
+    }
+    const drillCancelRec = document.getElementById("drillCancelRecallBtn");
+    if (drillCancelRec) {
+      drillCancelRec.addEventListener("click", () => {
+        if (drillPro) drillPro.classList.remove("hidden");
+        drillRecEditor.classList.add("hidden");
+        drillStartRec.classList.remove("hidden");
+      });
+    }
+    const drillSaveRec = document.getElementById("drillSaveRecallBtn");
+    if (drillSaveRec) {
+      drillSaveRec.addEventListener("click", () => {
+        const val = (drillRecInput.value || "").trim();
+        if (val.length < 20) {
+          showToast("Kam se kam 1-2 poori lines bina dekhe likho (min 20 characters).");
+          drillRecInput.focus();
+          return;
+        }
+        if (drillPro) drillPro.classList.remove("hidden");
+        drillRecEditor.classList.add("hidden");
+        drillStartRec.textContent = "✍️ Firse Try Karo (Blind Mode)";
+        drillStartRec.classList.remove("hidden");
+        drillRecSaved.textContent = val;
+        drillRecCompare.classList.remove("hidden");
+        showToast("Blind recall saved! Pro version se compare karo aur ek final video take record karo.");
+      });
+    }
 
     document.getElementById("drillPoolSel").addEventListener("change", (e) => {
       drillPoolMode = e.target.value;
@@ -1228,8 +1570,8 @@
           } else {
             clearInterval(thinkTimerId);
             thinkTimerId = null;
-            thinkStatus.textContent = "GO! Speak for 60 seconds now!";
-            showToast("Time's up — speak your Pro version now!");
+            thinkStatus.textContent = "GO! Camera par 60 seconds bolo!";
+            showToast("Time's up — ab camera par record karke bolo!");
           }
         }, 1000);
       });
@@ -1238,13 +1580,19 @@
     const markBtn = document.getElementById("markDrillBtn");
     if (markBtn) {
       markBtn.addEventListener("click", () => {
+        if (!drillVideoRecorded) {
+          showToast("Enforced: Pehle neeche Camera Studio mein kam se kam 5 second ka video record karo!");
+          const mount = document.getElementById("drillStudioMount");
+          if (mount) mount.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
         Store.logDrill({
           badge: p ? p.badge : "",
           title: p ? p.title : "",
           wpm: lastDrillStats ? lastDrillStats.wpm : "",
           fillersPerMin: lastDrillStats ? lastDrillStats.fillersPerMin : ""
         });
-        showToast("Drill rep logged! Consistency wins.");
+        showToast("Video drill rep logged! Consistency wins.");
         currentDrillPrompt = null;
         Recorder.cleanup();
         renderDrill();

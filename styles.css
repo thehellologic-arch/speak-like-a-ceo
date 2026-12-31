@@ -494,11 +494,69 @@ details.helper .helper-body {
 
 /* Practice Arena (Normal vs Pro) */
 .scenario p { font-size: 14px; line-height: 1.6; margin: 0 0 10px; }
-.scenario .textarea, .drill-card .textarea { min-height: 80px; }
+.scenario .textarea, .drill-card .textarea { min-height: 76px; }
 .normal-line { color: var(--ink-muted); border-left: 3px solid #c9a7a7; padding-left: 10px; }
 .pro-line { color: var(--ink); border-left: 3px solid var(--accent); padding-left: 10px; margin: 0; }
 .drill-card { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border); }
 .drill-card p { font-size: 14px; margin: 0 0 8px; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.status-pill {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.pill-ok { background: var(--success-soft); color: var(--success); border: 1px solid #bbf7d0; }
+.pill-req { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+.pill-muted { background: var(--surface-subtle); color: var(--ink-soft); border: 1px solid var(--border); }
+.practice-video-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+.sc-studio-mount {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+.recall-zone {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+.recall-banner {
+  font-size: 12.5px;
+  color: #92400e;
+  background: #fef3c7;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  margin: 0 0 8px !important;
+}
+.compare-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+.compare-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+.recall-saved-text {
+  margin: 0 !important;
+  font-size: 13.5px !important;
+  white-space: pre-wrap;
+  color: var(--ink);
+}
 
 /* Camera Studio */
 .studio-video-wrap {
@@ -841,7 +899,7 @@ details.helper .helper-body {
   .metrics-grid, .compare-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .rw-form {
+  .rw-form, .compare-two {
     grid-template-columns: 1fr;
   }
 }
