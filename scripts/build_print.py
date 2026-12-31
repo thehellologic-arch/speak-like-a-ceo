@@ -314,6 +314,8 @@ def build_interior_html(chapters, author_name: str, add_trailing_blank: bool = F
     color: #111;
     margin: 0;
     padding: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
   }}
 
   /* Front Matter Pages */
@@ -1037,38 +1039,66 @@ def count_pdf_pages(pdf_path: Path) -> int:
     return len(re.findall(rb"/Type\s*/Page\b", data))
 
 
-def build_shareable_full_html(chapters, author_name: str) -> str:
-    """Single shareable PDF: Full-bleed Front Cover + Complete Interior + Full-bleed Back Cover."""
-    interior = build_interior_html(chapters, author_name, add_trailing_blank=False)
+def build_standalone_cover_pdf_html(side: str, author_name: str) -> str:
+    """Standalone 1-page 5.5x8.5 full-bleed Front or Back Cover PDF (zero shrink-to-fit)."""
     author_esc = html.escape(author_name.upper())
     author_reg = html.escape(author_name)
+    if side == "front":
+        body = f"""
+  <div class="pdf-cover-front">
+    <div>
+      <div class="cf-top"><div class="cf-line"></div><span>NO GYAAN. ONLY ACTION.</span></div>
+      <div class="cf-title">SPEAK<br />LIKE A</div>
+      <div class="cf-ceo">CEO</div>
+      <div class="cf-sub">Padhne Wali Nahi, Bolne Wali Book</div>
+      <div class="cf-hinglish">IN HINGLISH &middot; HINDI + ENGLISH</div>
+      <div class="cf-div"></div>
+      <div class="cf-pillars">
+        <div class="cf-pil"><div class="n">13</div><div class="l">Executive<br />Frameworks</div></div>
+        <div class="cf-pil"><div class="n">65</div><div class="l">Normal vs Pro<br />Scenarios</div></div>
+        <div class="cf-pil"><div class="n">8 Wks</div><div class="l">Measurable<br />Action Plan</div></div>
+      </div>
+    </div>
+    <div class="cf-foot">
+      <div class="cf-badge">FREE INTERACTIVE PRACTICE WEB APP INSIDE</div>
+      <div class="cf-author">{author_esc}</div>
+    </div>
+  </div>"""
+    else:
+        body = f"""
+  <div class="pdf-cover-back">
+    <div>
+      <div class="cb-hook">Meeting mein dimaag mein best idea hota hai — par bolte waqt aawaz ruk jaati hai?</div>
+      <p class="cb-p">YouTube videos dekhkar aur communication books padhkar koi leader nahi banta — <strong>bolne se banta hai.</strong> <em>Speak Like a CEO</em> ek theory book nahi, ek <strong>8-Week Action Gym</strong> hai jo Indian engineers, managers, aur founders ke liye Hinglish mein likhi gayi hai.</p>
+      <ul class="cb-list">
+        <li><strong>13 Executive Frameworks:</strong> P.A.C.E. (voice), BLUF &amp; PREP, C.A.O. (meetings), A.C.P. (disagreement), D.O.D.R., S.B.I.N. (hard feedback), D.W.E.N., H.M.P., B.F.T.W. (KT sessions), P.V.A.C. (Q&amp;A), C.Q.F., S.C.R.L. (storytelling) &amp; S.C.Q.A. (2-min VP updates).</li>
+        <li><strong>65 "Normal vs Pro" Real Scenarios:</strong> Standups, client calls, KT walkthroughs, skip-level reviews, interviews — dekho normal insaan kya bolta hai aur CEO-level speaker kya bolta hai.</li>
+        <li><strong>Action Arenas &amp; 8-Week Measurable Plan:</strong> Har chapter mein script templates, video exercises, 5-point scorecards, aur free interactive web app access.</li>
+      </ul>
+    </div>
+    <div class="cb-foot">
+      <strong style="color:#FFF;">{author_reg}</strong><br />
+      Free Interactive Practice Web App:<br />
+      <a href="https://thehellologic-arch.github.io/speak-like-a-ceo/">https://thehellologic-arch.github.io/speak-like-a-ceo/</a><br />
+      Hinglish Edition &middot; Business &amp; Leadership Communication
+    </div>
+  </div>"""
 
-    cover_css = f"""
-  @page cover {{
-    size: {TRIM_W_IN}in {TRIM_H_IN}in;
-    margin: 0;
-    @top-center {{ content: none; }}
-    @bottom-center {{ content: none; }}
-  }}
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8" /><style>
+  @page {{ size: {TRIM_W_IN}in {TRIM_H_IN}in; margin: 0; }}
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  html, body {{ width: {TRIM_W_IN}in; height: {TRIM_H_IN}in; overflow: hidden; background: #10131A; }}
   .pdf-cover-front, .pdf-cover-back {{
-    page: cover;
-    break-after: page;
-    width: {TRIM_W_IN}in;
-    height: {TRIM_H_IN}in;
-    overflow: hidden;
-    color: #F8F7F4;
-    font-family: "Liberation Sans", sans-serif;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    width: {TRIM_W_IN}in; height: {TRIM_H_IN}in; overflow: hidden;
+    color: #F8F7F4; font-family: "Liberation Sans", sans-serif;
+    display: flex; flex-direction: column; justify-content: space-between;
   }}
   .pdf-cover-front {{
     background: radial-gradient(circle at 82% 16%, #232B3D 0%, #10131A 56%, #090B10 100%);
     padding: 0.58in 0.5in 0.55in 0.5in;
   }}
   .pdf-cover-back {{
-    break-before: page;
-    break-after: auto;
     background: linear-gradient(135deg, #161B26 0%, #10131A 52%, #0B0E14 100%);
     padding: 0.62in 0.52in 0.55in 0.52in;
   }}
@@ -1109,54 +1139,16 @@ def build_shareable_full_html(chapters, author_name: str) -> str:
     padding-top: 9pt; font-size: 8.5pt; line-height: 1.5; color: #C2C8D6;
   }}
   .cb-foot a {{ color: #D8A94B; text-decoration: none; }}
-"""
+</style></head><body>{body}</body></html>"""
 
-    front_div = f"""
-  <section class="pdf-cover-front">
-    <div>
-      <div class="cf-top"><div class="cf-line"></div><span>NO GYAAN. ONLY ACTION.</span></div>
-      <div class="cf-title">SPEAK<br />LIKE A</div>
-      <div class="cf-ceo">CEO</div>
-      <div class="cf-sub">Padhne Wali Nahi, Bolne Wali Book</div>
-      <div class="cf-hinglish">IN HINGLISH &middot; HINDI + ENGLISH</div>
-      <div class="cf-div"></div>
-      <div class="cf-pillars">
-        <div class="cf-pil"><div class="n">13</div><div class="l">Executive<br />Frameworks</div></div>
-        <div class="cf-pil"><div class="n">65</div><div class="l">Normal vs Pro<br />Scenarios</div></div>
-        <div class="cf-pil"><div class="n">8 Wks</div><div class="l">Measurable<br />Action Plan</div></div>
-      </div>
-    </div>
-    <div class="cf-foot">
-      <div class="cf-badge">FREE INTERACTIVE PRACTICE WEB APP INSIDE</div>
-      <div class="cf-author">{author_esc}</div>
-    </div>
-  </section>
-"""
 
-    back_div = f"""
-  <section class="pdf-cover-back">
-    <div>
-      <div class="cb-hook">Meeting mein dimaag mein best idea hota hai — par bolte waqt aawaz ruk jaati hai?</div>
-      <p class="cb-p">YouTube videos dekhkar aur communication books padhkar koi leader nahi banta — <strong>bolne se banta hai.</strong> <em>Speak Like a CEO</em> ek theory book nahi, ek <strong>8-Week Action Gym</strong> hai jo Indian engineers, managers, aur founders ke liye Hinglish mein likhi gayi hai.</p>
-      <ul class="cb-list">
-        <li><strong>13 Executive Frameworks:</strong> P.A.C.E. (voice), BLUF &amp; PREP, C.A.O. (meetings), A.C.P. (disagreement), D.O.D.R., S.B.I.N. (hard feedback), D.W.E.N., H.M.P., B.F.T.W. (KT sessions), P.V.A.C. (Q&amp;A), C.Q.F., S.C.R.L. (storytelling) &amp; S.C.Q.A. (2-min VP updates).</li>
-        <li><strong>65 "Normal vs Pro" Real Scenarios:</strong> Standups, client calls, KT walkthroughs, skip-level reviews, interviews — dekho normal insaan kya bolta hai aur CEO-level speaker kya bolta hai.</li>
-        <li><strong>Action Arenas &amp; 8-Week Measurable Plan:</strong> Har chapter mein script templates, video exercises, 5-point scorecards, aur free interactive web app access.</li>
-      </ul>
-    </div>
-    <div class="cb-foot">
-      <strong style="color:#FFF;">{author_reg}</strong><br />
-      Free Interactive Practice Web App:<br />
-      <a href="https://thehellologic-arch.github.io/speak-like-a-ceo/">https://thehellologic-arch.github.io/speak-like-a-ceo/</a><br />
-      Hinglish Edition &middot; Business &amp; Leadership Communication
-    </div>
-  </section>
-"""
-
-    doc = interior.replace("</style>", cover_css + "\n</style>", 1)
-    doc = doc.replace("<body>", "<body>\n" + front_div, 1)
-    doc = doc.replace("</body>", back_div + "\n</body>", 1)
-    return doc
+def merge_pdfs(pdf_paths: list[Path], out_pdf: Path):
+    from pypdf import PdfWriter
+    writer = PdfWriter()
+    for p in pdf_paths:
+        writer.append(str(p))
+    with out_pdf.open("wb") as f:
+        writer.write(f)
 
 
 def main():
@@ -1189,10 +1181,14 @@ def main():
     wrap_pdf = OUT_DIR / "Speak-Like-a-CEO-Full-Cover-Wrap.pdf"
     chrome_pdf(wrap_html, wrap_pdf)
 
-    # 4. Build Shareable Full Book PDF (Front Cover + Complete Interior + Back Cover)
+    # 4. Build Shareable Full Book PDF by merging standalone edge-to-edge Front + Interior + Back PDFs
     share_pdf = OUT_DIR / "Speak-Like-a-CEO-Full-Book-Shareable.pdf"
-    share_html = build_shareable_full_html(chapters, args.author)
-    chrome_pdf(share_html, share_pdf)
+    with tempfile.TemporaryDirectory() as td:
+        f_pdf = Path(td) / "front.pdf"
+        b_pdf = Path(td) / "back.pdf"
+        chrome_pdf(build_standalone_cover_pdf_html("front", args.author), f_pdf)
+        chrome_pdf(build_standalone_cover_pdf_html("back", args.author), b_pdf)
+        merge_pdfs([f_pdf, interior_pdf, b_pdf], share_pdf)
     share_pages = count_pdf_pages(share_pdf)
 
     specs = {
