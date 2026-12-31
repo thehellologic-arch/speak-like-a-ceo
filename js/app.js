@@ -300,17 +300,7 @@
             </div>
             <div class="sc-studio-mount hidden" data-studio-mount="${i}"></div>
 
-            <details class="helper phone-fallback" style="margin-top:10px;">
-              <summary>Camera nahi hai? Phone par record karke YouTube link attach karo</summary>
-              <div class="helper-body">
-                <div class="yt-input-row">
-                  <input type="url" class="input sc-yt-inp" data-idx="${i}" placeholder="https://youtube.com/shorts/..." value="${escapeHtml(ps.youtubeUrl || "")}" />
-                  <button type="button" class="btn btn-sm sc-yt-save" data-idx="${i}">Attach Link</button>
-                </div>
-              </div>
-            </details>
-
-            <details class="helper pro-reveal" ${ps.revealed ? "open" : ""} data-idx="${i}" data-pro-box="${i}">
+            <details class="helper pro-reveal" style="margin-top:10px;" ${ps.revealed ? "open" : ""} data-idx="${i}" data-pro-box="${i}">
               <summary>✅ ${escapeHtml(s.proLabel || "Pro aise bolta hai")} — dekhkar compare karo</summary>
               <div class="helper-body">
                 <p class="pro-line">${escapeHtml(s.pro)}</p>
@@ -456,22 +446,6 @@
             onNotify: showToast
           });
           mountEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        });
-      });
-
-      // Phone fallback: attach YouTube link for a scenario
-      stepBody.querySelectorAll(".sc-yt-save").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const idx = Number(btn.dataset.idx);
-          const inp = stepBody.querySelector(`.sc-yt-inp[data-idx="${idx}"]`);
-          const url = (inp.value || "").trim();
-          if (!Store.extractYouTubeId(url)) {
-            showToast("Valid YouTube / Shorts URL paste karein (e.g. youtube.com/shorts/...).");
-            return;
-          }
-          const updated = savePractice(idx, { youtubeUrl: url, videoRecorded: true, done: true });
-          markVideoDoneUI(idx, updated);
-          showToast(`Scenario ${idx + 1} video link attached — Practiced ✓!`);
         });
       });
 
