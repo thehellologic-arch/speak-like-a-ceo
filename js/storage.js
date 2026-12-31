@@ -35,15 +35,24 @@
     }
   ];
 
+  function todayISO() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
   function defaultData() {
     return {
       userName: "You",
+      buddyName: "",
+      startDate: todayISO(),
       view: "course",
       activeChapterId: "chapter-0",
-      activeStep: "read", // read | script | video
+      activeStep: "read", // read | practice | script | video
       bookTheme: "sepia",
       bookFontSize: 18,
-      chapters: {}, // { [chId]: { reflections: {}, script: "", youtubeUrl: "", visibility: "Unlisted", scorecard: {}, microMissionDone: false, completed: false, skipped: false, takesUsed: 0 } }
+      chapters: {},
+      drillLog: [],
+      realWorldLog: [],
       communityPosts: SAMPLE_POSTS.slice()
     };
   }
@@ -56,7 +65,10 @@
       return {
         ...defaultData(),
         ...parsed,
+        startDate: parsed.startDate || todayISO(),
         chapters: parsed.chapters || {},
+        drillLog: Array.isArray(parsed.drillLog) ? parsed.drillLog : [],
+        realWorldLog: Array.isArray(parsed.realWorldLog) ? parsed.realWorldLog : [],
         communityPosts: Array.isArray(parsed.communityPosts) && parsed.communityPosts.length
           ? parsed.communityPosts
           : SAMPLE_POSTS.slice()
@@ -84,8 +96,16 @@
         completed: false,
         skipped: false,
         takesUsed: 0,
-        recordedLocally: false
+        recordedLocally: false,
+        metrics: { fillersPerMin: "", wpm: "", secToPoint: "", pauses: "" },
+        buddyFeedback: { clarity: "", confidence: "", structure: "" }
       };
+    }
+    if (!state.chapters[chId].metrics) {
+      state.chapters[chId].metrics = { fillersPerMin: "", wpm: "", secToPoint: "", pauses: "" };
+    }
+    if (!state.chapters[chId].buddyFeedback) {
+      state.chapters[chId].buddyFeedback = { clarity: "", confidence: "", structure: "" };
     }
     return state.chapters[chId];
   }
@@ -131,6 +151,46 @@
       ch.scorecard[idx] = val;
       persist();
     },
+    setMetrics(chId, patch) {
+      const ch = ensureChapter(chId);
+      Object.assign(ch.metrics, patch);
+      persist();
+      return ch.metrics;
+    },
+    setBuddyFeedback(chId, patch) {
+      const ch = ensureChapter(chId);
+      Object.assign(ch.buddyFeedback, patch);
+      persist();
+      return ch.buddyFeedback;
+    },
+    logDrill(entry) {
+      state.drillLog.unshift({
+        id: "drill-" + Date.now(),
+        date: todayISO(),
+        badge: entry.badge || "",
+        title: entry.title || "",
+        wpm: entry.wpm || "",
+        fillersPerMin: entry.fillersPerMin !== undefined ? entry.fillersPerMin : ""
+      });
+      if (state.drillLog.length > 200) state.drillLog.length = 200;
+      persist();
+    },
+    addRealWorldLog(entry) {
+      state.realWorldLog.unshift({
+        id: "rw-" + Date.now(),
+        date: todayISO(),
+        framework: entry.framework || "P.A.C.E.",
+        level: entry.level || "L2 Standup",
+        note: (entry.note || "").trim()
+      });
+      if (state.realWorldLog.length > 200) state.realWorldLog.length = 200;
+      persist();
+    },
+    deleteRealWorldLog(id) {
+      state.realWorldLog = state.realWorldLog.filter(x => x.id !== id);
+      persist();
+    },
+    todayISO,
     isUnlocked(chapterIndex, allChapters) {
       if (chapterIndex <= 0) return true;
       const ch = allChapters[chapterIndex];

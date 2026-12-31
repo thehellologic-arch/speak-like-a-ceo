@@ -14,34 +14,36 @@
 
 ---
 
-## Curriculum (Chapters 0–12 + 1-Page CEO Cheat Sheet)
+## Curriculum (Chapters 0–14 + 1-Page CEO Cheat Sheet)
 
 | # | Chapter | Framework |
 | :-: | :--- | :---: |
-| **0** | Ye Book Padhne Ke Liye Nahi Hai *(Manifesto, Contract & Camera Protocol)* | Max-3-Takes |
-| **1** | Leader Jaisa Sound Kaise Karein *(Voice, Pace, Pauses & Fillers)* | **P.A.C.E.** |
+| **0** | Ye Book Padhne Ke Liye Nahi Hai *(3 Master Principles, 8-Week Plan, Buddy & 60s Routine)* | Max-3-Takes |
+| **1** | Leader Jaisa Sound Kaise Karein *(Voice, Pace, Pauses, Vocal Variety & Fillers)* | **P.A.C.E.** |
 | **2** | Apne Thoughts Clearly Kaise Share Karein *(Rambling Band Karo)* | **BLUF / PREP** |
-| **3** | Meeting Kaise Start Karein *(First 60 Seconds)* | **C.A.O.** |
-| **4** | Meeting Mein Discuss Kaise Karein *(Smart Disagreement & Floor-Holding)* | **A.C.P.** |
-| **5** | Meeting Ke Baad Team Ko Brief Kaise Karein *(Zero Confusion)* | **D.O.D.R.** |
-| **6** | Hard Feedback Kaise Dein *(Direct & Respectful)* | **S.B.I.N.** |
+| **3** | Meeting Kaise Start Karein *(First 60 Seconds & Virtual Presence)* | **C.A.O.** |
+| **4** | Meeting Mein Discuss Kaise Karein *(Smart Disagreement, Floor-Holding & Active Listening)* | **A.C.P.** |
+| **5** | Meeting Ke Baad Team Ko Brief Kaise Karein *(Ownership & Written Smart Brevity)* | **D.O.D.R.** |
+| **6** | Hard Feedback Kaise Dein *(+ Integration Checkpoint #1)* | **S.B.I.N.** |
 | **7** | Hard Decisions Kaise Lein & Communicate Karein *(Empathy + Conviction)* | **D.W.E.N.** |
 | **8** | Presentation Ke Opening Notes Kaise Rakhein *(First 30 Seconds Hook)* | **H.M.P.** |
 | **9** | KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein | **B.F.T.W.** |
-| **10** | Presenter Q&A Mastery *(Known, Doubt, "I Don't Know" & Appreciating Questions)* | **P.V.A.C. + 3-Case** |
+| **10** | Presenter Q&A Mastery *(Known, Doubt, "I Don't Know" + Integration Checkpoint #2)* | **P.V.A.C. + 3-Case** |
 | **11** | Audience Perspective *(Smart Questions, "Dumb" Questions & Follow-ups)* | **C.Q.F.** |
-| **12** | Before vs. After — The CEO Operating System *(Video #0 vs #11 + 30-Day Habit)* | **30-Day OS** |
-| **★** | Bonus Appendix: The 1-Page CEO Cheat Sheet | Quick Ref |
+| **12** | Data Ko Story Mein Kaise Badlein *(Executive Storytelling)* | **S.C.R.L.** |
+| **13** | Senior Leadership Ko 2-Minute Update Kaise Dein *(Skip-Level, VP & Board)* | **S.C.Q.A.** |
+| **14** | CEO Simulation Capstone *(5-Min Talk + 3 Live Q&As + Video #0 vs Capstone Metrics)* | **Capstone OS** |
+| **★** | Bonus Appendix: The 1-Page CEO Cheat Sheet *(3 Principles + All 13 Frameworks)* | Quick Ref |
 
 ---
 
-## Practice System
+## Practice System (8-Week Measurable Progress)
 
 Each course chapter has 4 steps: **Read → Practice → Write Script → Record & Unlock**.
 
-- **Practice Arena (Ch 1–11):** 5 real scenarios per chapter (55 total). For each one you see the situation and how a normal person says it, try your own Pro version first, then compare it with the Pro version.
-- **Daily Drill:** 🎲 button picks a random scenario from current + earlier chapters (spaced revision).
-- **8-Week Plan + Daily 5-Minute Drill:** in Chapter 0.
+- **Practice Arena (Ch 1–13):** 5 real Normal-vs-Pro scenarios per chapter (**65 scenarios total**). Try your Pro version first, then compare.
+- **Daily Drill & Progress Tab:** Random impromptu prompt + 10-sec think timer + unlimited private Camera Studio with live auto **Filler-word & WPM counter** (Chrome/Edge), **SVG Progress Charts** (Video #0 vs Latest), **8-Week Planner + Feedback Buddy**, and **Weekly Real-World Log** (Difficulty Ladder L1–L4).
+- **5-Point Carry-Forward Scorecards & 3-Pass Review:** Spaced review across chapters plus 60-second Pre-Speaking Routine before every video.
 
 ---
 

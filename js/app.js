@@ -74,8 +74,8 @@
       btn.classList.toggle("active", btn.dataset.view === st.view);
     });
 
-    // Show sidebar in Course & Book views; hide in Community for full focus
-    const hideSidebar = st.view === "community";
+    // Show sidebar in Course & Book views; hide in Drill & Community for full focus
+    const hideSidebar = st.view === "community" || st.view === "drill";
     sidebarEl.classList.toggle("hidden", hideSidebar);
     document.getElementById("menuBtn").classList.toggle("hidden", hideSidebar);
   }
@@ -440,7 +440,20 @@
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
     } else if (step === "video") {
+      const m = chState.metrics || {};
+      const bf = chState.buddyFeedback || {};
+      const isCapstone = ch.id === "chapter-14";
       stepBody.innerHTML = `
+        <details class="helper" style="margin-bottom:16px;">
+          <summary>Pre-Speaking 60-Second Routine (Camera / Meeting Se Pehle — Click to Open)</summary>
+          <div class="helper-body">
+            <p style="margin:0 0 6px;">1. <strong>20s Box Breathing:</strong> 4s andar → 4s roko → 4s bahar → 4s roko.</p>
+            <p style="margin:0 0 6px;">2. <strong>10s Reappraisal:</strong> Bolo — <em>"Main nervous nahi, main excited hoon."</em></p>
+            <p style="margin:0 0 6px;">3. <strong>20s First Line:</strong> Sirf apna pehla sentence zubaani yaad karo.</p>
+            <p style="margin:0;">4. <strong>10s Focus Shift:</strong> <em>"Ye mere baare mein nahi, sunne wale ki madad ke baare mein hai."</em></p>
+          </div>
+        </details>
+
         <div class="panel">
           <h2 class="panel-title">1. Record Your Video (Built-In Camera Studio)</h2>
           <p class="panel-desc">${escapeHtml(ch.videoTask)}<br />Suggested YouTube Title: <code>${escapeHtml(ch.ytTitle)}</code></p>
@@ -466,7 +479,40 @@
         </div>
 
         <div class="panel">
-          <h2 id="scorecardHeading" class="panel-title">3. Objective Self-Scorecard (${checkedCount}/${ch.scorecard.length})</h2>
+          <h2 class="panel-title">3. Speaking Metrics &amp; 3-Pass Review</h2>
+          <p class="panel-desc"><strong>3-Pass Review:</strong> (1) Mute dekhkar body language · (2) Sirf audio suno · (3) Transcript mein fillers &amp; structure dekho. Ye 4 numbers <em>Drill</em> tab ke Progress Chart mein dikhte hain:</p>
+          <div class="metrics-grid">
+            <div class="field" style="margin:0;">
+              <label for="mFillers">Fillers / min <span class="hint">(&lt;2)</span></label>
+              <input id="mFillers" type="number" step="0.1" min="0" class="input metric-inp" data-key="fillersPerMin" value="${escapeHtml(m.fillersPerMin)}" placeholder="e.g. 1.5" />
+            </div>
+            <div class="field" style="margin:0;">
+              <label for="mWpm">Pace (WPM) <span class="hint">(130–160)</span></label>
+              <input id="mWpm" type="number" min="0" class="input metric-inp" data-key="wpm" value="${escapeHtml(m.wpm)}" placeholder="e.g. 142" />
+            </div>
+            <div class="field" style="margin:0;">
+              <label for="mSec">Sec to Main Point <span class="hint">(&lt;10s)</span></label>
+              <input id="mSec" type="number" min="0" class="input metric-inp" data-key="secToPoint" value="${escapeHtml(m.secToPoint)}" placeholder="e.g. 7" />
+            </div>
+            <div class="field" style="margin:0;">
+              <label for="mPauses">Deliberate Pauses <span class="hint">(3+)</span></label>
+              <input id="mPauses" type="number" min="0" class="input metric-inp" data-key="pauses" value="${escapeHtml(m.pauses)}" placeholder="e.g. 4" />
+            </div>
+          </div>
+
+          <details class="helper" style="margin:14px 0 0;">
+            <summary>Feedback Buddy Notes${st.buddyName ? ` (${escapeHtml(st.buddyName)})` : ""} — Optional</summary>
+            <div class="helper-body">
+              <p class="panel-desc" style="margin-bottom:10px;">Har 2 chapter baad apna video buddy ko bhejo aur unke 3 one-liners yahan save karo:</p>
+              <div class="field"><label for="bfClarity">Clarity (Main point samajh aaya?)</label><input id="bfClarity" class="input bf-inp" data-key="clarity" value="${escapeHtml(bf.clarity || "")}" placeholder="e.g. First line super clear thi" /></div>
+              <div class="field"><label for="bfConf">Confidence (Aawaz, pauses, eye contact)</label><input id="bfConf" class="input bf-inp" data-key="confidence" value="${escapeHtml(bf.confidence || "")}" placeholder="e.g. Slow pace natural laga" /></div>
+              <div class="field" style="margin-bottom:0;"><label for="bfStruct">Structure (Framework dikha?)</label><input id="bfStruct" class="input bf-inp" data-key="structure" value="${escapeHtml(bf.structure || "")}" placeholder="e.g. End mein clear ask add kar sakte ho" /></div>
+            </div>
+          </details>
+        </div>
+
+        <div class="panel">
+          <h2 id="scorecardHeading" class="panel-title">4. Objective Self-Scorecard (${checkedCount}/${ch.scorecard.length})</h2>
           <p class="panel-desc">Apna video pura dekho aur honestly tick karo:</p>
           <div class="check-list">
             ${ch.scorecard.map((item, i) => `
@@ -503,10 +549,30 @@
         ytTitle: ch.ytTitle,
         scriptText: chState.script,
         takesUsed: chState.takesUsed,
-        onTakeComplete: (takes) => {
+        maxSeconds: isCapstone ? 300 : 60,
+        onTakeComplete: (takes, stats) => {
           Store.updateChapter(ch.id, { takesUsed: takes, recordedLocally: true });
+          if (stats) {
+            Store.setMetrics(ch.id, { fillersPerMin: String(stats.fillersPerMin), wpm: String(stats.wpm) });
+            const fEl = document.getElementById("mFillers");
+            const wEl = document.getElementById("mWpm");
+            if (fEl) fEl.value = stats.fillersPerMin;
+            if (wEl) wEl.value = stats.wpm;
+          }
         },
         onNotify: showToast
+      });
+
+      stepBody.querySelectorAll(".metric-inp").forEach(inp => {
+        inp.addEventListener("input", () => {
+          Store.setMetrics(ch.id, { [inp.dataset.key]: inp.value });
+        });
+      });
+
+      stepBody.querySelectorAll(".bf-inp").forEach(inp => {
+        inp.addEventListener("input", () => {
+          Store.setBuddyFeedback(ch.id, { [inp.dataset.key]: inp.value });
+        });
       });
 
       const ytInput = document.getElementById("ytUrlInput");
@@ -542,7 +608,7 @@
           const cur = Store.getChapter(ch.id);
           const doneNow = ch.scorecard.filter((_, i) => cur.scorecard[i]).length;
           if (scorecardHeading) {
-            scorecardHeading.textContent = `3. Objective Self-Scorecard (${doneNow}/${ch.scorecard.length})`;
+            scorecardHeading.textContent = `4. Objective Self-Scorecard (${doneNow}/${ch.scorecard.length})`;
           }
         });
       });
@@ -861,14 +927,371 @@
     });
   }
 
+  /* ---------- Daily Drill & Progress View ---------- */
+  let thinkTimerId = null;
+  let currentDrillPrompt = null;
+  let drillPoolMode = "unlocked";
+
+  const EIGHT_WEEK_PLAN = [
+    { week: 1, ch: "Ch 0, 1, 2", drill: "Baseline metrics + filler-free 30s answers", target: "3 standups bina 'umm/actually'" },
+    { week: 2, ch: "Ch 3, 4", drill: "Random prompt → PREP (60s)", target: "1 C.A.O. opening + 1 A.C.P. disagreement" },
+    { week: 3, ch: "Ch 5 + Integration #1", drill: "Mixed scenarios (Ch 1–5)", target: "2 D.O.D.R. briefs + Buddy session" },
+    { week: 4, ch: "Ch 6, 7", drill: "S.B.I.N. / D.W.E.N. roleplays", target: "1 real feedback conversation" },
+    { week: 5, ch: "Ch 8, 9", drill: "Hooks + 60s KT intros", target: "1 KT ya demo B.F.T.W. se" },
+    { week: 6, ch: "Ch 10, 11 + Integration #2", drill: "Q&A drills (known/doubt/unknown)", target: "2 mental-model questions in meetings" },
+    { week: 7, ch: "Ch 12, 13", drill: "1 S.C.R.L. story + 1 S.C.Q.A. update roz", target: "1 real SCQA update to manager/skip-level" },
+    { week: 8, ch: "Ch 14 — CEO Simulation", drill: "Full 5-min simulation rehearsals", target: "Capstone + Video #0 vs Capstone metrics" }
+  ];
+
+  const FRAMEWORKS_LIST = [
+    "P.A.C.E. (Voice)", "BLUF / PREP", "C.A.O. (Meeting Open)", "A.C.P. (Disagree)",
+    "D.O.D.R. (Brief)", "S.B.I.N. (Feedback)", "D.W.E.N. (Hard Decision)",
+    "H.M.P. (Pres. Open)", "B.F.T.W. (KT / Walkthrough)", "P.V.A.C. (Presenter Q&A)",
+    "C.Q.F. (Audience Qs)", "S.C.R.L. (Storytelling)", "S.C.Q.A. (Exec Update)"
+  ];
+
+  function renderMetricSvg(items, key, maxRef, unit, targetLine) {
+    const valid = items.filter(x => x[key] !== "" && !isNaN(Number(x[key])));
+    if (!valid.length) {
+      return `<p class="panel-desc" style="margin:6px 0 0;">Abhi koi data nahi — kisi chapter ke <em>Record &amp; Unlock</em> step mein metrics record/enter karo, chart khud ban jayega.</p>`;
+    }
+    const maxVal = Math.max(maxRef, ...valid.map(x => Number(x[key]))) * 1.15;
+    const w = 460;
+    const h = 115;
+    const padL = 26;
+    const padB = 22;
+    const chartH = h - padB - 10;
+    const barW = Math.min(34, Math.floor((w - padL - 10) / valid.length) - 6);
+    const step = (w - padL - 10) / valid.length;
+    const targetY = targetLine ? (10 + chartH - (Math.min(targetLine, maxVal) / maxVal) * chartH) : null;
+
+    const bars = valid.map((d, i) => {
+      const val = Number(d[key]);
+      const bh = Math.max(4, (val / maxVal) * chartH);
+      const x = padL + i * step + (step - barW) / 2;
+      const y = 10 + chartH - bh;
+      return `
+        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW}" height="${bh.toFixed(1)}" rx="3" fill="var(--accent)" opacity="0.85"></rect>
+        <text x="${(x + barW / 2).toFixed(1)}" y="${(y - 3).toFixed(1)}" text-anchor="middle" font-size="9.5" fill="var(--ink)">${val}</text>
+        <text x="${(x + barW / 2).toFixed(1)}" y="${h - 6}" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">${escapeHtml(d.label)}</text>
+      `;
+    }).join("");
+
+    return `
+      <svg viewBox="0 0 ${w} ${h}" class="metric-svg" role="img" aria-label="${escapeHtml(unit)} progress chart">
+        ${targetY !== null ? `<line x1="${padL}" y1="${targetY.toFixed(1)}" x2="${w - 6}" y2="${targetY.toFixed(1)}" stroke="var(--ink-soft)" stroke-dasharray="3 3" stroke-width="1"></line>` : ""}
+        ${bars}
+      </svg>
+    `;
+  }
+
+  function renderDrill() {
+    if (thinkTimerId) { clearInterval(thinkTimerId); thinkTimerId = null; }
+    const st = Store.getState();
+    const today = Store.todayISO();
+    const todayReps = st.drillLog.filter(d => d.date === today).length;
+    const totalReps = st.drillLog.length;
+
+    // Build scenario pool
+    const allScenarios = [];
+    const unlockedScenarios = [];
+    CHAPTERS.forEach((c, idx) => {
+      if (Array.isArray(c.scenarios) && c.scenarios.length) {
+        const isUnl = Store.isUnlocked(idx, CHAPTERS);
+        c.scenarios.forEach(s => {
+          const item = { ...s, badge: c.badge, chId: c.id };
+          allScenarios.push(item);
+          if (isUnl) unlockedScenarios.push(item);
+        });
+      }
+    });
+    const activePool = (drillPoolMode === "unlocked" && unlockedScenarios.length) ? unlockedScenarios : allScenarios;
+    if (!currentDrillPrompt && activePool.length) {
+      currentDrillPrompt = activePool[Math.floor(Math.random() * activePool.length)];
+    }
+
+    // Metrics across chapters for Progress Chart
+    const metricRows = CHAPTERS.filter(c => c.hasExercise).map(c => {
+      const m = Store.getChapter(c.id).metrics || {};
+      return {
+        label: `Ch${c.num}`,
+        fillersPerMin: m.fillersPerMin,
+        wpm: m.wpm,
+        secToPoint: m.secToPoint,
+        pauses: m.pauses
+      };
+    });
+    const baseline = metricRows[0] || {};
+    const withData = metricRows.filter((r, i) => i > 0 && (r.fillersPerMin !== "" || r.wpm !== "" || r.secToPoint !== "" || r.pauses !== ""));
+    const latest = withData.length ? withData[withData.length - 1] : null;
+
+    // Current week in 8-week plan
+    const startMs = Date.parse(st.startDate || today) || Date.now();
+    const daysSince = Math.max(0, Math.floor((Date.now() - startMs) / 86400000));
+    const currentWeek = Math.min(8, Math.floor(daysSince / 7) + 1);
+
+    // Weekly real-world logs (last 7 days)
+    const weekAgo = new Date(Date.now() - 6 * 86400000);
+    const weekAgoISO = `${weekAgo.getFullYear()}-${String(weekAgo.getMonth() + 1).padStart(2, "0")}-${String(weekAgo.getDate()).padStart(2, "0")}`;
+    const thisWeekReal = st.realWorldLog.filter(r => r.date >= weekAgoISO).length;
+
+    const p = currentDrillPrompt;
+    let lastDrillStats = null;
+
+    mainEl.innerHTML = `
+      <div class="container-narrow">
+        <div class="lesson-header">
+          <p class="kicker">Daily 5-Minute Gym · ${todayReps} reps today · ${totalReps} total reps</p>
+          <h1 class="page-title">Daily Drill &amp; Progress</h1>
+          <p class="page-sub">Roz 5 minute impromptu practice (unlimited private takes), objective metrics chart, 8-week plan, aur real-world log.</p>
+        </div>
+
+        <div class="panel">
+          <div class="row-between" style="margin-bottom:10px;">
+            <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → 60s Speak)</h2>
+            <div class="btn-row">
+              <select id="drillPoolSel" class="select" style="width:auto; padding:5px 10px; font-size:12.5px;">
+                <option value="unlocked" ${drillPoolMode === "unlocked" ? "selected" : ""}>Unlocked (${unlockedScenarios.length})</option>
+                <option value="all" ${drillPoolMode === "all" ? "selected" : ""}>All 65 Scenarios</option>
+              </select>
+              <button type="button" id="newPromptBtn" class="btn btn-sm">🎲 New Prompt</button>
+            </div>
+          </div>
+
+          ${p ? `
+            <div class="drill-prompt-box">
+              <p class="kicker" style="margin-bottom:4px;">${escapeHtml(p.badge)} · ${escapeHtml(p.title)}</p>
+              <p style="margin:0 0 8px;"><strong>Situation:</strong> ${escapeHtml(p.situation)}</p>
+              <p class="normal-line" style="margin:0 0 12px;"><strong>❌ Normal banda:</strong> ${escapeHtml(p.normal)}</p>
+              <div class="row-between" style="margin-bottom:12px;">
+                <div class="btn-row">
+                  <button type="button" id="thinkTimerBtn" class="btn btn-sm">⏱ Start 10s Think Timer</button>
+                  <button type="button" id="markDrillBtn" class="btn btn-primary btn-sm">✓ Mark Drill Done (+1 Rep)</button>
+                </div>
+                <span id="thinkTimerStatus" class="progress-text"></span>
+              </div>
+              <details class="helper" style="margin-bottom:14px;">
+                <summary>✅ ${escapeHtml(p.proLabel || "Pro aise bolta hai")} — bolne ke BAAD compare karo</summary>
+                <div class="helper-body">
+                  <p class="pro-line">${escapeHtml(p.pro)}</p>
+                  ${p.why ? `<p class="panel-desc" style="margin:8px 0 0;"><strong>Kyun kaam karta hai:</strong> ${escapeHtml(p.why)}</p>` : ""}
+                </div>
+              </details>
+            </div>
+          ` : ""}
+
+          <div id="drillStudioMount"></div>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">2. Measurable Progress — Video #0 vs Latest</h2>
+          <p class="panel-desc">Apne chapter videos ke metrics yahan track hote hain — yahi 8 hafte ka asli proof hai.</p>
+
+          <div class="compare-grid">
+            <div class="compare-card">
+              <div class="compare-label">Fillers / min <span class="hint">(&lt;2)</span></div>
+              <div class="compare-vals">${escapeHtml(baseline.fillersPerMin || "—")} &rarr; <strong>${escapeHtml(latest && latest.fillersPerMin !== "" ? latest.fillersPerMin : "—")}</strong></div>
+            </div>
+            <div class="compare-card">
+              <div class="compare-label">Pace (WPM) <span class="hint">(130–160)</span></div>
+              <div class="compare-vals">${escapeHtml(baseline.wpm || "—")} &rarr; <strong>${escapeHtml(latest && latest.wpm !== "" ? latest.wpm : "—")}</strong></div>
+            </div>
+            <div class="compare-card">
+              <div class="compare-label">Sec to Point <span class="hint">(&lt;10s)</span></div>
+              <div class="compare-vals">${escapeHtml(baseline.secToPoint || "—")} &rarr; <strong>${escapeHtml(latest && latest.secToPoint !== "" ? latest.secToPoint : "—")}</strong></div>
+            </div>
+            <div class="compare-card">
+              <div class="compare-label">Pauses <span class="hint">(3+)</span></div>
+              <div class="compare-vals">${escapeHtml(baseline.pauses || "—")} &rarr; <strong>${escapeHtml(latest && latest.pauses !== "" ? latest.pauses : "—")}</strong></div>
+            </div>
+          </div>
+
+          <div class="charts-stack">
+            <div>
+              <p class="kicker" style="margin:12px 0 4px;">Fillers / minute (dashed line = target 2)</p>
+              ${renderMetricSvg(metricRows, "fillersPerMin", 6, "Fillers/min", 2)}
+            </div>
+            <div>
+              <p class="kicker" style="margin:12px 0 4px;">Speaking Pace — WPM (dashed line = target 145)</p>
+              ${renderMetricSvg(metricRows, "wpm", 180, "WPM", 145)}
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="row-between" style="margin-bottom:8px;">
+            <h2 class="panel-title" style="margin:0;">3. Weekly Real-World Log (Difficulty Ladder)</h2>
+            <span class="progress-text">This week: ${thisWeekReal} / 3 target</span>
+          </div>
+          <p class="panel-desc">Real meetings mein framework use karte hi 1 line log karo — target: har hafte kam se kam 3 real uses.</p>
+          <div class="rw-form">
+            <select id="rwFramework" class="select">
+              ${FRAMEWORKS_LIST.map(f => `<option value="${escapeHtml(f)}">${escapeHtml(f)}</option>`).join("")}
+            </select>
+            <select id="rwLevel" class="select">
+              <option value="L1 Buddy">L1 · Buddy / Friend</option>
+              <option value="L2 Standup" selected>L2 · Team Standup</option>
+              <option value="L3 Big Meeting">L3 · Big Meeting / Client</option>
+              <option value="L4 Senior Leaders">L4 · Senior Leaders / VP</option>
+            </select>
+            <input id="rwNote" type="text" class="input" placeholder="1-line note: kahan use kiya aur kaisa gaya?" />
+            <button id="rwAddBtn" type="button" class="btn btn-primary btn-sm">Log Use</button>
+          </div>
+          <div class="rw-list">
+            ${st.realWorldLog.length ? st.realWorldLog.slice(0, 12).map(r => `
+              <div class="rw-item">
+                <div>
+                  <span class="rw-meta">${escapeHtml(r.date)} · <strong>${escapeHtml(r.framework)}</strong> · ${escapeHtml(r.level)}</span>
+                  <div class="rw-note">${escapeHtml(r.note)}</div>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm rw-del" data-id="${escapeHtml(r.id)}" aria-label="Delete">&times;</button>
+              </div>
+            `).join("") : `<p class="panel-desc" style="margin:10px 0 0;">Abhi koi real-world use log nahi hua. Aaj ki next meeting mein 1 framework try karke log karo!</p>`}
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="row-between" style="margin-bottom:10px;">
+            <h2 class="panel-title" style="margin:0;">4. 8-Week Plan &amp; Feedback Buddy (Week ${currentWeek} of 8)</h2>
+            <label style="font-size:12px; color:var(--ink-soft); display:inline-flex; align-items:center; gap:6px;">
+              Start:
+              <input id="planStartDate" type="date" class="input" style="width:auto; padding:4px 8px; font-size:12px;" value="${escapeHtml(st.startDate || today)}" />
+            </label>
+          </div>
+          <div class="field" style="margin-bottom:14px;">
+            <label for="buddyNameInput">Your Feedback Buddy (Har 2 chapter baad video swap karne ke liye)</label>
+            <input id="buddyNameInput" type="text" class="input" value="${escapeHtml(st.buddyName || "")}" placeholder="Apne colleague ya dost ka naam likho..." />
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Wk</th><th>Chapters</th><th>Daily Drill</th><th>Real-World Target</th></tr></thead>
+              <tbody>
+                ${EIGHT_WEEK_PLAN.map(w => `
+                  <tr class="${w.week === currentWeek ? "week-current" : ""}">
+                    <td><strong>W${w.week}</strong>${w.week === currentWeek ? " ←" : ""}</td>
+                    <td>${escapeHtml(w.ch)}</td>
+                    <td>${escapeHtml(w.drill)}</td>
+                    <td>${escapeHtml(w.target)}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    `;
+
+    // Mount unlimited private recorder
+    Recorder.mount(document.getElementById("drillStudioMount"), {
+      chapterId: p ? p.chId : "drill",
+      ytTitle: p ? `SLAC-Drill-${p.title}` : "SLAC-Daily-Drill",
+      scriptText: undefined,
+      takesUsed: 0,
+      unlimited: true,
+      maxSeconds: 60,
+      onTakeComplete: (_takes, stats) => {
+        lastDrillStats = stats;
+      },
+      onNotify: showToast
+    });
+
+    document.getElementById("drillPoolSel").addEventListener("change", (e) => {
+      drillPoolMode = e.target.value;
+      currentDrillPrompt = null;
+      Recorder.cleanup();
+      renderDrill();
+    });
+
+    document.getElementById("newPromptBtn").addEventListener("click", () => {
+      if (activePool.length > 1) {
+        let next = activePool[Math.floor(Math.random() * activePool.length)];
+        if (currentDrillPrompt && next.title === currentDrillPrompt.title) {
+          next = activePool[(activePool.indexOf(next) + 1) % activePool.length];
+        }
+        currentDrillPrompt = next;
+      }
+      Recorder.cleanup();
+      renderDrill();
+    });
+
+    const thinkBtn = document.getElementById("thinkTimerBtn");
+    const thinkStatus = document.getElementById("thinkTimerStatus");
+    if (thinkBtn) {
+      thinkBtn.addEventListener("click", () => {
+        if (thinkTimerId) { clearInterval(thinkTimerId); thinkTimerId = null; }
+        let rem = 10;
+        thinkStatus.textContent = `Think: ${rem}s...`;
+        thinkTimerId = setInterval(() => {
+          rem -= 1;
+          if (rem > 0) {
+            thinkStatus.textContent = `Think: ${rem}s...`;
+          } else {
+            clearInterval(thinkTimerId);
+            thinkTimerId = null;
+            thinkStatus.textContent = "GO! Speak for 60 seconds now!";
+            showToast("Time's up — speak your Pro version now!");
+          }
+        }, 1000);
+      });
+    }
+
+    const markBtn = document.getElementById("markDrillBtn");
+    if (markBtn) {
+      markBtn.addEventListener("click", () => {
+        Store.logDrill({
+          badge: p ? p.badge : "",
+          title: p ? p.title : "",
+          wpm: lastDrillStats ? lastDrillStats.wpm : "",
+          fillersPerMin: lastDrillStats ? lastDrillStats.fillersPerMin : ""
+        });
+        showToast("Drill rep logged! Consistency wins.");
+        currentDrillPrompt = null;
+        Recorder.cleanup();
+        renderDrill();
+      });
+    }
+
+    document.getElementById("rwAddBtn").addEventListener("click", () => {
+      const note = document.getElementById("rwNote").value.trim();
+      if (!note) { showToast("1 line note likho ki kahan use kiya."); return; }
+      Store.addRealWorldLog({
+        framework: document.getElementById("rwFramework").value,
+        level: document.getElementById("rwLevel").value,
+        note
+      });
+      showToast("Real-world use logged!");
+      renderDrill();
+    });
+
+    mainEl.querySelectorAll(".rw-del").forEach(btn => {
+      btn.addEventListener("click", () => {
+        Store.deleteRealWorldLog(btn.dataset.id);
+        renderDrill();
+      });
+    });
+
+    document.getElementById("planStartDate").addEventListener("change", (e) => {
+      if (e.target.value) {
+        Store.setPref("startDate", e.target.value);
+        renderDrill();
+      }
+    });
+
+    document.getElementById("buddyNameInput").addEventListener("input", (e) => {
+      Store.setPref("buddyName", e.target.value);
+    });
+  }
+
   /* ---------- Global Render & Wiring ---------- */
   function render() {
+    if (thinkTimerId) { clearInterval(thinkTimerId); thinkTimerId = null; }
     const st = Store.getState();
     updateHeader();
-    if (st.view !== "community") renderSidebar();
+    if (st.view !== "community" && st.view !== "drill") renderSidebar();
 
     if (st.view === "course") renderCourse();
     else if (st.view === "book") renderBook();
+    else if (st.view === "drill") renderDrill();
     else renderCommunity();
   }
 

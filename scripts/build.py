@@ -220,13 +220,14 @@ def extract_course_parts(body_md: str, ch_id: str):
         starter_lines = [
             "Hi, mera naam [Apna Naam] hai aur main abhi [Role / Kaam] karta/karti hoon.",
             "Communication mein meri sabse badi challenge abhi ye hai: [Challenge].",
-            "Speak Like a CEO ke 12 chapters complete karne ke baad main [Goal] banna chahta/chahti hoon."
+            "Speak Like a CEO ke 14 chapters aur daily drills complete karne ke baad main [Goal] banna chahta/chahti hoon."
         ]
-    elif ch_id == "chapter-12":
+    elif ch_id == "chapter-14":
         starter_lines = [
-            "12 chapters pehle meri sabse badi communication problem thi: [Before].",
-            "12 videos aur real-world practice ke baad sabse bada shift jo aaya: [After].",
-            "Agle 30 days mein mera next CEO-level communication goal hai: [Next Goal]."
+            "H.M.P. Hook (30s): [Surprising stat / question] — Aaj 3 points: [Map] — End tak aapko [Promise].",
+            "Walkthrough + S.C.R.L. Story (3 min): Business Why -> 3-box Flow -> 1 real customer/team story -> Trade-offs.",
+            "S.C.Q.A. Recommendation + D.O.D.R. Close (90s): Recommendation + Clear Ask + Owners & Deadlines.",
+            "Live Q&A Prep: 3 tough questions buddy se (Known / Pushback / Honest 'I don't know + time')."
         ]
 
     # Extract Reflection Prompts
@@ -246,16 +247,16 @@ def extract_course_parts(body_md: str, ch_id: str):
         video_task = clean_plain(m_task.group(1))
     elif ch_id == "chapter-0":
         video_task = "60-second Baseline Video #0: Apna naam, current communication challenge, aur is course ke end tak ka goal bolo."
-    elif ch_id == "chapter-12":
-        video_task = "60-second Graduation Video #12: Video #0 vs Video #11 comparison ke baad apna real transformation share karo."
+    elif ch_id == "chapter-14":
+        video_task = "CEO Simulation Capstone: 5-min presentation (H.M.P. + B.F.T.W. + S.C.R.L. + S.C.Q.A.) + 3 live questions (P.V.A.C.)."
 
     m_yt = re.search(r"\*\*Title on YouTube:\*\*\s*`([^`]+)`", arena_md)
     if m_yt:
         yt_title = m_yt.group(1).strip()
 
-    # Extract Objective 4-Point Video Scorecard rows
+    # Extract Objective 4/5-Point Video Scorecard rows
     scorecard = []
-    m_sc = re.search(r"###\s+Objective 4-Point Video Scorecard.*?\n(.*?)(?=\n\*\s+\*\*1 cheez|\n###\s+|\Z)", arena_md, re.S)
+    m_sc = re.search(r"###\s+Objective \d+-Point Video Scorecard.*?\n(.*?)(?=\n\*\s+\*\*1 cheez|\n###\s+|\Z)", arena_md, re.S)
     if m_sc:
         for ln in m_sc.group(1).splitlines():
             if ln.strip().startswith("|") and re.match(r"^\|\s*\d+\s*\|", ln.strip()):
@@ -265,15 +266,16 @@ def extract_course_parts(body_md: str, ch_id: str):
     if not scorecard:
         if ch_id == "chapter-0":
             scorecard = [
-                "Maine Reader's Commitment accept kiya",
+                "Maine Reader's Commitment accept kiya aur ek Feedback Buddy chuna",
                 "Maine 45-60 sec Baseline Video #0 record kiya (Max 3 takes)",
+                "Maine video ke 4 baseline metrics (fillers, WPM, seconds-to-point, pauses) note kiye",
                 "Maine video YouTube par upload kiya (Unlisted ya Public) aur link attach kiya",
             ]
-        elif ch_id == "chapter-12":
+        elif ch_id == "chapter-14":
             scorecard = [
-                "Maine Video #0 aur Video #11 side-by-side compare kiya",
-                "Maine Capstone Video #12 record aur upload kiya",
-                "Maine agle 30 days ka weekly video habit lock kiya",
+                "Maine CEO Simulation Capstone (talk + 3 live questions) record aur upload kiya",
+                "Maine Video #0 aur Capstone metrics side-by-side compare kiye",
+                "Maine Feedback Buddy se rubric score aur feedback liya",
             ]
 
     # Extract 48-Hour Real-World Micro-Mission
@@ -328,7 +330,7 @@ def parse_manuscript(raw_md: str):
             badge = "Cheat Sheet"
             short_title = first_line.replace("BONUS APPENDIX:", "").strip()
             ch_id = "appendix"
-            ch_num = 13
+            ch_num = 15
 
         words = len(re.findall(r"\w+", body_md))
         read_min = max(2, round(words / 180))

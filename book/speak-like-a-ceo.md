@@ -8,21 +8,22 @@
 
 ## Table of Contents
 
-* **Chapter 0:** Ye Book Padhne Ke Liye Nahi Hai *(Manifesto, Reader's Contract & Camera Protocol)*
-* **Chapter 1:** Leader Jaisa Sound Kaise Karein *(Voice, Pace, Pauses & Filler Words)*
+* **Chapter 0:** Ye Book Padhne Ke Liye Nahi Hai *(Manifesto, 3 Master Principles, 8-Week Plan, Buddy & Camera Protocol)*
+* **Chapter 1:** Leader Jaisa Sound Kaise Karein *(Voice, Pace, Pauses, Vocal Variety & Filler Words)*
 * **Chapter 2:** Apne Thoughts Clearly Kaise Share Karein *(Rambling Band Karo — BLUF & PREP)*
-* **Chapter 3:** Meeting Kaise Start Karein *(First 60 Seconds — Context, Agenda & Authority)*
-* **Chapter 4:** Meeting Mein Discuss Kaise Karein *(Holding the Floor & Smart Disagreement)*
-* **Chapter 5:** Meeting Ke Baad Team Ko Brief Kaise Karein *(Alignment, Ownership & Zero Confusion)*
+* **Chapter 3:** Meeting Kaise Start Karein *(First 60 Seconds, Virtual Presence & Authority)*
+* **Chapter 4:** Meeting Mein Discuss Kaise Karein *(Smart Disagreement, Floor-Holding & Active Listening)*
+* **Chapter 5:** Meeting Ke Baad Team Ko Brief Kaise Karein *(Ownership, D.O.D.R. & Written Smart Brevity)*
 * **Chapter 6:** Hard Feedback Kaise Dein *(Direct & Respectful — Without Breaking Trust)*
 * **Chapter 7:** Hard Decisions Kaise Lein & Communicate Karein *(Empathy + Conviction)*
 * **Chapter 8:** Presentation Ke Opening Notes Kaise Rakhein *(First 30 Seconds Hook)*
-* **Chapter 9:** KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein *(Services, Requirements & What Worked/Failed)*
-* **Chapter 10:** Presenter Q&A Mastery — Known, Doubt, "I Don't Know" & Appreciating Questions *(Composure Under Fire)*
-* **Chapter 11:** Audience Perspective — Smart Questions, "Dumb" Questions & Follow-ups Like a CEO *(How to Ask & Stand Out)*
-* **Chapter 12:** Before vs. After — The CEO Operating System *(Proof of Growth & 30-Day Habit)*
-* **Bonus Appendix:** The 1-Page CEO Cheat Sheet *(Print & Stick Near Your Desk)*
-
+* **Chapter 9:** KT Sessions, Knowledge Sharing & Tech/Project Walkthroughs Kaise Dein *(B.F.T.W. Formula)*
+* **Chapter 10:** Presenter Q&A Mastery — Known, Doubt, "I Don't Know" & Appreciating Questions *(P.V.A.C. + 3-Case)*
+* **Chapter 11:** Audience Perspective — Smart Questions, "Dumb" Questions & Follow-ups Like a CEO *(C.Q.F. Playbook)*
+* **Chapter 12:** Data Ko Story Mein Kaise Badlein *(Executive Storytelling — S.C.R.L. Formula)*
+* **Chapter 13:** Senior Leadership Ko 2-Minute Update Kaise Dein *(Skip-Level, VP & Board — S.C.Q.A.)*
+* **Chapter 14:** CEO Simulation Capstone — Final Test & 30-Day Operating System *(5-Min Talk + Live Q&A + Metrics Proof)*
+* **Bonus Appendix:** The 1-Page CEO Cheat Sheet *(3 Master Principles + All 13 Frameworks)*
 ---
 
 # CHAPTER 0: Ye Book Padhne Ke Liye Nahi Hai
@@ -77,34 +78,83 @@ Pehla video banate waqt 80% log ek hi galti karte hain — woh *SRK ya TEDx spea
 
 ---
 
+## Sirf 3 Cheezein Yaad Rakhni Hain (The 3 Master Principles)
+
+Is book mein 13 frameworks hain — par real meeting mein koi acronym yaad nahi rehta. Isliye har framework sirf in **3 principles** mein se kisi ek ka tool hai. Panic ho toh bas ye 3 yaad karo:
+
+| Principle | 5-Second Rule | Frameworks (Tools) |
+| :--- | :--- | :--- |
+| **1. Clarity** | *"Point pehle, kahani baad mein."* | BLUF, PREP, C.A.O., D.O.D.R., B.F.T.W., S.C.Q.A. |
+| **2. Presence** | *"Slow, steady, sure."* | P.A.C.E., H.M.P., P.V.A.C. |
+| **3. Connection** | *"Respect + honesty, saath-saath."* | A.C.P., S.B.I.N., D.W.E.N., C.Q.F., S.C.R.L. (Story) |
+
+---
+
 ## Practice Ka Asli Formula: Daily Drill + 8-Week Plan
 
-Sirf chapter padhkar ek video bana dena kaafi nahi hai. Bolne ki skill **gym jaisi** hai — roz ke chhote reps se banti hai. Isliye har chapter mein 3 levels ki practice hai:
+Sirf chapter padhkar ek video bana dena kaafi nahi hai. Bolne ki skill **gym jaisi** hai — roz ke chhote reps se banti hai (Anders Ericsson ki *deliberate practice* research yahi kehti hai). Isliye har chapter mein 3 levels ki practice hai:
 
 1. **Practice Arena (Normal vs Pro):** Har chapter mein 5 real scenarios — office, client, interview, ghar. Unlimited takes.
 2. **Daily 5-Minute Drill:** Roz ek scenario uthao, 60 second mein Pro version bolo, phone par record karo (upload zaroori nahi).
-3. **Chapter Video + 48-Hour Mission:** Final video (Max 3 takes) + real life mein 1 baar use.
+3. **Chapter Video + 48-Hour Mission:** Final video (Max 3 takes) + real life mein use.
 
 ### Daily 5-Minute Drill (Roz, Bina Excuse)
-* **Minute 1:** Aaj ka scenario chuno (current chapter ya koi purana chapter — revision!).
-* **Minute 2–3:** Pro version zor se bolo, phone par record karo.
+* **Minute 1:** Website par 🎲 *Daily Drill* dabao (ya book se koi bhi scenario chuno — purane chapters bhi, ye revision hai).
+* **Minute 2–3:** 10 second socho, phir Pro version zor se bolo aur phone par record karo.
 * **Minute 4:** Recording suno aur sirf 1 cheez note karo: fillers kitne aaye? Main point kitne second mein aaya?
 * **Minute 5:** Wahi scenario dobara bolo — sirf us 1 cheez ko fix karke.
 
-### 8-Week Plan (Hafte Mein ~1.5 Chapter)
+*8 hafte × 5 din × 3 reps = **120+ reps.** Pehle design mein sirf 13 the. Asli fark yahin se aata hai.*
 
-| Week | Chapters | Focus |
+### Apni Progress Ko Number Mein Naapo (4 Speaking Metrics)
+"Mujhe lagta hai main better ho gaya" kaafi nahi hai. Har chapter video ke baad ye 4 numbers note karo (website ka Camera Studio Chrome/Edge mein fillers aur WPM khud gin leta hai):
+
+| Metric | Kaise Naapein | Target |
 | :--- | :--- | :--- |
-| **1** | 0, 1 | Baseline video + voice, pace, pauses |
-| **2** | 2, 3 | Clear thinking (BLUF/PREP) + meeting opening |
-| **3** | 4, 5 | Discussion, disagreement + team briefing |
-| **4** | Revision | Ch 1–5 ke scenarios mix karke daily drill — koi naya chapter nahi |
-| **5** | 6, 7 | Hard feedback + hard decisions |
-| **6** | 8, 9 | Presentation opening + KT / walkthroughs |
-| **7** | 10, 11 | Q&A as presenter + smart questions as audience |
-| **8** | 12 + Revision | Graduation video + Video #0 vs latest comparison |
+| **Fillers / minute** | *umm, ahh, actually, basically, matlab* gino ÷ minutes | **2 se kam** |
+| **Words / minute (WPM)** | Total words ÷ minutes | **130–160** |
+| **Seconds to main point** | Pehle second se main point / decision tak ka time | **10 sec se kam** |
+| **Deliberate pauses** | Jaan-boojh kar liye 1+ second ke silent pauses | **Kam se kam 3** |
 
-> **Honest Promise:** 8 hafte mein tum "perfect" nahi banoge — koi nahi banta. Par agar tum roz ka drill aur har chapter ki video karte ho, toh tumhara **Video #0 aur Video #12 side-by-side** dekhne par fark saaf dikhega: kam fillers, seedha point, calm aawaz.
+### 3-Pass Video Review (Har Chapter Video Ke Baad — 3 Minute)
+1. **Pass 1 — Mute karke dekho:** Sirf body language — aankhein lens par? Haath calm? Posture seedha?
+2. **Pass 2 — Screen mat dekho, sirf suno:** Voice — pace, pauses, ending downward ya up-tone?
+3. **Pass 3 — Transcript padho** (YouTube auto-captions ya website transcript): Fillers aur structure — kya main point pehle aaya?
+
+### Feedback Buddy Rule (Akele Practice = Aadhi Practice)
+Khud ko judge karna mushkil hai — hum ya toh bahut harsh hote hain ya bahut soft. Isliye:
+* Aaj hi ek **Feedback Buddy** chuno — colleague, dost, ya Community ka koi member.
+* **Har 2 chapter baad** apna latest video buddy ko bhejo. Buddy sirf 3 cheezein bolega: **Clarity** (main point samajh aaya?), **Confidence** (aawaz aur aankhein), **Structure** (framework dikha?) — har ek ek line mein.
+* Buddy ka feedback website ke Video step mein save karo, taaki baad mein pattern dikhe.
+
+### Pre-Speaking 60-Second Routine (Nervousness Ka Ilaaj)
+Bahut log skill ki wajah se nahi, **darr** ki wajah se fail hote hain. Kisi bhi important meeting, presentation, ya video se pehle:
+1. **20 sec — Box Breathing:** 4 sec saans andar → 4 sec roko → 4 sec bahar → 4 sec roko.
+2. **10 sec — Reappraisal Line:** *"Main nervous nahi, main excited hoon."* (Harvard ki Alison Wood Brooks ki research — "calm down" se zyada kaam karta hai, kyunki excitement aur darr body mein ek jaise hi feel hote hain.)
+3. **20 sec — Pehla Sentence Yaad Karo:** Sirf opening line zubaani — baaki flow khud aayega.
+4. **10 sec — Focus Shift:** *"Ye mere baare mein nahi, inki madad ke baare mein hai."*
+
+### Weekly Real-World Log + Difficulty Ladder
+Practice room ke bahar nahi gayi, toh skill nahi bani. Har hafte **kam se kam 3 baar** koi framework real life mein use karo aur website ke Video step mein ek line log karo. Ladder par dheere-dheere upar chadho:
+1. **Level 1:** Buddy / dost ke saath
+2. **Level 2:** Team standup / chhoti meeting
+3. **Level 3:** Badi meeting / client call
+4. **Level 4:** Senior leadership / bade audience ke saamne
+
+### 8-Week Plan
+
+| Week | Chapters | Daily Drill (5–10 min) | Weekly Real-World Target |
+| :--- | :--- | :--- | :--- |
+| **1** | 0, 1, 2 | Baseline metrics + filler-free 30-sec answers | 3 standup updates bina *"umm / actually"* |
+| **2** | 3, 4 | Random prompt → PREP (60 sec) | 1 meeting C.A.O. se start + 1 A.C.P. disagreement |
+| **3** | 5 + **Integration #1** | Mixed scenarios (Ch 1–5) | 2 D.O.D.R. briefs + **Buddy feedback session** |
+| **4** | 6, 7 | S.B.I.N. / D.W.E.N. roleplays | 1 real feedback conversation |
+| **5** | 8, 9 | Hooks + 60-sec KT intros | 1 KT ya demo B.F.T.W. se |
+| **6** | 10, 11 + **Integration #2** | Q&A drills (known / doubt / unknown) | 2 mental-model questions in meetings |
+| **7** | 12, 13 | 1 story + 1 two-minute exec update roz | 1 real update SCQA mein (manager / skip-level) |
+| **8** | 14 — **CEO Simulation** | Full 5-min simulation rehearsals | Capstone + Video #0 vs Capstone metrics |
+
+> **Honest Promise:** 8 hafte mein tum "perfect" nahi banoge — koi nahi banta. Par agar tum roz ka drill aur har chapter ki video karte ho, toh tumhare **Video #0 aur Capstone video ke numbers** (fillers, WPM, seconds-to-point) side-by-side saaf fark dikhayenge — aur real meetings mein log notice karenge.
 
 ---
 
@@ -114,6 +164,8 @@ Main, **`___________________________`**, aaj date **`____/____/202__`** ko ye pr
 * Main is book ko sirf timepass ke liye nahi padhunga/padhungi.
 * Main har chapter ke end mein script likhunga aur kam se kam **Unlisted video** zaroor record karke upload karunga.
 * Agar maine pichle chapter ki exercise nahi ki, toh main agle chapter ka page nahi paltunga.
+* Main roz **5 minute ka drill** karunga aur ek **Feedback Buddy** chunoonga.
+* Mera Feedback Buddy: **`___________________________`**
 
 **Signature:** `_______________________`
 
@@ -127,7 +179,7 @@ Main, **`___________________________`**, aaj date **`____/____/202__`** ko ye pr
 > 2. Communication mein meri sabse badi problem abhi kya hai (e.g., meeting mein freeze ho jaana, fast bolna, ya feedback na de paana).
 > 3. Is book ke end tak main kaisa speaker banna chahta/chahti hoon.
 
-*Ye video tumhara **"Day 0 Proof"** hai. Chapter 12 mein jab tum Video #0 aur Video #11 ko side-by-side dekhoge, tab tumhe sach mein pata chalega ki tum kitna badal chuke ho.*
+*Ye video tumhara **"Day 0 Proof"** hai. Chapter 14 (CEO Simulation) mein jab tum Video #0 aur apna Capstone video side-by-side dekhoge, tab tumhe sach mein pata chalega ki tum kitna badal chuke ho.*
 
 * [ ] Contract sign kiya
 * [ ] Phone par **Video #0** record kiya (Max 3 takes!)
@@ -190,6 +242,15 @@ Leader jaisa sound karne ke liye sirf **4 switches** on karne hain:
    * Leader (down-tone): *"We launch on Friday."* (full stop ki aawaz aani chahiye)
 3. **C — Cut Speed by 20%:** Apni normal speed se 20% slow bolo. Har important number, date, ya decision se pehle ek micro-pause lo.
 4. **E — Eliminate Apology Openers:** Har baat *"Sorry to disturb"*, *"Just wanted to quickly..."*, *"Actually..."* se start karna band karo.
+
+---
+
+### Bonus Skill: Vocal Variety — Monotone Robot Mat Bano
+Sirf slow bolna kaafi nahi; flat aawaz bhi neend laati hai. 3 levers use karo:
+* **Emphasis:** Har sentence mein sirf **1 power word** par zor do — *"Ye launch **Friday** ko hoga."*
+* **Volume:** Important line par aawaz thodi upar, secret / serious baat par thodi neeche (log aage jhuk ke sunte hain).
+* **Pitch:** Question par halka upar, decision par neeche. Ek hi sur mein poora paragraph mat bolo.
+> **Drill:** Ek hi sentence *"Humein ye project is quarter mein khatam karna hai"* 3 baar bolo — har baar alag word par zor dekar. Notice karo meaning kaise badalta hai.
 
 ---
 
@@ -288,13 +349,14 @@ Jab tum 20% slow bolte ho, fillers ki jagah pauses use karte ho, aur sentences k
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Apna video pura dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard (Honest Yes / No)
+### Objective 5-Point Video Scorecard (Honest Yes / No)
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya pure video mein **3 se kam filler words** (*umm, ahh, actually, basically*) the? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine kam se kam **2 clear silent pauses** liye? | `[ ] Yes  [ ] No` |
 | 3 | Kya mera aakhri sentence **confident full-stop** (downward tone) par khatam hua? | `[ ] Yes  [ ] No` |
 | 4 | Kya maine camera lens ko dekha (screen par khud ko nahi)? | `[ ] Yes  [ ] No` |
+| 5 | **Review habit:** Kya maine apna video **3-Pass Review** (mute → audio-only → transcript) se dekha aur 4 metrics note kiye? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo maine achi ki:** `___________________________________________`
 * **1 cheez jo Chapter 2 ke video mein fix karunga:** `_______________________`
@@ -466,13 +528,14 @@ Jab koi meeting mein achanak puch le *"Tumhara kya view hai is par?"*, toh panic
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche objective scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya mera **Main Point / Conclusion pehle 10 seconds** mein aa gaya? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine ek **specific example / fact** diya (sirf vague gyaan nahi)? | `[ ] Yes  [ ] No` |
 | 3 | Kya video **60 seconds ke andar** crisp khatam hua? | `[ ] Yes  [ ] No` |
 | 4 | Kya fillers 3 se kam the aur tone confident thi? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya is video mein bhi **fillers 3 se kam** the aur ending downward tone mein thi? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo Chapter 1 se better hui:** `__________________________________`
 * **1 cheez jo next video mein aur sharp karni hai:** `_______________________`
@@ -548,6 +611,16 @@ Har meeting ki shuruat sirf **3 building blocks** se karo:
 > Agar 3 minute tak meeting bhatak rahi ho, toh politely jump in karo:
 > *"Quick alignment ke liye — kya hum confirm kar lein ki aaj ke 30 min ke end tak hamara main decision kya hona chahiye?"*
 > Ye ek sentence tumhe instantly room ka sabse sharp leader bana deta hai.
+
+---
+
+### Bonus Skill: Virtual Meeting Presence (Zoom / Meet / Teams)
+Aadhi meetings ab screen par hoti hain — wahan presence ke rules alag hain:
+* **Camera aankhon ke level par**, chehra frame ke upar wale 1/3 mein, roshni saamne se (peeche window nahi).
+* **Bolte waqt lens dekho**, screen par logon ke chehre nahi — tabhi eye contact feel hota hai.
+* **Camera on rakho** jab tum meeting lead kar rahe ho; mute tab karo jab bol nahi rahe.
+* **Energy 10% zyada** rakho — screen energy ko flat kar deti hai.
+* Opening mein **naam leke handoff** karo (*"Riya, start karo"*) — online silence offline se 3x zyada awkward lagta hai.
 
 ---
 
@@ -648,13 +721,14 @@ Har meeting ki shuruat sirf **3 building blocks** se karo:
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Khud ka video dekh kar neeche scorecard fill kiya
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine **exact Outcome/Goal** clear words mein bataya? | `[ ] Yes  [ ] No` |
 | 2 | Kya time-frame aur agenda crisp (3 points ya kam) the? | `[ ] Yes  [ ] No` |
 | 3 | Kya meri energy **warm yet authoritative** thi (na robotic, na nervous)? | `[ ] Yes  [ ] No` |
 | 4 | Kya end mein awkward silence ki jagah ek **clear handoff** tha? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch2 BLUF):** Kya mera main point / outcome **pehle 10 second** mein aa gaya? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -727,6 +801,15 @@ Jab koi tumhari baat kaat kar beech mein bol pade:
 * Calm voice mein, haath thoda sa raise karke bolo:
   > **"Ek second Amit — main bas apna second point complete kar loon, phir seedha tumhara view lete hain."**
 * Ye ek line pure room ko dikha deti hai ki tumhe dabana aasaan nahi hai.
+
+---
+
+### Bonus Skill: Active Listening — CEO Bolne Se Zyada Sunte Hain
+Disagreement tabhi kaam karta hai jab saamne wale ko lage ki tumne unhe **sach mein suna**:
+* **Paraphrase:** *"Agar main sahi samjha, aapka concern ye hai ki..."* — phir hi apna point rakho.
+* **Ek clarifying question:** *"Aapke hisaab se sabse bada risk kya hai?"*
+* **Beech mein mat kaato** — unke sentence khatam hone ke baad 1 second ruko.
+* **Label the emotion (agar tension ho):** *"Lag raha hai ye timeline aapke liye frustrating hai."*
 
 ---
 
@@ -828,13 +911,14 @@ Jab koi tumhari baat kaat kar beech mein bol pade:
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine pehle saamne wale ke point ko **genuinely acknowledge** kiya? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine **"No / Wrong / But"** ki jagah risk/data ke saath challenge kiya? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine ek **clear alternative solution** propose kiya? | `[ ] Yes  [ ] No` |
 | 4 | Kya meri body language aur tone **calm aur non-defensive** thi? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya disagreement ke waqt bhi meri **pace slow aur aawaz calm** rahi? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -911,6 +995,16 @@ Har important meeting ke baad (chahe meeting ke last 3 minutes mein, ya apni tea
 
 > **The 3-Line Written Follow-Up Rule:**
 > Spoken brief ke 15 minute ke andar wahi **D.O.D.R.** 4 bullet points mein Slack/WhatsApp/Email par daal do. Isse kabhi *"Mujhe laga tha woh karega"* wali ladai nahi hogi.
+
+---
+
+### Bonus Skill: Written Brief — Smart Brevity (Slack / Email)
+Aaj aadhi leadership communication likh kar hoti hai. Har important message ka format:
+1. **Subject / Pehli line = Bottom line:** *"Decision: Q1 launch 15 Feb ko."*
+2. **Why it matters (1 line):** *"Iske baad hi sales campaign start hoga."*
+3. **Bullets (max 3–4):** Owner, deadline, risk.
+4. **Ask / Next step (bold):** *"**Arjun — Thursday 4 PM tak confirm karo.**"*
+* Lambe paragraph, *"Hope you're doing well"* wali 3 lines, aur sab kuch ek block mein — banned.
 
 ---
 
@@ -1011,13 +1105,14 @@ Har important meeting ke baad (chahe meeting ke last 3 minutes mein, ya apni tea
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine clear bataya **kya decide hua** (aur kya nahi karna)? | `[ ] Yes  [ ] No` |
 | 2 | Kya har action item ke saath ek **specific Name + exact Day/Time** tha? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine **blocker/check-in** aur alignment check include kiya? | `[ ] Yes  [ ] No` |
 | 4 | Kya koi naya insaan ye 60-sec video sun kar **bina confusion kaam start** kar sakta hai? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch2 BLUF):** Kya brief ka **main decision pehli line** mein tha? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1041,6 +1136,16 @@ Har important meeting ke baad (chahe meeting ke last 3 minutes mein, ya apni tea
 > Agar tum khud ko ek chhoti si hard feedback nahi de sakte — *"Bhai maine exercise skip ki, mujhe wapas jaakar karna chahiye"* — toh doosron ko hard feedback dene ka chapter padhne ka koi haq nahi banta.
 >
 > **Stop right here. Ch5 ka video banao. Phir wapas aao.**
+
+---
+
+## Integration Checkpoint #1 (Chapter 1–5 Ek Saath)
+
+Naya chapter shuru karne se pehle 1–2 din **sirf revision**. Real life mein frameworks akele nahi aate — ek hi meeting mein 3 ek saath chahiye hote hain (P.A.C.E., BLUF/PREP, C.A.O., A.C.P., D.O.D.R.).
+* [ ] **3 din tak Daily Drill** sirf purane chapters ke scenarios se (website par 🎲 button khud mix karta hai).
+* [ ] **Mixed Scenario (2 min, record karo):** Manager ne team meeting mein achanak pucha: *"Release delay kyun hua aur ab plan kya hai?"* — BLUF mein jawab do, ek colleague ke idea se A.C.P. se disagree karo, aur end mein D.O.D.R. se brief do.
+* [ ] **Feedback Buddy session:** Ye mixed video buddy ko bhejo — Clarity / Confidence / Structure par 3-line feedback lo.
+* [ ] **Metrics compare:** Video #0 vs latest video — fillers/min, WPM, seconds-to-point. Kya numbers better hue?
 
 ---
 
@@ -1196,13 +1301,14 @@ Hard feedback hamesha **1-on-1 (private)** mein do — kabhi sabke saamne nahi! 
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine **specific Situation + Behavior** bataya (vague blame nahi)? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine clearly **Impact** explain kiya? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine sugarcoating ("great job but...") avoid ki aur **direct** raha? | `[ ] Yes  [ ] No` |
 | 4 | Kya end mein ek **clear Next Step + listening question** tha? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya maine **zero apology openers** (*"sorry to say", "just wanted to"*) use kiye? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1378,13 +1484,14 @@ Chahe project band karna ho, deadline change karni ho, kisi ka proposal reject k
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya decision **pehle 15 seconds** mein seedha aa gaya (no buildup)? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine **"We decided"** own kiya (bina management ko blame kiye)? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine genuine **empathy** dikhayi bina weak/apologetic hue? | `[ ] Yes  [ ] No` |
 | 4 | Kya end mein ek **concrete Next Step + Q&A space** tha? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch6 S.B.I.N.):** Kya maine Why mein sirf **facts** bole, kisi par blame ya judgement nahi? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1567,13 +1674,14 @@ Audience ko brain-map de do taaki unhe pata ho kitna time lagega aur kya milega:
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
 * [ ] Video dekha aur neeche scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine bolne se pehle **1–2 second ka calm pause** liya? | `[ ] Yes  [ ] No` |
 | 2 | Kya mera **Hook pehle 10 seconds** mein aaya (intro se pehle)? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine crisp **3-point Map + Audience Promise** diya? | `[ ] Yes  [ ] No` |
 | 4 | Kya meri standing posture aur vocal energy **stage/boardroom-ready** lagi? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya Hook ke turant baad maine **1.5 second ka pause** liya? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1753,13 +1861,14 @@ Chahe tum **KT session** le rahe ho, **kisi microservice / program ko padha rahe
 * [ ] Video record kiya *(Max 3 takes — calm teacher/leader energy)*
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine details/code se pehle **Business "Why"** simple words mein samjhaya? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine poora flow **3–4 clear steps** mein break kiya (bina jargon dump ke)? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine ek honest **"kya kaam nahi kiya / trade-off"** share kiya? | `[ ] Yes  [ ] No` |
 | 4 | Kya maine questions ke liye clear **ground rule** set kiya? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch8 H.M.P.):** Kya walkthrough ki shuruat **Hook ya Promise** se hui ("aaj main bataunga" se nahi)? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1780,6 +1889,16 @@ Chahe tum **KT session** le rahe ho, **kisi microservice / program ko padha rahe
 > **Ruk jao!** Kya tumhara **`SLAC - Ch9 - KT Walkthrough BFTW`** video record aur upload ho chuka hai?
 >
 > Agar nahi hua, toh yaad rakho — sirf slides ya notes padhne se Q&A ka confidence nahi aata. Pehle Chapter 9 ka walkthrough video shoot karo, scorecard tick karo, aur phir Presenter Q&A Mastery unlock karo!
+
+---
+
+## Integration Checkpoint #2 (Chapter 6–9 Ek Saath)
+
+Naya chapter shuru karne se pehle 1–2 din **sirf revision**. Real life mein frameworks akele nahi aate — ek hi meeting mein 3 ek saath chahiye hote hain (S.B.I.N., D.W.E.N., H.M.P., B.F.T.W.).
+* [ ] **3 din tak Daily Drill** sirf purane chapters ke scenarios se (website par 🎲 button khud mix karta hai).
+* [ ] **Mixed Scenario (2 min, record karo):** Tumhe team ko batana hai ki ek feature band ho raha hai (D.W.E.N.), uske baad naye system ka 60-second walkthrough dena hai (H.M.P. opening + B.F.T.W.), aur ek teammate ko private mein feedback dena hai jo baar-baar deadline miss karta hai (S.B.I.N.).
+* [ ] **Feedback Buddy session:** Ye mixed video buddy ko bhejo — Clarity / Confidence / Structure par 3-line feedback lo.
+* [ ] **Metrics compare:** Video #0 vs latest video — fillers/min, WPM, seconds-to-point. Kya numbers better hue?
 
 ---
 
@@ -1949,13 +2068,14 @@ Har sawaal par autopilot mein **P.V.A.C.** chalao:
 * [ ] Video record kiya *(Max 3 takes — warm, unshaken energy)*
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine jawab se pehle **2-second ka calm pause** liya? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine questioner ko **specifically appreciate** kiya (generic "good question" nahi)? | `[ ] Yes  [ ] No` |
 | 3 | Kya maine **Confirmed Fact vs. Need-to-Verify** bina bluff aur bina sharam ke alag rakha? | `[ ] Yes  [ ] No` |
 | 4 | Kya maine end mein **check-in / follow-up invite** kiya? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch2 BLUF):** Kya har answer ki **pehli line hi jawab** thi? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -1973,7 +2093,7 @@ Har sawaal par autopilot mein **P.V.A.C.** chalao:
 
 > [!CAUTION]
 > ### STOP! ACCOUNTABILITY GATE #11
-> **Second-last chapter!**
+> **Audience Superpower Chapter!**
 > Check karo: Kya tumhara **`SLAC - Ch10 - Presenter QA Mastery`** video upload ho chuka hai?
 >
 > Agar nahi hua, toh ruk jao — pichle chapter mein tumne **Presenter** banna seekha, aur is chapter mein tum **Audience** bankar room dominate karna seekhoge. **Pehle Ch10 complete karo, tabhi aage badho!**
@@ -2146,13 +2266,14 @@ Bahut baar presenter tumhare sawaal ka adhoora ya gol-mol jawab de deta hai. Log
 * [ ] Video record kiya *(Max 3 takes — curious, confident, zero-ego tone)*
 * [ ] YouTube par upload kiya (`Unlisted` ya `Public`) aur scorecard bhara
 
-### Objective 4-Point Video Scorecard
+### Objective 5-Point Video Scorecard
 | # | Check | Yes / No |
 | :---: | :--- | :---: |
 | 1 | Kya maine bina *"Sorry / dumb question"* bole confident opener use kiya? | `[ ] Yes  [ ] No` |
 | 2 | Kya maine sawaal se pehle **1-line context** diya taaki question crisp ho? | `[ ] Yes  [ ] No` |
 | 3 | Kya mera **follow-up** pehle answer ko acknowledge karke respectfully poocha gaya? | `[ ] Yes  [ ] No` |
 | 4 | Kya meri tone **curious aur collaborative** thi (interrogative ya rude nahi)? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya sawaal poochte waqt bhi **fillers 3 se kam** the? | `[ ] Yes  [ ] No` |
 
 * **1 cheez jo best lagi:** `______________________________________________`
 * **1 cheez jo improve karni hai:** `_______________________________________`
@@ -2165,83 +2286,435 @@ Bahut baar presenter tumhare sawaal ka adhoora ya gol-mol jawab de deta hai. Log
 ---
 ---
 
-# CHAPTER 12: Before vs. After — The CEO Operating System
-### *Proof of Transformation, 30-Day Habit & Welcome to the Top 1%*
+# CHAPTER 12: Data Ko Story Mein Kaise Badlein
+### *Executive Storytelling — Numbers Batane Se Log Maante Nahi, Story Se Action Lete Hain*
 
 > [!CAUTION]
-> ### FINAL ACCOUNTABILITY GATE #12
-> **STOP.** Ye aakhri gate hai.
-> Apna YouTube channel ya Course progress check karo:
-> **Kya tumhare paas Video #0 se lekar Video #11 tak (total 12 videos) uploaded hain?**
+> ### STOP! ACCOUNTABILITY GATE #12
+> Check karo: Kya tumhara **`SLAC - Ch11 - Audience Questions CQF`** video upload ho chuka hai?
 >
-> * Agar **NAHI** — toh ye chapter tumhare liye nahi khula hai. Wapas jao, jo bhi chapter missing hai uska video complete karo. Adhoora kaam leaders nahi karte.
-> * Agar **HAAN** — toh ek second ruk kar khud par garv karo. **95% log jo self-help books aur courses start karte hain, woh Chapter 2 ke aage action nahi lete. Tum un top 5% mein ho jinhone sirf padha nahi — KAR KE DIKHAYA.**
+> Agar nahi, toh pehle Ch11 complete karo. Ab tak tumne clarity, meetings, feedback aur Q&A seekha — ab seekhenge woh skill jo **good managers ko inspiring CEOs** banati hai: **Storytelling.**
 
 ---
 
-## 1. The Moment of Truth: Video #0 vs. Video #11 Comparison
+## 1. The Real Scene
 
-Abhi, isi waqt, apna phone uthao aur ye **5-Minute Forensic Audit** karo:
-1. Pehle apna **`SLAC - Ch0 - Baseline`** video play karo (jo tumne Day 1 par record kiya tha).
-2. Turant uske baad apna **`SLAC - Ch11 - Audience Questions CQF`** (ya **Ch10 Presenter Q&A**) video play karo.
+Quarterly review mein 2 product managers ne apna proposal rakha: customer onboarding flow rebuild karne ke liye ₹15 lakh aur 6 weeks chahiye.
 
-**Ab khud apni aankhon se farq note karo:**
+**PM 1 (Pure Data Dump):**
+*"Slides par aap dekh sakte hain hamara Day-1 drop-off 38% hai, funnel step 3 par latency 4.2 seconds hai, NPS 34 hai, aur support tickets 22% badhe hain. Isliye humein onboarding rebuild karna chahiye."*
+Result? Leadership ne kaha: *"Interesting data. Q3 mein dekhte hain."*
 
-| Transformation Check | Video #0 (Day 1) | Video #11 (Today) |
+**PM 2 (Data + 45-Second Story):**
+*"Pichhle Tuesday main ek real customer — Ramesh, ek chhote bakery owner — ke saath baitha tha jab woh hamara app setup kar raha tha. Step 3 par OTP 40 second late aaya, screen freeze ho gayi. Ramesh ne phone rakha aur bola: 'Bhaiya, isse achha toh purani notebook hi hai.' Us din aise 1,400 Ramesh humne kho diye — 38% Day-1 drop-off, har mahine ₹18 lakh ka loss. Jab humne sirf ek test group mein Step 3 ko 1-click kiya, drop-off aadha ho gaya. Isliye mujhe 6 weeks aur ₹15 lakh chahiye taaki har Ramesh pehle 2 minute mein live ho jaye."*
+Result? Budget **usi meeting mein approve** ho gaya.
+
+---
+
+## 2. Why It Matters
+
+Chip & Dan Heath (*Made to Stick*) aur Nancy Duarte (*Resonate*) dono ki research ek hi baat dikhati hai:
+* **Data dimaag ko convince karta hai, story dil ko move karti hai.** Log numbers 10 minute baad bhool jaate hain, par *Ramesh aur uski bakery* 6 mahine baad bhi yaad rehti hai.
+* Corporate storytelling ka matlab filmon jaisi lambi kahani nahi hai — **45 se 60 second ki ek sharp business story** jo 1 insaan ya 1 real incident se data ko zinda kar de.
+
+---
+
+## 3. How To Do It — The "S.C.R.L." 60-Second Story Formula
+
+Har business story mein sirf **4 beats** hote hain (Nancy Duarte ka *What Is vs. What Could Be* structure):
+
+1. **S — Scene (1 Real Person, Time & Place — 10 sec):**
+   * Abstract *"users"* mat bolo — 1 real customer, teammate, ya incident dikhao. (*"Pichhle Friday 11 PM par jab checkout server crash hua..."*)
+2. **C — Conflict / Tension (Kya Toota Ya Kya Daav Par Tha — 15 sec):**
+   * Bina tension ke koi story nahi hoti. Real pain + 1 concrete number jodo. (*"38% log wahi ruk gaye — har mahine ₹18 lakh ka loss."*)
+3. **R — Resolution / Turning Point (Kya Change Kiya — 20 sec):**
+   * Kya experiment, fix, ya decision liya gaya aur uska result kya aaya.
+4. **L — Lesson / Ask (Is Story Se Ab Humein Kya Karna Hai — 15 sec):**
+   * Story ko hawa mein mat chhodo — seedha apne **decision, lesson, ya ask** se jodo.
+
+> **Story Bank Habit:** Apne phone ke Notes app mein ek note banao: **"My Story Bank."** Jab bhi office mein koi customer call, production incident, ya team win ho, 2 lines likh lo. 2 mahine mein tumhare paas 20 ready-to-use CEO stories hongi.
+
+---
+
+## 4. Cheat Sheet: Mat Bolo ❌ vs. Aise Bolo ✅
+
+| Moment | Mat Bolo ❌ (Dry Data / Lecture) | Aise Bolo ✅ (S.C.R.L. Business Story) |
 | :--- | :--- | :--- |
-| **Voice Pace & Confidence** | `_____________________` | `_____________________` |
-| **Filler Words (*umm, actually*)** | `_____________________` | `_____________________` |
-| **Structure & Clarity** | `_____________________` | `_____________________` |
-| **Eye Contact & Posture** | `_____________________` | `_____________________` |
-
-**Sabse bada shift jo mujhe khud mein dikha:**
-`_______________________________________________________________________`
-`_______________________________________________________________________`
-
-*Yaad rakhna: Koi motivation video tumhe woh confidence nahi de sakta jo **khud ka proof** deta hai. Ab tumhare paas video proof hai ki tum CEO-level clarity ke saath bol sakte ho.*
+| Budget maangna | *"Humein monitoring tool ke liye budget chahiye kyunki uptime important hai."* | *"Last Sunday 2 AM par alert nahi aaya — 3 ghante checkout band raha, ₹9 lakh gaye. Ek ₹80k/month ka tool usse 2 minute mein pakad leta. Isliye ye approval chahiye."* |
+| Team ko motivate karna | *"Guys quality bahut zaroori hai, dhyan se kaam karo."* | *"Kal ek hospital admin ne email likha ki hamare app ki wajah se unki nurse ka 2 ghanta daily bacha. Hum sirf code nahi likh rahe — kisi ka real din aasaan bana rahe hain."* |
+| Failure se seekh | *"Testing improve karni chahiye."* | *"Pichhle release mein ek missing null-check ne 40,000 users ko logout kar diya. Us ek bug ne humein sikhaya ki automated smoke test optional nahi hai."* |
+| Interview mein achievement | *"Maine performance optimize ki aur 40% fast kiya."* | *"Diwali sale ke 10 din pehle hamara search page 6 second le raha tha — marketing panic mein thi. Maine slow queries profile ki, caching add ki, aur page 1.2 sec par aaya — record sale bina crash hui."* |
 
 ---
 
-## 2. How to Never Lose This Skill — The 30-Day CEO Operating System
+## 5. The Impact
 
-Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas weak ho jaoge. Isliye agle **30 days** ke liye sirf ye **3 simple weekly habits** lock karo:
-
-1. **The Weekly 60-Second Short (Every Sunday — Mandatory):**
-   * Har Sunday ko 1 minute ka video record karo (Unlisted ya Public) — us hafte ki apni **1 sabse badi leadership learning**, ek KT summary, ya kisi real meeting ki practice.
-2. **The Pre-Meeting 2-Minute Prep (Before Important Calls):**
-   * Kisi bhi important meeting ya KT se 2 minute pehle sticky note par sirf 2 cheezein likho:
-     * *Mera 1-sentence Bottom Line (BLUF) ya Business "Why" kya hai?*
-     * *Is meeting ka desired Outcome kya hai?*
-3. **The Community Gym (Speak Like a CEO Website):**
-   * Akela insaan jaldi thak jaata hai. Community mein raho — hafte mein kam se kam **1 video post karo** aur **2 logon ko constructive feedback do.** Doosron ko feedback dene se tumhari apni communication 2x fast sharp hoti hai!
-
-### Your 30-Day Weekly Habit Tracker (Tick as You Complete)
-* **Week 1:** `[ ] 1 Short Recorded` | `[ ] Used BLUF/CAO in 2 real meetings` | `[ ] Gave 1 S.B.I.N. feedback`
-* **Week 2:** `[ ] 1 Short Recorded` | `[ ] Handled 1 disagreement with A.C.P.` | `[ ] Sent 2 D.O.D.R. briefs`
-* **Week 3:** `[ ] 1 Short Recorded` | `[ ] Delivered 1 KT/Update using B.F.T.W.` | `[ ] Asked 2 Mental-Model questions (C.Q.F.)`
-* **Week 4:** `[ ] 1 Short Recorded` | `[ ] Used 3-Case Q&A + Specific Appreciation` | `[ ] Ready for Public Shorts Challenge!`
+* Tumhari presentations aur pitches **yaad reh jaati hain** — log tumhare slides nahi, tumhari story quote karte hain.
+* Budget approval, stakeholder buy-in, aur team alignment bina pushy hue **2x fast** milta hai.
+* Interviews mein tum "ek aur candidate" se **memorable leader** ban jaate ho.
 
 ---
 
-## Action Arena — Chapter 12 (Final Capstone Video #12)
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-### Your Graduation Challenge (`#SLAC-Ch12`)
-* **Task:** Apna **Final 60-Second Capstone Video** record karo:
-  1. **Hook:** *"12 chapters pehle meri sabse badi communication problem thi..."*
-  2. **Proof:** *"Is course ke 12 videos aur real meetings ke baad jo sabse bada change aaya woh hai..."*
-  3. **Commitment:** *"Agle 30 days mein mera next leadership goal hai..."*
-* **Challenge:** Agar tumne ab tak saare videos **Unlisted** rakhe the — toh aaj **ek baar** courage dikhao aur is Graduation Video ko **Speak Like a CEO Community** (ya Public YouTube/LinkedIn) par share karo! *(Still optional — par try karo, tum ready ho!)*
-* **Title on YouTube:** `SLAC - Ch12 - Speak Like a CEO Graduation`
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** S.C.R.L. use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain.
 
-### Final Graduation Checklist
-* [ ] Video #0 vs Video #11 comparison complete kiya
-* [ ] Capstone Video #12 record aur upload kiya
-* [ ] **Speak Like a CEO Community** mein apna Graduation Video share kiya!
+### Scenario 1: Tech Debt Ke Liye Time Maangna
+**Situation:** Product manager sirf naye features chahta hai; tumhe 1 sprint tech debt clean karne ke liye chahiye.
+**❌ Normal banda:** "Codebase bahut messy ho gaya hai, refactoring zaroori hai, warna maintainability kharab hogi."
+**✅ Pro aise bolta hai (S.C.R.L.):** "Pichhle mahine jab humne ek chhota discount banner add kiya, 2 din ka kaam 9 din chala gaya kyunki purana billing code 4 jagah copy-paste tha. Us delay se Diwali promo 1 hafta late gaya. Ek sprint cleanup se agle 6 mahine har feature 2x fast ship hoga. Isliye next sprint humein ye investment chahiye."
+**Kyun kaam karta hai:** Non-tech PM ko "refactoring" samajh nahi aata; "2 din ka kaam 9 din + missed Diwali promo" turant samajh aata hai.
+
+### Scenario 2: Team Ko Customer Impact Yaad Dilana
+**Situation:** Sprint boring lag raha hai, team ki energy low hai.
+**❌ Normal banda:** "Guys, energy low lag rahi hai, thoda ownership dikhao aur sprint complete karo."
+**✅ Pro aise bolta hai (S.C.R.L.):** "Kal support call par maine ek teacher ko suna — woh har raat 11 baje tak attendance manually Excel mein daalti thi. Jo export button hum is sprint mein bana rahe hain, woh uska 1 ghanta roz bachayega. Ye sirf ek Jira ticket nahi hai — chaliye Friday tak use live karte hain."
+**Kyun kaam karta hai:** Lecture energy aur girata hai; ek real human story purpose deti hai.
+
+### Scenario 3: Interview Mein "Biggest Failure" Sawaal
+**Situation:** Interviewer: "Apna koi bada failure batao."
+**❌ Normal banda:** "Mera koi bada failure nahi hua... bas ek baar thoda sa deadline miss hua tha kyunki requirements change hui thi."
+**✅ Pro aise bolta hai (S.C.R.L.):** "2 saal pehle maine bina load test kiye ek billing change Friday shaam deploy kar diya. Raat 9 baje traffic spike par 600 orders fail ho gaye. Maine turant rollback kiya, saare affected users ko manual retry karwaya, aur Monday ko automated pre-deploy checklist banayi. Us din se hamara Friday-deploy zero-incident rule bana — aur mujhe seekh mili ki speed kabhi safety se badi nahi."
+**Kyun kaam karta hai:** Real ownership + tension + concrete fix + lesson = senior maturity.
+
+### Scenario 4: Client Ko Higher Price Justify Karna
+**Situation:** Client bol raha hai: "Doosra vendor 20% sasta de raha hai."
+**❌ Normal banda:** "Sir hamari quality bahut achhi hai, hamari team experienced hai, isliye price zyada hai."
+**✅ Pro aise bolta hai (S.C.R.L.):** "Last year ek retail client ne sasta vendor chuna tha — 4 mahine baad unka checkout Diwali ke din 6 ghante band raha aur unka ₹40 lakh ka business gaya. Phir woh hamare paas aaye aur 8 mahine se 99.98% uptime par hain. Aap sirf code nahi khareed rahe — peak days par peace of mind khareed rahe hain."
+**Kyun kaam karta hai:** "Hum achhe hain" sab bolte hain; real cost-of-failure story price ko investment bana deti hai.
+
+### Scenario 5: Naye Process Ke Liye Team Ko Convince Karna
+**Situation:** Tum chahte ho team code review checklist follow kare; log bol rahe hain "extra time lagta hai."
+**❌ Normal banda:** "Ye company policy hai, sabko checklist follow karni padegi."
+**✅ Pro aise bolta hai (S.C.R.L.):** "Yaad hai last month Saturday ko hum sab 4 ghante war-room mein baithe the? Sirf ek missing config key ki wajah se jo PR mein kisi ne notice nahi ki. Ye 2-minute checklist wahi 5 cheezein pakadti hai. 2 minute Friday ko ya 4 ghante Saturday ko — choice aasaan hai. Chaliye 2 week trial karte hain."
+**Kyun kaam karta hai:** "Policy hai" se resistance aata hai; shared painful memory yaad dilaane se team khud haan bolti hai.
+
+---
+
+## Action Arena — Chapter 12 (Page 1: Reflect & Script)
+
+### Part A: Quick Reflection
+1. Pichhle 3 mahine mein koi ek real incident (customer pain, bug, ya big win) yaad karo jisse tumne kuch seekha:
+   `___________________________________________________________________`
+2. Abhi tak main presentations mein zyada tar sirf dry numbers bolta hoon ya real human examples bhi deta hoon?
+   `___________________________________________________________________`
+
+### Part B: Worked Demo Script (S.C.R.L. Business Story — 55 Seconds)
+> **S (Scene):** *"Pichhle mahine main ek customer support call par silent listener tha. Ek small business owner, Meera ji, 20 minute se apna invoice download karne ki koshish kar rahi thi."*
+>
+> **C (Conflict):** *"Button chhupa hua tha aur page 3 baar crash hua. Unhone call par kaha — 'Agar bill nikaalna itna mushkil hai toh main doosra app dekh leti hoon.' Aise 450 tickets har mahine aa rahe hain."*
+>
+> **R (Resolution):** *"Humne sirf 3 din mein ek prototype banaya jahan invoice home screen par 1-click mein milta hai — beta users mein support tickets 60% gir gaye."*
+>
+> **L (Lesson / Ask):** *"Data kehta hai tickets kam honge, par asli baat ye hai ki Meera ji jaise customers rukenge. Isliye mera ask hai: is Friday hum is 1-click flow ko 100% users ke liye ship karein."*
+
+### Part C: Fill-in-the-Blanks S.C.R.L. Script (Apni Business Story Banao)
+* **S (Scene — 1 Person, Time & Place):** *"Pichhle `_________` ko jab `______________________` (kaun aur kya kar raha tha)..."*
+* **C (Conflict — Pain + 1 Number):** *"Problem ye hui ki `________________________` — iska impact `____________________` (number/cost) tha."*
+* **R (Resolution — Kya Kiya & Result):** *"Tab humne `________________________` kiya, aur result ye aaya ki `________________________`."*
+* **L (Lesson / Ask):** *"Isliye mera takeaway / ask ye hai: `_________________________________`."*
+
+### Part D: Apni Final 55-Second Story Script Likho
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+
+---
+
+## Action Arena — Chapter 12 (Page 2: Shoot, Score & Apply)
+
+### Today's Mandatory Video Challenge (`#SLAC-Ch12`)
+* **Task:** Apne kaam ya life ke kisi real data/proposal ko **S.C.R.L. (Scene → Conflict → Resolution → Lesson/Ask)** story mein 50–60 seconds mein sunao.
+* **Title on YouTube:** `SLAC - Ch12 - Executive Storytelling SCRL` (`Unlisted` mandatory | `Public` optional)
+
+### Action Checklist
+* [ ] Story mein kam se kam **1 real insaan/moment** aur **1 hard number** dono hain
+* [ ] Story 60 seconds ke andar crisp khatam hoti hai aur clear Lesson/Ask par land karti hai
+* [ ] Video record kiya *(Max 3 takes)* + 3-Pass Review kiya + 4 metrics note kiye
+* [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
+
+### Objective 5-Point Video Scorecard
+| # | Check | Yes / No |
+| :---: | :--- | :---: |
+| 1 | Kya pehle 10 seconds mein **real Scene** (person/time/place) set hua? | `[ ] Yes  [ ] No` |
+| 2 | Kya **Conflict / Tension** clear tha aur 1 concrete number se juda tha? | `[ ] Yes  [ ] No` |
+| 3 | Kya **Resolution** aur clear **Lesson / Ask** par strong landing hui? | `[ ] Yes  [ ] No` |
+| 4 | Kya delivery mein **vocal variety** (pause + emphasis) thi, monotone nahi? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya pure video mein **fillers 3 se kam** the aur ending downward tone mein thi? | `[ ] Yes  [ ] No` |
+
+* **1 cheez jo best lagi:** `______________________________________________`
+* **1 cheez jo improve karni hai:** `_______________________________________`
+
+### 48-Hour Real-World Micro-Mission
+* [ ] Agle 48 ghante mein apni "Story Bank" note mein **3 real office stories** likho, aur unme se 1 kisi meeting ya 1-on-1 mein use karo.
+
+---
+---
+
+# CHAPTER 13: Senior Leadership Ko 2-Minute Update Kaise Dein
+### *Skip-Level, VP, Director & Board Meetings — The S.C.Q.A. Pyramid Formula*
+
+> [!CAUTION]
+> ### STOP! ACCOUNTABILITY GATE #13
+> Check karo: Kya tumhara **`SLAC - Ch12 - Executive Storytelling SCRL`** video upload ho chuka hai?
+>
+> Agar nahi, toh pehle Ch12 complete karo. Ye aakhri skill chapter hai — iske baad **Chapter 14: CEO Simulation Capstone** hai!
+
+---
+
+## 1. The Real Scene
+
+Achanak calendar par invite aata hai: **"15-Min Project Review with VP Engineering."**
+Tumhare paas sirf **2 minute** hain apna update dene ke liye.
+
+**Average Engineer / Manager:**
+*"Hi sir, so basically last 3 sprints se humne microservice refactor start kiya tha, pehle humne Kafka evaluate kiya, phir RabbitMQ dekha, phir DevOps se permissions mein 4 din lage, abhi 60% APIs migrated hain aur kuch unit tests bache hain..."*
+45 seconds baad VP beech mein kaat dete hain: **"Wait — are we launching on time or not? And what do you need from me?"**
+
+**CEO-Level Communicator (S.C.Q.A.):**
+*"**Situation:** Q2 mein humara target checkout latency 50% kam karna hai. **Complication:** Load testing mein legacy payment gateway bottleneck nikla — isse 15 May ka launch 1 week slip hone ka risk hai. **Question:** Kya hum full migration ke saath 22 May ko launch karein, ya core 80% traffic 15 May ko aur baaki 22 May ko? **Answer (Mera Recommendation):** Phased launch — 15 May ko 80% UPI traffic live karein, jisse revenue target hit hoga aur risk zero rahega. **Need from you:** Aaj is phased plan par go-ahead. Details slide 2 par hain agar deep dive chahiye."*
+
+VP muskura kar bolte hain: **"Approved. Best update of the week."**
+
+---
+
+## 2. Why It Matters
+
+Barbara Minto (*The Pyramid Principle* — McKinsey ka gold standard) ke hisaab se senior leaders ka dimaag **top-down** chalta hai:
+* Unhe tumhari mehnat ki kahani nahi, **decision, risk, aur business impact** chahiye.
+* Jab tum chronology (*"pehle ye kiya, phir woh kiya"*) mein bolte ho, toh senior leaders impatient ho jaate hain aur beech mein interrupt karte hain.
+* Jab tum **2 minute mein S.C.Q.A. + 1 Clear Ask** dete ho, toh tum "task executor" se **strategic owner** dikhne lagte ho.
+
+---
+
+## 3. How To Do It — The "S.C.Q.A." 2-Minute Executive Update
+
+Skip-level, VP review, client steering committee, ya board update — hamesha ye **4 blocks + 1 Ask** chalao:
+
+1. **S — Situation (15 sec — Agreed Fact / Goal):**
+   * Ek line jo sab pehle se jaante aur maante hain. (*"Is quarter ka goal onboarding conversion 20% badhana hai."*)
+2. **C — Complication (20 sec — Kya Badla / Kya Risk Hai):**
+   * Woh problem, blocker, ya opportunity jiski wajah se ye meeting ho rahi hai. (*"Par KYC vendor ke downtime se pichhle 10 din mein conversion 4% gira hai."*)
+3. **Q — Question (10 sec — Asli Decision Kya Hai):**
+   * Seedha trade-off ya question frame karo (kabhi-kabhi ye implied bhi ho sakta hai). (*"Sawaal hai: kya hum current vendor ko fix hone ka wait karein ya backup vendor integrate karein?"*)
+4. **A — Answer / Recommendation (45 sec — Tumhara Stand + 2–3 Proof Points):**
+   * **Apna clear recommendation pehle bolo**, phir sirf 2–3 supporting reasons (cost, timeline, impact). Options phekar mat bhaago — leader opinion rakhta hai!
+5. **The Ask (15 sec — Unse Kya Chahiye):**
+   * *"Mujhe aapse aaj ye chahiye: [Decision / Budget / Escalation / FYI only]."*
+   * End mein bolo: **"Kahan deep dive karna chahenge?"** (Control unko do, par frame tumhara!)
+
+> **The "Traffic Light" Shortcut (Agar Sirf 30 Seconds Milein):**
+> Status hamesha **Green / Amber / Red** se start karo:
+> *"Status: **Amber.** Launch 15 May ko still possible hai, par DevOps approval kal 5 PM tak nahi aaya toh 3 din slip hoga. Ask: kya aap DevOps lead ko aaj ping kar sakte hain?"*
+
+---
+
+## 4. Cheat Sheet: Mat Bolo ❌ vs. Aise Bolo ✅
+
+| Executive Moment | Mat Bolo ❌ (Bottom-Up / Activity List) | Aise Bolo ✅ (S.C.Q.A. Top-Down) |
+| :--- | :--- | :--- |
+| Skip-level update | *"Is hafte maine 12 PR merge kiye, 3 bugs fix kiye, 2 meetings attend ki..."* | *"Status Green: Search revamp 80% done, Friday beta live. Risk: mobile QA pending. Ask: 1 QA engineer 2 din ke liye chahiye."* |
+| Problem escalate karna | *"Sir, vendor respond nahi kar raha, bahut issue ho raha hai, kya karein?"* | *"Complication: vendor 5 din se silent, launch at risk. 2 options hain — mera recommendation Option B (backup API, 3 days effort). Kya proceed karein?"* |
+| Bad news upar dena | *"Thoda sa challenge aa raha hai, hum try kar rahe hain..."* (vague!) | *"Status Red: 10 May ki deadline 1 week slip hogi due to security audit. Mitigation: scope split. Nayi confirmed date: 17 May."* |
+| FYI vs Decision | *(VP ko samajh hi nahi aaya unhe kya karna hai)* | *"Ye sirf FYI update hai — koi decision nahi chahiye. Bas visibility de raha hoon ki..."* |
+
+---
+
+## 5. The Impact
+
+* Skip-level aur leadership calls ka **darr khatam** — tumhe pata hai pehle 90 seconds mein exact kya bolna hai.
+* Senior leaders tumhe **promotable** maante hain, kyunki tum unka time bachate ho aur unki bhasha (impact + options + recommendation) bolte ho.
+* Tumhe zyada visibility aur bade ownership wale projects milne lagte hain.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** S.C.Q.A. use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain.
+
+### Scenario 1: Skip-Level 1-on-1 Mein "How Are Things Going?"
+**Situation:** Director ke saath 15-min skip-level call; unhone pucha: "Kaisa chal raha hai sab?"
+**❌ Normal banda:** "Sab theek hai sir, busy chal raha hai, sprint ke kaam kar rahe hain, sab achha hai."
+**✅ Pro aise bolta hai (S.C.Q.A.):** "Overall Green — pichhle mahine hamari team ne checkout bugs 45% kam kiye. Ek complication dekh raha hoon: cross-team API dependencies ki wajah se har release 3 din slow ho raha hai. Mera suggestion hai ki hum ek shared contract-testing step add karein. Agar aap align hain, toh main ek 1-page proposal bana kar agle hafte share karunga."
+**Kyun kaam karta hai:** "Sab theek hai" = missed opportunity. 1 win + 1 systemic risk + 1 proactive solution = future lead.
+
+### Scenario 2: VP Review Mein Project Red Ho Gaya
+**Situation:** Tumhara project 2 hafte delay ho raha hai; VP ko 2 minute mein batana hai.
+**❌ Normal banda:** "Sir humne bahut mehnat ki, par database migration mein unexpected issues aa gaye, aur ek developer leave par tha..."
+**✅ Pro aise bolta hai (S.C.Q.A.):** "Status: Red. Target 1 June tha, par legacy schema ke undocumented edge cases se 2 hafte ka gap dikha hai. Sawaal: poora launch 15 June karein ya Phase 1 (90% users) 1 June ko aur enterprise accounts 15 June ko? Mera recommendation: phased launch — revenue on time aayega. Ask: is split par aapka sign-off. Kahan deep dive karein?"
+**Kyun kaam karta hai:** Bad news chhupaya nahi, bahaane nahi banaye — options + recommendation lekar aaye.
+
+### Scenario 3: Executive Sponsor Se Extra Headcount Maangna
+**Situation:** Team overloaded hai; tumhe 2 naye engineers ka approval chahiye.
+**❌ Normal banda:** "Sir team par bahut pressure hai, sab burnout ho rahe hain, humein 2 log aur chahiye."
+**✅ Pro aise bolta hai (S.C.Q.A.):** "Situation: Q3 roadmap mein 4 revenue features committed hain. Complication: current 5-person team ki capacity sirf 2.5 features ki hai, aur on-call load 30% time le raha hai. Question: kya hum 2 features drop karein ya 2 engineers add karein? Recommendation: 2 hires (₹40L annual cost) jo ₹3Cr ka Q3 revenue protect karenge. Ask: aaj hiring req approve kar dein."
+**Kyun kaam karta hai:** "Burnout" emotion hai; "capacity vs committed ₹3Cr revenue" business case hai.
+
+### Scenario 4: Lift / Corridor Mein CEO Se 30-Second Update
+**Situation:** CEO ne lift mein pucha: "New mobile app kaisa chal raha hai?"
+**❌ Normal banda:** "Achha chal raha hai sir, design ho gaya hai, backend par kaam chal raha hai, Android almost done hai..."
+**✅ Pro aise bolta hai (Traffic Light + S.C.Q.A.):** "Status Green — 1,000 beta users live hain aur crash-free rate 99.6% hai. Ek chhota bottleneck: iOS App Store review 4 din le raha hai. Humne backup release date Friday rakhi hai. Abhi koi help nahi chahiye — Monday tak full numbers email kar dunga."
+**Kyun kaam karta hai:** 25 seconds mein status, proof metric, risk, aur no-ask clarity. CEO ko lagta hai sab control mein hai.
+
+### Scenario 5: Client Steering Committee Ko Scope Change Batana
+**Situation:** Client ke mid-project requests ne timeline 3 hafte badha di hai; client VP ke saamne rakhna hai.
+**❌ Normal banda:** "Aapki team ne bahut saare changes bole hain, isliye ab hum time par nahi de payenge."
+**✅ Pro aise bolta hai (S.C.Q.A.):** "Situation: hamara original goal 30 June go-live hai. Complication: pichhle 2 weeks mein 4 high-value additions aaye hain jo 3 weeks ka extra effort maangte hain. Question: kya hum 30 June ko core scope live karein aur ye 4 additions 21 July ko, ya poora bundle 21 July ko? Recommendation: 30 June core live taaki aapki sales team Q3 miss na kare. Ask: aapka confirmation taaki hum schedule lock karein."
+**Kyun kaam karta hai:** Blame nahi ("aapki team ne..."), sirf clean trade-off aur client ke faayde par focus.
+
+---
+
+## Action Arena — Chapter 13 (Page 1: Reflect & Script)
+
+### Part A: Quick Reflection
+1. Pichhle 2 mahine mein kisi senior leader / client / boss ke saamne kab tumne *chronological* update diya aur unhe beech mein tokna pada?
+   `___________________________________________________________________`
+2. Abhi jis project/kaam par tum ho, uska **Traffic Light Status (Green / Amber / Red)** aur **1 Clear Ask** kya hai?
+   `___________________________________________________________________`
+
+### Part B: Worked Demo Script (S.C.Q.A. 2-Minute Exec Update — 60 Seconds)
+> *"Status: **Amber.** **Situation:** Q2 mein hamara target onboarding time 10 minute se 3 minute laana hai. **Complication:** Last week ke user testing mein pata chala ki document upload mobile network par 25% fail ho raha hai — isse 20 May ka launch 1 week slip ho sakta hai. **Question:** Kya hum full fix ke liye 27 May tak rukein, ya 20 May ko Wi-Fi/desktop launch karein aur mobile fix 27 May ko? **Answer:** Mera recommendation hai **27 May ko ek saath clean launch** — kyunki hamare 75% users mobile par hain, aadha launch brand trust kharab karega. **Ask:** Aaj 27 May ki revised date approve kar dein, aur marketing ko main aaj shaam align kar dunga. Kahan deep dive karna chahenge?"*
+
+### Part C: Fill-in-the-Blanks S.C.Q.A. Script (Apna Exec Update Banao)
+* **Status + Situation (S):** *"Status: `[Green/Amber/Red]`. Hamara goal hai `_______________________________`."*
+* **Complication (C):** *"Par abhi challenge/risk ye hai ki `___________________________________`."*
+* **Question (Q):** *"Asli decision ye hai: kya hum `[Option A]` karein ya `[Option B]`?"*
+* **Answer / Recommendation (A):** *"Mera recommendation hai `________________________`, kyunki (1) `______________` aur (2) `______________`."*
+* **The Ask:** *"Aapse aaj ye chahiye: `_________________________`. Kahan deep dive karna chahenge?"*
+
+### Part D: Apni Final 60–90 Second Executive Update Script Likho
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+`_______________________________________________________________________`
+
+---
+
+## Action Arena — Chapter 13 (Page 2: Shoot, Score & Apply)
+
+### Today's Mandatory Video Challenge (`#SLAC-Ch13`)
+* **Task:** Imagine karo tum VP / CEO / Client Head ke saamne baithe ho. Apne current project ya kaam ka **60–90 second S.C.Q.A. Executive Update** do — Traffic Light status, Complication, Recommendation, aur Clear Ask ke saath.
+* **Title on YouTube:** `SLAC - Ch13 - Executive Update SCQA` (`Unlisted` mandatory | `Public` optional)
+
+### Action Checklist
+* [ ] Status (**Green / Amber / Red**) pehle 5 seconds mein bola
+* [ ] Chronology ("pehle ye kiya phir woh") ki jagah top-down **S.C.Q.A.** use kiya
+* [ ] Sirf problem nahi — apna **Recommendation + Clear Ask** diya
+* [ ] Video record kiya *(Max 3 takes)* + 3-Pass Review + 4 metrics note kiye
+* [ ] YouTube par upload kiya (`Unlisted` ya `Public`)
+
+### Objective 5-Point Video Scorecard
+| # | Check | Yes / No |
+| :---: | :--- | :---: |
+| 1 | Kya status aur main goal **pehle 15 seconds** mein clear ho gaya? | `[ ] Yes  [ ] No` |
+| 2 | Kya **Complication / Risk** honest aur fact-based tha (no excuses)? | `[ ] Yes  [ ] No` |
+| 3 | Kya maine apna **clear Recommendation** aur **1 Specific Ask** diya? | `[ ] Yes  [ ] No` |
+| 4 | Kya end mein maine control diya (*"Kahan deep dive karna chahenge?"*)? | `[ ] Yes  [ ] No` |
+| 5 | **Carry-forward (Ch1 P.A.C.E.):** Kya pure video mein **fillers 3 se kam** the aur pace calm rahi? | `[ ] Yes  [ ] No` |
+
+* **1 cheez jo best lagi:** `______________________________________________`
+* **1 cheez jo improve karni hai:** `_______________________________________`
+
+### 48-Hour Real-World Micro-Mission
+* [ ] Agle 48 ghante mein apne manager, skip-level, ya client ko ek real written ya spoken update **Traffic Light + S.C.Q.A.** format mein do.
+
+---
+---
+
+# CHAPTER 14: CEO Simulation Capstone — Final Test & 30-Day OS
+### *Real Performance Test (5-Min Talk + 3 Live Questions) & Measurable Proof (Video #0 vs Capstone)*
+
+> [!CAUTION]
+> ### FINAL ACCOUNTABILITY GATE #14
+> **STOP.** Ye aakhri gate hai.
+> Apna Course progress check karo:
+> **Kya tumhare paas Video #0 se lekar Video #13 tak uploaded hain?**
+>
+> * Agar **NAHI** — toh wapas jao aur missing chapter complete karo. Adhoora kaam leaders nahi karte.
+> * Agar **HAAN** — ek second ruk kar khud par garv karo. 95% log Chapter 2 ke aage ruk jaate hain. Ab time hai **asli test** ka — sirf reflection nahi, **live CEO Simulation.**
+
+---
+
+## 1. The CEO Simulation Capstone (Asli Final Exam)
+
+Sirf "maine kya seekha" bolna graduation nahi hai. Asli proof tab hai jab tum **multiple frameworks ek saath** pressure mein use karo.
+
+### Format (Total ~7 Minutes — Record Everything in 1 Continuous Video):
+1. **Part 1 — 5-Minute Executive Presentation:**
+   * **First 30 sec (H.M.P.):** Hook + 3-point Map + Promise. *(Ch 8)*
+   * **Middle 3.5 min (B.F.T.W. + S.C.R.L. + S.C.Q.A.):** Kisi real project, service, ya proposal ka walkthrough — Business Why + 1 real 45-sec Story + Trade-offs (kya kaam kiya / kya fail hua) + Clear Recommendation & Ask. *(Ch 9, 12, 13)*
+   * **Last 60 sec (D.O.D.R.):** Clear Decision, Owners, Deadlines, Next Check-in. *(Ch 5)*
+2. **Part 2 — 3 Live Questions (~2 Minutes):**
+   * Apne **Feedback Buddy** (ya teammate/dost) ko bolo ki presentation ke turant baad bina bataye **3 sawaal** puche:
+     * **Q1:** Ek normal/technical sawaal (jiska jawab tumhe pata hai — Case 1).
+     * **Q2:** Ek tough pushback ya disagreement (A.C.P. + Reframe).
+     * **Q3:** Ek aisa sawaal jiska exact data tumhe nahi pata (Case 3 — *"Honest answer, verify karke [time] tak bataunga"*).
+   * Har sawaal par **P.V.A.C.** (Pause → Specific Appreciation → Answer → Check) chalao. *(Ch 10)*
+   * *(Agar koi live partner available na ho, toh 3 chits par 3 tough questions likhkar bowl mein daalo aur camera on karke randomly pick karo!)*
+
+### CEO Simulation Passing Rubric (Score Yourself + Buddy Score)
+
+| Dimension | 1 (Needs Work) | 3 (Solid Leader) | 5 (CEO-Level) |
+| :--- | :--- | :--- | :--- |
+| **Clarity (Point Pehle)** | 30+ sec baad point, rambling | Clear structure, 1-2 minor tangents | Hook <10s, S.C.Q.A./B.F.T.W. razor sharp, clear Ask |
+| **Presence (P.A.C.E.)** | >5 fillers/min, fast, nervous | 2-4 fillers/min, mostly calm | <2 fillers/min, 130-160 WPM, deliberate pauses, downward endings |
+| **Story & Impact** | Sirf dry data/facts | 1 example diya | 1 memorable human story + hard number |
+| **Composure in Q&A** | Defensive ya bluffing | Calm answers, handled "I don't know" | Pause + specific appreciation + crisp 30s answers + graceful pushback |
+
+*Target: Har dimension mein kam se kam **3/5** (Total **14+/20**). Agar 14 se kam aaye, toh 48 ghante baad ek aur attempt do — wahi asli growth hai.*
+
+---
+
+## 2. The Moment of Truth: Video #0 vs. Capstone Metrics Audit
+
+Apna **Video #0 (`SLAC - Ch0 - Baseline`)** aur apna **Capstone Video** side-by-side play karo aur numbers compare karo (website ke Progress Dashboard par bhi ye chart dikhta hai):
+
+| Objective Metric | Video #0 (Day 1) | Capstone (Week 8) | Change |
+| :--- | :---: | :---: | :---: |
+| **Fillers / minute** *(Target: <2)* | `_____` | `_____` | `_____` |
+| **Words / minute (WPM)** *(Target: 130–160)* | `_____` | `_____` | `_____` |
+| **Seconds to Main Point** *(Target: <10s)* | `_____` | `_____` | `_____` |
+| **Deliberate Pauses** *(Target: 3+)* | `_____` | `_____` | `_____` |
+| **Buddy Rating (Clarity / Confidence / Structure)** | `_____` | `_____` | `_____` |
+
+*Ye data tumhara **measurable proof** hai. Koi motivation quote nahi — apne khud ke numbers aur video.*
+
+---
+
+## 3. How to Never Lose This Skill — The 30-Day CEO Operating System
+
+Communication muscle ki tarah hai — 3 mahine gym chhoda toh wapas purani habits aa jaati hain. Agle **30 days** ke liye sirf **3 weekly habits** lock karo:
+
+1. **The Weekly 60-Second Short (Every Sunday):** Us hafte ki 1 learning ya kisi upcoming meeting ka rehearsal record karo.
+2. **Pre-Meeting 2-Minute Prep (60s Routine + 2 Lines):** Kisi bhi badi call se pehle Box Breathing + Reappraisal (*"Main excited hoon"*) + sticky note par apna 1-line Bottom Line aur Ask.
+3. **3 Real-World Uses / Week + Buddy Check-in:** Har hafte 3 meetings mein consciously ek framework use karo, aur mahine mein 1 baar Buddy ke saath video swap karo.
+
+---
+
+## Action Arena — Chapter 14 (CEO Simulation Capstone)
+
+### Your Capstone Challenge (`#SLAC-Ch14`)
+* **Task:** Apna **CEO Simulation Capstone** (5-min presentation + 3 live Q&A — ya minimum 2-min compressed executive pitch + 2 Q&As) record karo, YouTube par upload karo, aur Video #0 se metrics compare karo.
+* **Title on YouTube:** `SLAC - Ch14 - CEO Simulation Capstone` (`Unlisted` mandatory | `Public` optional — Community mein zaroor share karo!)
+
+### Objective 5-Point Video Scorecard
+| # | Check | Yes / No |
+| :---: | :--- | :---: |
+| 1 | Kya maine **H.M.P. opening + B.F.T.W. / S.C.Q.A. structure + 1 S.C.R.L. story** ek saath deliver ki? | `[ ] Yes  [ ] No` |
+| 2 | Kya maine **3 live/unrehearsed questions** P.V.A.C. se handle kiye (including 1 honest *"I don't know + time"*)? | `[ ] Yes  [ ] No` |
+| 3 | Kya mere **Capstone metrics** (fillers/min, WPM, seconds-to-point) **Video #0** se measurably better hain? | `[ ] Yes  [ ] No` |
+| 4 | Kya maine **Feedback Buddy** (ya peer) se 4-dimension Rubric par score aur feedback liya? | `[ ] Yes  [ ] No` |
+| 5 | Kya maine agle **30 days ka weekly habit** (Sunday video + 3 real-world uses/week) lock kiya? | `[ ] Yes  [ ] No` |
+
+### 48-Hour Real-World Micro-Mission
+* [ ] Agle 48 ghante mein apna Capstone video (ya apna Video #0 vs Capstone comparison) **Speak Like a CEO Community** ya apne Feedback Buddy ke saath share karo — aur kisi 1 naye learner ko feedback do!
 
 ### Official Completion Sign-Off
-**Mainne sirf ye course/book padhi nahi — maine 12 chapters ke saare actions aur videos complete kiye hain.**
+**Maine sirf ye course padha nahi — maine 14 chapters ke saare videos, daily drills, real-world missions, aur CEO Simulation complete kiye hain.**
 
 * **Name:** `_____________________________`
+* **Feedback Buddy:** `_______________________`
 * **Completion Date:** `____/____/202__`
 * **Signature:** `_________________________`
 
@@ -2251,21 +2724,33 @@ Communication muscle ki tarah hai — agar 3 mahine gym chhod doge, toh wapas we
 # BONUS APPENDIX: The 1-Page CEO Cheat Sheet
 ### *(Bookmark Karo Ya Print Karke Apne Desk Ke Paas Lagao)*
 
+### The 3 Master Principles (Panic Ho Toh Sirf Ye 3 Yaad Rakho)
+1. **Clarity:** *Point pehle, kahani baad mein.* (BLUF, PREP, C.A.O., D.O.D.R., B.F.T.W., S.C.Q.A.)
+2. **Presence:** *Slow, steady, sure.* (P.A.C.E., H.M.P., P.V.A.C.)
+3. **Connection:** *Respect + honesty, saath-saath.* (A.C.P., S.B.I.N., D.W.E.N., C.Q.F., S.C.R.L.)
+
+### All 13 Frameworks at a Glance
+
 | Situation | Framework | Quick Steps (Remember in 5 Seconds) |
 | :--- | :---: | :--- |
-| **How to Sound** | **P.A.C.E.** | **P**ause instead of fillers · **A**nchor ending down · **C**ut speed 20% · **E**liminate "sorry/actually" |
-| **Share Thoughts / Impromptu** | **BLUF / PREP** | **Bottom Line First** (first 10 sec) → **P**oint · **R**eason · **E**xample · **P**oint |
-| **Start a Meeting** | **C.A.O.** | **C**ontext & Time · **A**genda (2–3 pts) · **O**utcome/Goal + Handoff |
-| **Disagree in Meetings** | **A.C.P.** | **A**cknowledge their goal · **C**hallenge with risk/data · **P**ropose alternative |
-| **Brief Team After Meeting** | **D.O.D.R.** | **D**ecision (what's in/out) · **O**wner (1 name) · **D**eadline (exact time) · **R**isk & Echo Check |
+| **How to Sound** | **P.A.C.E.** | **P**ause instead of fillers · **A**nchor ending down · **C**ut speed 20% · **E**liminate "sorry/actually" + Vocal Variety |
+| **Share Thoughts / Impromptu** | **BLUF / PREP** | **Bottom Line First** (<10 sec) → **P**oint · **R**eason · **E**xample · **P**oint |
+| **Start a Meeting** | **C.A.O.** | **C**ontext & Time · **A**genda (2–3 pts) · **O**utcome/Goal + Handoff + Virtual Eye-Level |
+| **Disagree in Meetings** | **A.C.P.** | **A**cknowledge (+ Active Listening) · **C**hallenge with risk/data · **P**ropose alternative |
+| **Brief Team After Meeting** | **D.O.D.R.** | **D**ecision (in/out) · **O**wner (1 name) · **D**eadline (exact time) · **R**isk & Echo Check + Smart Brevity |
 | **Give Hard Feedback** | **S.B.I.N.** | **S**ituation (when) · **B**ehavior (fact) · **I**mpact (effect) · **N**ext step + Listen |
 | **Deliver Hard Decision** | **D.W.E.N.** | **D**ecision first · **W**hy (own it!) · **E**mpathy (no over-apology) · **N**ext steps + Q&A |
 | **Open a Presentation** | **H.M.P.** | *(2-sec silence)* → **H**ook (Stat/Story/Question) · **M**ap (3 pts) · **P**romise/Payoff |
-| **KT / Tech & Project Walkthrough** | **B.F.T.W.** | **B**usiness "Why" first · **F**low in 3 boxes · **T**rade-offs (what failed) · **W**rap-up + Q&A rule |
+| **KT / Tech Walkthrough** | **B.F.T.W.** | **B**usiness "Why" first · **F**low in 3 boxes · **T**rade-offs (what failed) · **W**rap-up + Q&A rule |
 | **Presenter Q&A Mastery** | **P.V.A.C. + 3-Case** | **P**ause 2s · **V**alidate & Appreciate specifically · **A**nswer (Known / Doubt / *"I don't know + time"*) · **C**heck |
-| **Audience Questions & Follow-ups** | **C.Q.F.** | Kill *"Sorry dumb question"* → **C**ontext (1 line) · **Q**uestion (Mental-Model check) · **F**ollow-up (Acknowledge + Narrow ask) |
+| **Audience Questions** | **C.Q.F.** | Kill *"Sorry dumb question"* → **C**ontext (1 line) · **Q**uestion (Mental-Model) · **F**ollow-up (Acknowledge + Narrow) |
+| **Data to Story** | **S.C.R.L.** | **S**cene (1 person) · **C**onflict (+ 1 number) · **R**esolution · **L**esson / Ask |
+| **2-Min Executive Update** | **S.C.Q.A.** | Traffic Light (G/A/R) → **S**ituation · **C**omplication · **Q**uestion · **A**nswer (Recommendation) + 1 Ask |
+
+### 60-Second Pre-Speaking Routine
+* **20s** Box Breathing (4-4-4-4) → **10s** *"Main nervous nahi, excited hoon"* → **20s** Pehla sentence yaad → **10s** *"It's about helping them."*
 
 ---
 
 > **See you inside the community — `speaklikeaceo.app`**
-> *Keep recording. Keep leading. Speak Like a CEO.*
+> *Keep recording. Keep measuring. Speak Like a CEO.*
