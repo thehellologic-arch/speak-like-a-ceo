@@ -84,19 +84,17 @@
     const st = Store.getState();
     chapterListEl.innerHTML = CHAPTERS.map((ch, idx) => {
       const chState = Store.getChapter(ch.id);
-      const unlocked = st.view === "book" ? true : Store.isUnlocked(idx, CHAPTERS);
       const isActive = ch.id === st.activeChapterId;
       const isDone = ch.hasExercise && chState.completed;
 
       let statusGlyph = ch.hasExercise ? String(ch.num) : "★";
       if (isDone) statusGlyph = "✓";
-      else if (!unlocked) statusGlyph = "🔒";
 
       return `
-        <button type="button" class="ch-item ${isActive ? "active" : ""} ${isDone ? "done" : ""} ${!unlocked ? "locked" : ""}" data-ch="${ch.id}">
+        <button type="button" class="ch-item ${isActive ? "active" : ""} ${isDone ? "done" : ""}" data-ch="${ch.id}">
           <span class="ch-status">${statusGlyph}</span>
           <span class="ch-meta">
-            <span class="ch-badge">${escapeHtml(ch.badge)}${chState.skipped && !isDone ? " · Skipped" : ""}</span>
+            <span class="ch-badge">${escapeHtml(ch.badge)}</span>
             <span class="ch-name">${escapeHtml(ch.title)}</span>
           </span>
         </button>
@@ -120,46 +118,8 @@
     const st = Store.getState();
     const { ch, idx } = getChapterById(st.activeChapterId);
     const chState = Store.getChapter(ch.id);
-    const unlocked = Store.isUnlocked(idx, CHAPTERS);
     const prevCh = idx > 0 ? CHAPTERS[idx - 1] : null;
     const nextCh = idx < CHAPTERS.length - 1 ? CHAPTERS[idx + 1] : null;
-
-    // Accountability Lock Wall
-    if (!unlocked && prevCh) {
-      mainEl.innerHTML = `
-        <div class="container-narrow">
-          <div class="lesson-header">
-            <p class="kicker">${escapeHtml(ch.badge)} · Locked</p>
-            <h1 class="page-title">${escapeHtml(ch.title)}</h1>
-            ${ch.subtitle ? `<p class="page-sub">${escapeHtml(ch.subtitle)}</p>` : ""}
-          </div>
-
-          ${ch.gateHtml || ""}
-
-          <div class="lock-wall">
-            <h2>Pehle ${escapeHtml(prevCh.badge)} complete karo.</h2>
-            <p>Is course ka ek hi rule hai: script likho + video record/attach karo + scorecard tick karo. Uske bina agla chapter lock rehta hai.</p>
-            <div class="lock-actions">
-              <button type="button" id="goPrevChapter" class="btn btn-primary">&larr; Go back to ${escapeHtml(prevCh.badge)}</button>
-              <button type="button" id="emergencyUnlock" class="btn btn-ghost">Emergency Skip (mark previous as pending)</button>
-            </div>
-          </div>
-        </div>
-      `;
-
-      document.getElementById("goPrevChapter").addEventListener("click", () => {
-        Store.setPref("activeChapterId", prevCh.id);
-        Store.setPref("activeStep", "video");
-        render();
-      });
-
-      document.getElementById("emergencyUnlock").addEventListener("click", () => {
-        Store.updateChapter(prevCh.id, { skipped: true });
-        showToast(`${prevCh.badge} marked as Skipped — remember to come back and record your video!`);
-        render();
-      });
-      return;
-    }
 
     // Cheat Sheet / Appendix (no exercise steps)
     if (!ch.hasExercise) {
@@ -211,7 +171,7 @@
           </button>
           <button type="button" class="step-btn ${step === "video" ? "active" : ""}" data-step="video">
             <span class="step-num">Step ${hasPractice ? 4 : 3} ${videoDone ? "· ✓" : ""}</span>
-            <span class="step-label">Record &amp; Unlock</span>
+            <span class="step-label">Record &amp; Finish</span>
           </button>
         </div>
 
@@ -234,7 +194,10 @@
       const prevState = prevCh ? Store.getChapter(prevCh.id) : null;
       const prevNotDone = !!(prevCh && prevCh.hasExercise && !prevState.completed);
       const gateBlock = prevNotDone
-        ? (ch.gateHtml || "")
+        ? `<div class="gate-box">
+            <p style="margin:0 0 8px;"><strong>⚠️ Warning:</strong> ${escapeHtml(prevCh.badge)} abhi complete nahi hua hai (video / scorecard pending). Aap aage padh sakte ho, par real growth ke liye pichhla chapter zaroor complete karein.</p>
+            <button type="button" id="warnGoPrevBtn" class="btn btn-sm">&larr; Complete ${escapeHtml(prevCh.badge)}</button>
+          </div>`
         : (prevCh && prevCh.hasExercise
             ? `<div class="gate-passed">&#10003; ${escapeHtml(prevCh.badge)} completed — welcome to ${escapeHtml(ch.badge)}.</div>`
             : "");
@@ -247,6 +210,15 @@
           <button type="button" id="nextToScript" class="btn btn-primary">${hasPractice ? "Next: Practice Scenarios" : "Next: Write Your Script"} &rarr;</button>
         </div>
       `;
+      const warnBtn = document.getElementById("warnGoPrevBtn");
+      if (warnBtn && prevCh) {
+        warnBtn.addEventListener("click", () => {
+          Store.setPref("activeChapterId", prevCh.id);
+          Store.setPref("activeStep", "video");
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
       if (prevCh) {
         document.getElementById("prevChBtn").addEventListener("click", () => {
           Store.setPref("activeChapterId", prevCh.id);
@@ -736,7 +708,7 @@
           <div class="btn-row">
             <button type="button" id="shareCommunityBtn" class="btn">Share to Community</button>
             <button type="button" id="completeChapterBtn" class="btn btn-primary">
-              ${chState.completed ? (nextCh ? `Continue to ${escapeHtml(nextCh.badge)} →` : "Completed ✓") : (nextCh ? `Complete & Unlock ${escapeHtml(nextCh.badge)} →` : "Complete Course ✓")}
+              ${chState.completed ? (nextCh ? `Continue to ${escapeHtml(nextCh.badge)} →` : "Completed ✓") : (nextCh ? `Complete & Continue to ${escapeHtml(nextCh.badge)} →` : "Complete Course ✓")}
             </button>
           </div>
         </div>
@@ -843,42 +815,40 @@
       document.getElementById("completeChapterBtn").addEventListener("click", () => {
         const latest = Store.getChapter(ch.id);
         const hasVideo = !!Store.extractYouTubeId(latest.youtubeUrl) || !!latest.recordedLocally;
-        const hasScript = (latest.script || "").trim().length >= 10;
         const scDone = ch.scorecard.filter((_, i) => latest.scorecard[i]).length;
-
-        if (!hasScript && !hasVideo) {
-          showToast("Accountability Check: Kam se kam apni script likho aur video record/attach karo!");
-          return;
-        }
-        if (!hasVideo) {
-          showToast("Video missing! Camera Studio mein record karo ya YouTube Short link attach karo.");
-          return;
-        }
-        if (ch.scorecard.length > 0 && scDone < ch.scorecard.length) {
-          showToast(`Self-Scorecard checklist poori tick karo (${scDone}/${ch.scorecard.length} done).`);
-          return;
-        }
+        const allDone = hasVideo && (ch.scorecard.length === 0 || scDone >= ch.scorecard.length);
 
         Recorder.cleanup();
-        Store.updateChapter(ch.id, { completed: true, skipped: false });
 
-        // Auto-add attached YouTube video to Community feed
-        if (Store.extractYouTubeId(latest.youtubeUrl)) {
-          Store.publishToCommunity({
-            chapterId: ch.id,
-            chapterBadge: ch.badge,
-            visibility: latest.visibility,
-            youtubeUrl: latest.youtubeUrl,
-            note: `Completed ${ch.badge}: ${ch.title}`
-          });
-        }
-
-        if (nextCh) {
-          Store.setPref("activeChapterId", nextCh.id);
-          Store.setPref("activeStep", "read");
-          showToast(`${ch.badge} completed! ${nextCh.badge} unlocked.`);
+        if (allDone) {
+          Store.updateChapter(ch.id, { completed: true, skipped: false });
+          if (Store.extractYouTubeId(latest.youtubeUrl)) {
+            Store.publishToCommunity({
+              chapterId: ch.id,
+              chapterBadge: ch.badge,
+              visibility: latest.visibility,
+              youtubeUrl: latest.youtubeUrl,
+              note: `Completed ${ch.badge}: ${ch.title}`
+            });
+          }
+          if (nextCh) {
+            Store.setPref("activeChapterId", nextCh.id);
+            Store.setPref("activeStep", "read");
+            showToast(`${ch.badge} completed! Moving to ${nextCh.badge}.`);
+          } else {
+            showToast("Congratulations! You completed Speak Like a CEO!");
+          }
         } else {
-          showToast("Congratulations! You completed Speak Like a CEO!");
+          const missing = !hasVideo
+            ? "video record/attach"
+            : `scorecard (${scDone}/${ch.scorecard.length})`;
+          if (nextCh) {
+            Store.setPref("activeChapterId", nextCh.id);
+            Store.setPref("activeStep", "read");
+            showToast(`⚠️ Warning: ${ch.badge} ka ${missing} pending hai — aage badh rahe ho, baad mein zaroor complete karna!`);
+          } else {
+            showToast(`⚠️ Warning: ${ch.badge} ka ${missing} abhi pending hai.`);
+          }
         }
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1129,7 +1099,7 @@
   /* ---------- Daily Drill & Progress View ---------- */
   let thinkTimerId = null;
   let currentDrillPrompt = null;
-  let drillPoolMode = "unlocked";
+  let drillPoolMode = "all";
 
   const EIGHT_WEEK_PLAN = [
     { week: 1, ch: "Ch 0, 1, 2", drill: "Baseline metrics + filler-free 30s answers", target: "3 standups bina 'umm/actually'" },
@@ -1251,8 +1221,8 @@
             <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → 60s Speak)</h2>
             <div class="btn-row">
               <select id="drillPoolSel" class="select" style="width:auto; padding:5px 10px; font-size:12.5px;">
-                <option value="unlocked" ${drillPoolMode === "unlocked" ? "selected" : ""}>Unlocked (${unlockedScenarios.length})</option>
                 <option value="all" ${drillPoolMode === "all" ? "selected" : ""}>All 65 Scenarios</option>
+                <option value="unlocked" ${drillPoolMode === "unlocked" ? "selected" : ""}>Completed + Next (${unlockedScenarios.length})</option>
               </select>
               <button type="button" id="newPromptBtn" class="btn btn-sm">🎲 New Prompt</button>
             </div>
