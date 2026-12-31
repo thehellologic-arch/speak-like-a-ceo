@@ -879,12 +879,10 @@ def build_full_wrap_cover_html(author_name: str, page_count: int, paper: str) ->
     padding-top: 7pt;
     font-size: 7.8pt; line-height: 1.42; color: #C2C8D6;
   }}
-  /* Barcode safe box: bottom-right of back cover (2.0" x 1.2") — kept pure white/clear for ISBN */
+  /* Barcode safe zone: bottom-right of back cover (2.4" x 1.4") — completely empty so Notion Press stamps its own barcode with zero preflight warnings */
   .barcode-box {{
-    width: 2.0in; height: 1.2in; flex-shrink: 0;
-    background: #FFFFFF; border-radius: 2pt;
-    display: flex; align-items: center; justify-content: center;
-    color: #999; font-size: 7pt; letter-spacing: 0.08em;
+    width: 2.4in; height: 1.4in; flex-shrink: 0;
+    background: transparent;
   }}
 
   /* Spine */
