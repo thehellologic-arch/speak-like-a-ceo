@@ -176,10 +176,15 @@
       return;
     }
 
-    const step = st.activeStep || "read";
+    const rawStep = st.activeStep || "read";
     const scriptDone = (chState.script || "").trim().length >= 20;
     const videoDone = !!Store.extractYouTubeId(chState.youtubeUrl) || !!chState.recordedLocally;
     const checkedCount = ch.scorecard.filter((_, i) => chState.scorecard[i]).length;
+    const hasPractice = Array.isArray(ch.scenarios) && ch.scenarios.length > 0;
+    const practiceState = chState.practice || {};
+    const practiceCount = hasPractice ? ch.scenarios.filter((_, i) => practiceState[i] && practiceState[i].done).length : 0;
+    const practiceDone = hasPractice && practiceCount === ch.scenarios.length;
+    const step = (rawStep === "practice" && !hasPractice) ? "read" : rawStep;
 
     mainEl.innerHTML = `
       <div class="container-narrow">
@@ -194,12 +199,17 @@
             <span class="step-num">Step 1</span>
             <span class="step-label">Read Lesson</span>
           </button>
+          ${hasPractice ? `
+          <button type="button" class="step-btn ${step === "practice" ? "active" : ""}" data-step="practice">
+            <span class="step-num">Step 2 ${practiceDone ? "· ✓" : `· ${practiceCount}/${ch.scenarios.length}`}</span>
+            <span class="step-label">Practice</span>
+          </button>` : ""}
           <button type="button" class="step-btn ${step === "script" ? "active" : ""}" data-step="script">
-            <span class="step-num">Step 2 ${scriptDone ? "· ✓" : ""}</span>
+            <span class="step-num">Step ${hasPractice ? 3 : 2} ${scriptDone ? "· ✓" : ""}</span>
             <span class="step-label">Write Script</span>
           </button>
           <button type="button" class="step-btn ${step === "video" ? "active" : ""}" data-step="video">
-            <span class="step-num">Step 3 ${videoDone ? "· ✓" : ""}</span>
+            <span class="step-num">Step ${hasPractice ? 4 : 3} ${videoDone ? "· ✓" : ""}</span>
             <span class="step-label">Record &amp; Unlock</span>
           </button>
         </div>
@@ -233,7 +243,7 @@
         <div class="prose">${ch.lessonHtml}</div>
         <div class="step-footer">
           ${prevCh ? `<button type="button" id="prevChBtn" class="btn">&larr; ${escapeHtml(prevCh.badge)}</button>` : `<span></span>`}
-          <button type="button" id="nextToScript" class="btn btn-primary">Next: Write Your Script &rarr;</button>
+          <button type="button" id="nextToScript" class="btn btn-primary">${hasPractice ? "Next: Practice Scenarios" : "Next: Write Your Script"} &rarr;</button>
         </div>
       `;
       if (prevCh) {
@@ -245,6 +255,97 @@
         });
       }
       document.getElementById("nextToScript").addEventListener("click", () => {
+        Store.setPref("activeStep", hasPractice ? "practice" : "script");
+        renderCourse();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    } else if (step === "practice") {
+      // Daily drill pool: scenarios from this chapter and all earlier chapters (spaced revision)
+      const pool = [];
+      CHAPTERS.forEach(c => {
+        if (c.num <= ch.num && Array.isArray(c.scenarios)) {
+          c.scenarios.forEach(s => pool.push({ ...s, badge: c.badge }));
+        }
+      });
+
+      const cardHtml = (s, i) => {
+        const ps = practiceState[i] || {};
+        return `
+          <div class="panel scenario" data-idx="${i}">
+            <p class="kicker">Scenario ${i + 1}${ps.done ? " · Practiced ✓" : ""}</p>
+            <h2 class="panel-title">${escapeHtml(s.title)}</h2>
+            <p><strong>Situation:</strong> ${escapeHtml(s.situation)}</p>
+            <p class="normal-line"><strong>❌ Normal banda:</strong> ${escapeHtml(s.normal)}</p>
+            <div class="field">
+              <label for="pr_${i}">Tumhari baari: framework use karke Pro version pehle <strong>zor se bolo</strong>, phir yahan likho</label>
+              <textarea id="pr_${i}" class="textarea pr-input" rows="3" data-idx="${i}" placeholder="Mera Pro version...">${escapeHtml(ps.text || "")}</textarea>
+            </div>
+            <details class="helper pro-reveal" ${ps.revealed ? "open" : ""} data-idx="${i}">
+              <summary>✅ ${escapeHtml(s.proLabel || "Pro aise bolta hai")} — compare karo</summary>
+              <div class="helper-body">
+                <p class="pro-line">${escapeHtml(s.pro)}</p>
+                ${s.why ? `<p class="panel-desc" style="margin:8px 0 0;"><strong>Kyun kaam karta hai:</strong> ${escapeHtml(s.why)}</p>` : ""}
+              </div>
+            </details>
+            <label class="check-row" style="margin-top:10px;">
+              <input type="checkbox" class="pr-done" data-idx="${i}" ${ps.done ? "checked" : ""} />
+              Maine ye scenario bolkar practice kar liya
+            </label>
+          </div>`;
+      };
+
+      stepBody.innerHTML = `
+        <div class="panel">
+          <h2 class="panel-title">Practice Arena — Normal vs Pro</h2>
+          <p class="panel-desc">Har scenario: Normal line padho → Pro version dekhne se <strong>pehle</strong> khud bolo → phir compare karo. Yahan unlimited takes hain.</p>
+          <div class="row-between">
+            <span class="panel-desc" style="margin:0;">${practiceCount}/${ch.scenarios.length} practiced</span>
+            <button type="button" id="drillBtn" class="btn btn-sm">🎲 Daily Drill: Random Scenario</button>
+          </div>
+          <div id="drillBox"></div>
+        </div>
+        ${ch.scenarios.map(cardHtml).join("")}
+        <div class="step-footer">
+          <button type="button" id="backToRead" class="btn">&larr; Back to Lesson</button>
+          <button type="button" id="nextToScriptP" class="btn btn-primary">Next: Write Your Script &rarr;</button>
+        </div>
+      `;
+
+      const savePractice = (i, patch) => {
+        const cur = { ...(Store.getChapter(ch.id).practice || {}) };
+        cur[i] = { ...(cur[i] || {}), ...patch };
+        Store.updateChapter(ch.id, { practice: cur });
+      };
+      stepBody.querySelectorAll(".pr-input").forEach(t => {
+        t.addEventListener("input", () => savePractice(t.dataset.idx, { text: t.value }));
+      });
+      stepBody.querySelectorAll(".pro-reveal").forEach(d => {
+        d.addEventListener("toggle", () => { if (d.open) savePractice(d.dataset.idx, { revealed: true }); });
+      });
+      stepBody.querySelectorAll(".pr-done").forEach(c => {
+        c.addEventListener("change", () => {
+          savePractice(c.dataset.idx, { done: c.checked });
+          renderCourse();
+        });
+      });
+
+      document.getElementById("drillBtn").addEventListener("click", () => {
+        const s = pool[Math.floor(Math.random() * pool.length)];
+        document.getElementById("drillBox").innerHTML = `
+          <div class="drill-card">
+            <p class="kicker">${escapeHtml(s.badge)} · 60-second drill</p>
+            <p><strong>${escapeHtml(s.title)}:</strong> ${escapeHtml(s.situation)}</p>
+            <p class="normal-line"><strong>❌ Normal:</strong> ${escapeHtml(s.normal)}</p>
+            <p class="panel-desc">Phone par record karke 60 second mein Pro version bolo. Phir dekho:</p>
+            <details class="helper"><summary>✅ Pro version</summary><div class="helper-body"><p class="pro-line">${escapeHtml(s.pro)}</p></div></details>
+          </div>`;
+      });
+
+      document.getElementById("backToRead").addEventListener("click", () => {
+        Store.setPref("activeStep", "read");
+        renderCourse();
+      });
+      document.getElementById("nextToScriptP").addEventListener("click", () => {
         Store.setPref("activeStep", "script");
         renderCourse();
         window.scrollTo({ top: 0, behavior: "smooth" });

@@ -35,6 +35,16 @@
 
 ---
 
+## Practice System
+
+Each course chapter has 4 steps: **Read → Practice → Write Script → Record & Unlock**.
+
+- **Practice Arena (Ch 1–11):** 5 real scenarios per chapter (55 total). For each one you see the situation and how a normal person says it, try your own Pro version first, then compare it with the Pro version.
+- **Daily Drill:** 🎲 button picks a random scenario from current + earlier chapters (spaced revision).
+- **8-Week Plan + Daily 5-Minute Drill:** in Chapter 0.
+
+---
+
 ## Rebuilding Web Data After Editing the Manuscript
 
 ```bash

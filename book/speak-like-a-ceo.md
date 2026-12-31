@@ -77,6 +77,37 @@ Pehla video banate waqt 80% log ek hi galti karte hain — woh *SRK ya TEDx spea
 
 ---
 
+## Practice Ka Asli Formula: Daily Drill + 8-Week Plan
+
+Sirf chapter padhkar ek video bana dena kaafi nahi hai. Bolne ki skill **gym jaisi** hai — roz ke chhote reps se banti hai. Isliye har chapter mein 3 levels ki practice hai:
+
+1. **Practice Arena (Normal vs Pro):** Har chapter mein 5 real scenarios — office, client, interview, ghar. Unlimited takes.
+2. **Daily 5-Minute Drill:** Roz ek scenario uthao, 60 second mein Pro version bolo, phone par record karo (upload zaroori nahi).
+3. **Chapter Video + 48-Hour Mission:** Final video (Max 3 takes) + real life mein 1 baar use.
+
+### Daily 5-Minute Drill (Roz, Bina Excuse)
+* **Minute 1:** Aaj ka scenario chuno (current chapter ya koi purana chapter — revision!).
+* **Minute 2–3:** Pro version zor se bolo, phone par record karo.
+* **Minute 4:** Recording suno aur sirf 1 cheez note karo: fillers kitne aaye? Main point kitne second mein aaya?
+* **Minute 5:** Wahi scenario dobara bolo — sirf us 1 cheez ko fix karke.
+
+### 8-Week Plan (Hafte Mein ~1.5 Chapter)
+
+| Week | Chapters | Focus |
+| :--- | :--- | :--- |
+| **1** | 0, 1 | Baseline video + voice, pace, pauses |
+| **2** | 2, 3 | Clear thinking (BLUF/PREP) + meeting opening |
+| **3** | 4, 5 | Discussion, disagreement + team briefing |
+| **4** | Revision | Ch 1–5 ke scenarios mix karke daily drill — koi naya chapter nahi |
+| **5** | 6, 7 | Hard feedback + hard decisions |
+| **6** | 8, 9 | Presentation opening + KT / walkthroughs |
+| **7** | 10, 11 | Q&A as presenter + smart questions as audience |
+| **8** | 12 + Revision | Graduation video + Video #0 vs latest comparison |
+
+> **Honest Promise:** 8 hafte mein tum "perfect" nahi banoge — koi nahi banta. Par agar tum roz ka drill aur har chapter ki video karte ho, toh tumhara **Video #0 aur Video #12 side-by-side** dekhne par fark saaf dikhega: kam fillers, seedha point, calm aawaz.
+
+---
+
 ## The Reader's Contract (Yahan Sign Karo — Tabhi Chapter 1 Kholega)
 
 Main, **`___________________________`**, aaj date **`____/____/202__`** ko ye promise karta/karti hoon ki:
@@ -96,7 +127,7 @@ Main, **`___________________________`**, aaj date **`____/____/202__`** ko ye pr
 > 2. Communication mein meri sabse badi problem abhi kya hai (e.g., meeting mein freeze ho jaana, fast bolna, ya feedback na de paana).
 > 3. Is book ke end tak main kaisa speaker banna chahta/chahti hoon.
 
-*Ye video tumhara **"Day 0 Proof"** hai. Chapter 10 mein jab tum Video #0 aur Video #9 ko side-by-side dekhoge, tab tumhe sach mein pata chalega ki tum kitna badal chuke ho.*
+*Ye video tumhara **"Day 0 Proof"** hai. Chapter 12 mein jab tum Video #0 aur Video #11 ko side-by-side dekhoge, tab tumhe sach mein pata chalega ki tum kitna badal chuke ho.*
 
 * [ ] Contract sign kiya
 * [ ] Phone par **Video #0** record kiya (Max 3 takes!)
@@ -180,6 +211,42 @@ Jab tum 20% slow bolte ho, fillers ki jagah pauses use karte ho, aur sentences k
 * Log tumhe beech mein **interrupt karna band** kar dete hain.
 * Tumhe apni baat **2 baar repeat nahi** karni padti.
 * Tumhara 30-second ka update bhi room mein **authority** create karta hai.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Daily Standup Update
+**Situation:** Standup mein Scrum Master ne pucha: "Tumhara kal ka update?"
+**❌ Normal banda:** "Umm... actually basically woh login wala task tha na... uspe kaam chal raha hai... thoda sa bug aa gaya tha... so... haan, almost ho jayega shayad?"
+**✅ Pro aise bolta hai:** "Login task 80% done hai. (pause) Ek bug mila tha session timeout mein — fix kar diya. (pause) Aaj shaam 5 baje tak PR raise ho jayega."
+**Kyun kaam karta hai:** Fillers ki jagah pauses (P), har sentence neeche girti tone mein khatam (A), aur "shayad?" wala up-tone gayab.
+
+### Scenario 2: Manager Ke Paas Doubt Lekar Jaana
+**Situation:** Tumhe manager se ek approval chahiye aur woh busy dikh rahe hain.
+**❌ Normal banda:** "Sorry sir, disturb kar raha hoon, just ek chhota sa doubt tha, agar aapke paas time ho toh..."
+**✅ Pro aise bolta hai:** "Sir, 2 minute chahiye — vendor payment ke approval par aapka decision chahiye. Abhi theek hai ya 4 baje aaun?"
+**Kyun kaam karta hai:** Apology opener (E) hata diya; time + topic + clear ask ek saath — respectful bhi aur confident bhi.
+
+### Scenario 3: Client Call Par Numbers Batana
+**Situation:** Client ne pucha: "Migration kitne din mein hoga aur cost kya aayegi?"
+**❌ Normal banda:** (tez bolte hue) "Haan-toh-around-3-4-weeks-lagenge-aur-cost-bhi-approx-12-lakh-ke-aas-paas-hogi-roughly."
+**✅ Pro aise bolta hai:** "Migration mein (pause) 3 weeks lagenge. Total cost (pause) 12 lakh rupees. Aur pehla milestone (pause) 10 January ko deliver hoga."
+**Kyun kaam karta hai:** Har number se pehle micro-pause (C) — sunne wale ke dimaag mein number "chipak" jaata hai. "Approx, roughly" jaise hedge words gayab.
+
+### Scenario 4: Interview Mein "Tell Me About Yourself"
+**Situation:** Job interview ka pehla sawaal.
+**❌ Normal banda:** "Umm, so, main basically... actually maine B.Tech kiya hai, phir... haan, ek company mein kaam kiya... aur abhi bhi wahi kar raha hoon?"
+**✅ Pro aise bolta hai:** "Main 4 saal se backend engineer hoon. (pause) Mera core kaam payment systems scale karna raha hai — pichhle saal humne 1 million daily transactions handle kiye. (pause) Ab main ek aisi team join karna chahta hoon jahan main architecture own kar sakoon."
+**Kyun kaam karta hai:** Slow pace + downward ending + 1 hard number = turant credibility.
+
+### Scenario 5: Team Ko Achanak Bad News Dena
+**Situation:** Production down hai, tumhe team call par first line bolni hai.
+**❌ Normal banda:** (ghabrayi tez aawaz) "Guys guys sorry, actually bahut bada issue ho gaya hai, pata nahi kya hua, sab down hai, kya karein?"
+**✅ Pro aise bolta hai:** (slow, neeche tone) "Team, payment service 10:40 se down hai. (pause) Root cause abhi dhoondh rahe hain. (pause) Rahul logs check karega, Priya client ko update karegi. 15 minute baad next update."
+**Kyun kaam karta hai:** Crisis mein jo sabse calm aur slow bolta hai, room usi ko leader maanta hai. Voice hi panic ya control dono failati hai.
 
 ---
 
@@ -315,6 +382,42 @@ Jab koi meeting mein achanak puch le *"Tumhara kya view hai is par?"*, toh panic
 * Tum kam bol kar **zyada smart** sound karte ho.
 * Senior leadership tumhe **strategic meetings** mein bulana shuru kar deti hai kyunki tum unka time bachate ho.
 * Jab koi tumhe achanak spot par daalta hai, tumhara dimaag blank nahi hota — **PREP autopilot** par chalne lagta hai.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Boss Ne Pucha "Project Kahan Tak Pahuncha?"
+**Situation:** Corridor mein boss ne achanak status pucha.
+**❌ Normal banda:** "Sir, Monday ko humne start kiya tha, phir design team ne kuch changes bheje, phir QA mein 2 bugs aaye, phir humne unhe fix kiya, aur ab..."
+**✅ Pro aise bolta hai (BLUF):** "Sir, project on track hai — Friday launch confirm. 2 bugs aaye the, dono fix ho gaye. Bas aapka final sign-off Thursday tak chahiye."
+**Kyun kaam karta hai:** Bottom line pehli line mein; history sirf utni jitni decision ke liye zaroori.
+
+### Scenario 2: Meeting Mein Achanak Opinion Maanga
+**Situation:** "Tumhara kya view hai — hum React se Next.js par shift karein?"
+**❌ Normal banda:** "Hmm... dono ke apne pros-cons hain... depend karta hai... ek taraf se dekho toh sahi hai, par doosri taraf..."
+**✅ Pro aise bolta hai (PREP):** "Main shift ko support karta hoon. Kyunki SEO aur page speed dono improve honge. Example — hamare blog pages abhi 4 second mein load hote hain, Next.js se 1.5 second tak aa sakte hain. Isliye mera suggestion hai pehle sirf blog section migrate karein."
+**Kyun kaam karta hai:** Clear stand + reason + proof + wapas stand. "Depend karta hai" se tum neutral nahi, unprepared lagte ho.
+
+### Scenario 3: Email/Slack Par Leave Ki Request
+**Situation:** Tumhe 3 din ki chhutti chahiye.
+**❌ Normal banda:** "Hi sir, hope you're doing well. Actually ghar mein ek function hai aur family ne bahut force kiya hai, toh main soch raha tha ki agar possible ho toh..."
+**✅ Pro aise bolta hai (BLUF):** "Hi sir — 15–17 Jan ki leave chahiye (family function). Mera sprint kaam 14 tak complete hoga, aur Amit mere backup rahenge. Please approve kar dijiye."
+**Kyun kaam karta hai:** Ask + kab + coverage plan ek hi message mein. Manager ko sochne ke liye kuch nahi bachta.
+
+### Scenario 4: Client Ne Pucha "Delay Kyun Hua?"
+**Situation:** Delivery 1 week late hai, client naraz hai.
+**❌ Normal banda:** "Actually bahut saari cheezein hui — API vendor ne late diya, phir hamare 2 log beemar the, phir testing mein..."
+**✅ Pro aise bolta hai:** "Delivery ab 20 tareekh ko hogi — 1 week late. Main reason vendor API ka late access tha. Aage ke liye humne buffer add kiya hai aur har Monday aapko written status milega."
+**Kyun kaam karta hai:** Naya date pehle (client ko wahi chahiye), 1 main reason (bahaane ki list nahi), aur future ka fix.
+
+### Scenario 5: Viva / Interview Mein Technical Sawaal
+**Situation:** "Microservices kyun use karein, monolith kyun nahi?"
+**❌ Normal banda:** "Microservices matlab chhote chhote services hote hain, unme alag-alag database ho sakta hai, aur Netflix bhi use karta hai, aur..."
+**✅ Pro aise bolta hai (PREP):** "Point: Microservices tab use karo jab teams aur scale dono bade hon. Reason: har team independently deploy kar sakti hai. Example: Swiggy mein payment aur delivery alag teams alag speed se release karti hain. Point: chhote product ke liye monolith hi better hai."
+**Kyun kaam karta hai:** Facts ki dher nahi — ek structured opinion. Interviewer ko tumhari thinking dikhti hai.
 
 ---
 
@@ -468,6 +571,42 @@ Har meeting ki shuruat sirf **3 building blocks** se karo:
 
 ---
 
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Weekly Team Sync
+**Situation:** Tum host ho, 6 log join ho chuke hain, 2 abhi baaki hain.
+**❌ Normal banda:** "Hi hi... chalo 2-3 minute aur wait karte hain baaki logon ka... toh kaise ho sab? Weekend kaisa tha?..." (5 min baad) "Toh... kya discuss karein aaj?"
+**✅ Pro aise bolta hai (C.A.O.):** "Thanks for joining on time — 30 minutes hain. Aaj 2 cheezein: sprint blockers aur release date. Goal: 10:30 tak release date lock karni hai. Riya, blockers se start karo."
+**Kyun kaam karta hai:** On-time walon ki respect, clear agenda, measurable outcome, aur silence ki jagah direct handoff.
+
+### Scenario 2: Client Ke Saath Kickoff Call
+**Situation:** Naye client ke saath pehli call.
+**❌ Normal banda:** "Hello everyone, umm, so ye hamari pehli call hai, toh bas aise hi ek intro aur thoda discussion kar lete hain..."
+**✅ Pro aise bolta hai:** "Thank you for your time — hum 45 minutes mein khatam karenge. Agenda: aapke goals, hamara approach, aur timeline. Aaj ke end tak humein first milestone aur weekly review ka din fix karna hai."
+**Kyun kaam karta hai:** Client ko pehle 30 second mein lag jaata hai ki ye team organized hai — trust wahin se banta hai.
+
+### Scenario 3: Tum Host Nahi Ho, Meeting Bhatak Rahi Hai
+**Situation:** 15 minute se log idhar-udhar ki baat kar rahe hain, koi lead nahi kar raha.
+**❌ Normal banda:** (chupchaap baithe rehna, phir meeting ke baad colleague se) "Yaar kitna time waste hua."
+**✅ Pro aise bolta hai:** "Quick alignment ke liye — kya hum confirm kar lein ki is call ke end tak humein kaunsa ek decision lena hai? Mujhe lagta hai woh pricing model hai."
+**Kyun kaam karta hai:** Bina title ke leadership. Ek sentence se poora room tumhari taraf dekhta hai.
+
+### Scenario 4: Brainstorming Session
+**Situation:** Tumhe marketing ideas ke liye brainstorm chalana hai.
+**❌ Normal banda:** "Toh guys, koi ideas? Kuch bhi bolo..." (sab chup)
+**✅ Pro aise bolta hai:** "20 minutes hain. Pehle 10 minute sirf ideas — no judgement. Agle 10 minute mein top 3 vote karenge. Goal: Diwali campaign ke liye ek idea final. Main pehla wild idea deta hoon taaki ice toote..."
+**Kyun kaam karta hai:** Outcome + process clear ho toh log khulke bolte hain. Vague "koi ideas?" par sab freeze ho jaate hain.
+
+### Scenario 5: Society / College Committee Meeting
+**Situation:** Tum society committee ki meeting le rahe ho, log apni-apni shikayat lekar aaye hain.
+**❌ Normal banda:** "Haan ji, bolo kisko kya problem hai..." (sab ek saath bolne lagte hain)
+**✅ Pro aise bolta hai:** "Namaste sab ko — 1 ghanta hai. Aaj sirf 2 topics: parking aur water tank repair. Goal: dono par budget aaj final karna hai. Baaki issues hum end ke 10 minute mein note karenge."
+**Kyun kaam karta hai:** Framework office ke bahar bhi chalta hai — jahan structure nahi, wahan sabse zyada shor hota hai.
+
+---
+
 ## Action Arena — Chapter 3 (Page 1: Reflect & Script)
 
 ### Part A: Quick Reflection
@@ -607,6 +746,42 @@ Jab koi tumhari baat kaat kar beech mein bol pade:
 
 * Tum sirf "note-taker" ya "yes-man" nahi rehte — log tumhari **judgment** par bharosa karne lagte hain.
 * Seniors notice karte hain ki tum **conflict ko mature tareeke se handle** kar sakte ho — jo promotion aur leadership roles ka sabse bada criteria hai.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Boss Ki Unrealistic Deadline
+**Situation:** Boss: "Ye feature 1 week mein launch karna hai."
+**❌ Normal banda:** "Sir, ye possible hi nahi hai, bahut kam time hai." — ya phir chupchaap "Okay sir" aur baad mein burnout.
+**✅ Pro aise bolta hai (A.C.P.):** "Sir, main samajhta hoon festive season se pehle launch kyun zaroori hai. Ek risk hai — 1 week mein testing skip hogi aur payment bugs ka chance badhega. Mera suggestion: 1 week mein core feature launch karein, aur advanced filters next sprint mein."
+**Kyun kaam karta hai:** Na rebel, na yes-man. Goal ko respect, data se risk, aur solution — boss ke paas "haan" bolne ka raasta hai.
+
+### Scenario 2: Colleague Baar-Baar Baat Kaat Raha Hai
+**Situation:** Tum point bol rahe ho, Amit teesri baar beech mein bol pada.
+**❌ Normal banda:** (chup ho jaana) ya (gusse mein) "Amit, please mujhe bolne do yaar!"
+**✅ Pro aise bolta hai:** (calm, haath halka uthake) "Ek second Amit — main bas apna last point complete kar loon, phir seedha tumhara view lete hain."
+**Kyun kaam karta hai:** Calm + respectful + firm. Room ko dikhta hai ki tum floor hold kar sakte ho bina drama ke.
+
+### Scenario 3: Discussion Off-Topic Chali Gayi
+**Situation:** Release planning call mein 2 log logo ke color par 10 minute se behas kar rahe hain.
+**❌ Normal banda:** (ghadi dekhte rehna, kuch na bolna)
+**✅ Pro aise bolta hai:** "Ye important hai — par hum release date se hat rahe hain. Isko Parking Lot mein daalte hain, main kal 15 minute ka separate sync rakhta hoon. Abhi date lock karte hain."
+**Kyun kaam karta hai:** Topic ko "bekaar" nahi kaha (ego safe), par meeting wapas track par.
+
+### Scenario 4: Senior Ke Technical Approach Se Disagree
+**Situation:** Tech Lead bol rahe hain naya database use karna hai; tumhe lagta hai migration risky hai.
+**❌ Normal banda:** "But ye galat approach hai, isme bahut problem aayegi."
+**✅ Pro aise bolta hai:** "Performance ke liye naya DB ka logic samajh aata hai. Ek data point dekhna chahiye — hamari 40% queries joins par chalti hain jo is DB mein slow hongi. Kya hum pehle 1 service par 2-week POC karein?"
+**Kyun kaam karta hai:** "But / galat" ki jagah "ek data point". POC = low-risk alternative, senior ki izzat bhi bachi.
+
+### Scenario 5: Sabke Saamne Kisi Ka Idea Reject Karna
+**Situation:** Junior ne meeting mein ek idea diya jo practical nahi hai.
+**❌ Normal banda:** "Nahi nahi, ye nahi chalega, next."
+**✅ Pro aise bolta hai:** "Customer retention par focus karna sahi direction hai. Concern ye hai ki is idea ka budget is quarter mein fit nahi hoga. Kya tum iska ek chhota version soch sakte ho jo 1 lakh mein test ho jaye?"
+**Kyun kaam karta hai:** Idea reject hua, insaan nahi. Junior agli meeting mein bhi bolega — yahi leader ka kaam hai.
 
 ---
 
@@ -755,6 +930,42 @@ Har important meeting ke baad (chahe meeting ke last 3 minutes mein, ya apni tea
 
 * Tumhe apni team ko **micromanage** nahi karna padta kyunki sabko pehle din se clear pata hai unka score kya hai.
 * Projects on-time deliver hone lagte hain, aur log tumhe ek **reliable, execution-driven leader** maante hain.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Client Meeting Ke Baad Team Huddle
+**Situation:** Client ne 3 changes maange; tumhe 5 minute mein team ko brief karna hai.
+**❌ Normal banda:** "Toh client ko kuch changes chahiye, sab dekh lena, jaldi karna hai, okay? Samajh aa gaya?"
+**✅ Pro aise bolta hai (D.O.D.R.):** "Decision: client ke 3 changes karenge, dark mode abhi pause. Owner: Arjun UI, Neha API. Deadline: Thursday 4 PM. Koi blocker aaye toh kal 2 baje tak batana. Arjun, quick recap — tumhara top task kya hai?"
+**Kyun kaam karta hai:** Kya karna hai + kya NAHI + naam + exact time + echo check. Zero "mujhe laga woh karega."
+
+### Scenario 2: Leadership Meeting Ka Outcome Team Ko Batana
+**Situation:** Upar decide hua ki Q1 mein sirf mobile app par focus hoga.
+**❌ Normal banda:** "Management ne kuch naya plan banaya hai, mobile app pe focus karna hai shayad, details baad mein bataunga."
+**✅ Pro aise bolta hai:** "Decision: Q1 mein mobile app hi priority hai — web redesign March tak pause. Owner: Rohit mobile lead hain. Deadline: beta 15 Feb. Risk: agar web bug aaye toh Sneha handle karegi. Aaj shaam 4 bullets Slack par daal dunga."
+**Kyun kaam karta hai:** "Shayad" aur "baad mein" confusion paida karte hain. Written follow-up rule se sabko ek hi source of truth milta hai.
+
+### Scenario 3: Wedding / Event Ki Family Planning
+**Situation:** Ghar mein shaadi hai, cousins ko kaam baantna hai.
+**❌ Normal banda:** "Sab log thoda-thoda dekh lena, decoration, khana, sab ho jayega."
+**✅ Pro aise bolta hai:** "Decision: caterer final, DJ cancel — live band hoga. Owner: Rahul decoration, Pooja guest list. Deadline: Saturday shaam tak. Koi problem ho toh Friday tak mujhe call karna. Pooja, guest list kab tak bhejogi?"
+**Kyun kaam karta hai:** Jahan "sab dekh lena" hota hai, wahan koi nahi dekhta. Framework ghar mein bhi chalta hai.
+
+### Scenario 4: Incident Ke Baad Action Items
+**Situation:** Production incident khatam hua, ab follow-up assign karne hain.
+**❌ Normal banda:** "Okay guys, achha handle kiya, ab dhyan rakhna aage se aisa na ho."
+**✅ Pro aise bolta hai:** "Decision: 3 action items. Monitoring alert — Karan, Wednesday tak. Retry logic fix — Priya, Friday tak. Post-mortem doc — main khud, kal 12 baje tak. Blocker ho toh #incident channel mein flag karo. Karan, tumhara item kya hai?"
+**Kyun kaam karta hai:** "Dhyan rakhna" koi action nahi hai. Owner + deadline ke bina incident dobara hoga.
+
+### Scenario 5: Naye Intern Ko Pehla Task Dena
+**Situation:** Intern ka pehla din, use kaam samjhana hai.
+**❌ Normal banda:** "Ye repo dekh lo, aur ek login page bana dena, koi doubt ho toh puch lena."
+**✅ Pro aise bolta hai:** "Tumhara pehla task: login page ka UI — backend abhi nahi. Owner tum, buddy Rohan. Deadline: Wednesday 5 PM tak draft PR. Kahin 1 ghante se zyada atko toh Rohan ko ping karna. Ek baar apne words mein batao kya banana hai?"
+**Kyun kaam karta hai:** Intern "puch lena" par kabhi nahi puchta. Clear scope + atakne ka rule + echo check = confident intern.
 
 ---
 
@@ -907,6 +1118,42 @@ Hard feedback hamesha **1-on-1 (private)** mein do — kabhi sabke saamne nahi! 
 
 ---
 
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Team Member Baar-Baar Late Deliver Karta Hai
+**Situation:** Vikas ne pichhle 3 sprints mein apne tasks late diye.
+**❌ Normal banda:** "Vikas, tum hamesha late karte ho, thoda serious ho jao yaar."
+**✅ Pro aise bolta hai (S.B.I.N.):** "Vikas, main ye isliye bol raha hoon kyunki main tumhari growth chahta hoon. Pichhle 2 sprints mein checkout aur search dono tasks deadline ke 2 din baad aaye. Isse QA ko weekend kaam karna pada. Aage se agar delay dikhe toh 2 din pehle flag karna. Pehle batao — kya kuch atak raha hai?"
+**Kyun kaam karta hai:** "Hamesha" ki jagah exact example, impact clear, aur end mein sunna — defensiveness kam, solution zyada.
+
+### Scenario 2: Senior / Peer Ne Meeting Mein Tumhe Neecha Dikhaya
+**Situation:** Peer ne client ke saamne bola: "Ye toh basic cheez bhi nahi jaanta."
+**❌ Normal banda:** (wahin gussa) ya (chup rehkar andar hi andar naraz rehna)
+**✅ Pro aise bolta hai (1-on-1, baad mein):** "Kal client call mein jab tumne kaha 'ye basic bhi nahi jaanta', client ne baad mein mujhse direct baat karna band kar diya. Mujhe feedback dena ho toh please 1-on-1 do. Kya hum ye agree kar sakte hain?"
+**Kyun kaam karta hai:** Feedback upar ya barabar wale ko bhi diya ja sakta hai — facts aur impact par, emotion par nahi.
+
+### Scenario 3: Achha Performer, Par Rude Behaviour
+**Situation:** Sneha top performer hai par juniors ke code review mein rude comments karti hai.
+**❌ Normal banda:** "Sneha tum best ho, bas thoda sa... matlab... dhyan rakhna." (sugarcoating, message hi gayab)
+**✅ Pro aise bolta hai:** "Sneha, tumhara technical level team mein sabse strong hai, isliye ye zaroori hai. Kal Rohan ke PR par tumne likha 'ye kisne hire kiya'. Rohan ne aaj se PR raise karna hi kam kar diya. Aage se comments code par rakho, insaan par nahi. Tumhe kya laga, ye kaise land hua?"
+**Kyun kaam karta hai:** Sugarcoating = message lost. Seedha behavior + impact, par respect ke saath.
+
+### Scenario 4: Apne Boss Ko Feedback Dena (Upward)
+**Situation:** Boss har roz raat 10 baje messages bhejte hain aur turant reply expect karte hain.
+**❌ Normal banda:** (chupchaap burnout) ya "Sir aap bahut late message karte ho."
+**✅ Pro aise bolta hai:** "Sir, ek cheez share karna chahta hoon taaki main better perform kar sakoon. Pichhle 2 hafte raat 10 baje ke baad 6 urgent requests aayi. Isse agle din meri focus kam ho rahi hai. Kya hum agree kar sakte hain ki 8 baje ke baad sirf P0 issues call par, baaki subah?"
+**Kyun kaam karta hai:** Upward feedback ko apni performance se jodo — complaint nahi, partnership lagti hai.
+
+### Scenario 5: Positive Feedback (Ye Bhi Skill Hai!)
+**Situation:** Priya ne client demo bahut achha handle kiya.
+**❌ Normal banda:** "Good job Priya!"
+**✅ Pro aise bolta hai:** "Priya, aaj ke demo mein jab client ne pricing par pushback diya, tumne calm rehkar ROI numbers dikhaye. Usi wajah se client ne pilot sign kiya. Agle demo mein naye joiners ko tum shadow karwao."
+**Kyun kaam karta hai:** Specific praise woh behaviour repeat karwata hai. "Good job" 2 second mein bhool jaata hai.
+
+---
+
 ## Action Arena — Chapter 6 (Page 1: Reflect & Script)
 
 ### Part A: Quick Reflection
@@ -1046,6 +1293,42 @@ Chahe project band karna ho, deadline change karni ho, kisi ka proposal reject k
 
 * Team ko tough news pasand bhale na aaye, par woh **tumhari leadership aur honesty ki respect** karne lagti hai.
 * Rumors aur office politics khatam hoti hai kyunki tumne vacuum nahi chhoda — tumne clarity di.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Project Band Karna
+**Situation:** Team 3 mahine se ek feature bana rahi thi; tumne use cancel karne ka decision liya.
+**❌ Normal banda:** "Guys, actually, kaafi soch-vichaar ke baad, aur upar walon se baat karke... matlab... I'm really sorry... hume lagta hai shayad ye feature abhi..."
+**✅ Pro aise bolta hai (D.W.E.N.):** "Decision: hum Smart Reports feature band kar rahe hain. Why: users ka 4% hi use kar raha tha aur same team se checkout 2x revenue de sakta hai. Main jaanta hoon 3 mahine ki mehnat ka ye frustrating hai. Next: kal se team checkout par shift hogi, aur Friday ko main sabse 1-on-1 karunga."
+**Kyun kaam karta hai:** Pehle 10 second mein decision, logic transparent, empathy ek line mein, path clear.
+
+### Scenario 2: Bonus / Increment Kam Aaya
+**Situation:** Team member ko is saal expected se kam hike mila.
+**❌ Normal banda:** "Dekho mujhe toh zyada dena tha, par HR aur management ne mana kar diya, mere haath mein kuch nahi tha."
+**✅ Pro aise bolta hai:** "Is saal tumhara hike 6% hai. Company-wide budget 5% tha aur tumhari rating top 30% mein hai — isliye average se zyada. Main samajhta hoon tumhe zyada expect tha. Next: agle 6 mahine mein agar tum module ownership lete ho, toh main mid-year correction ke liye khud push karunga."
+**Kyun kaam karta hai:** "Upar walon ne kaha" = ownership chhodna. Leader decision own karta hai aur aage ka raasta deta hai.
+
+### Scenario 3: Weekend Work Ki Zaroorat
+**Situation:** Critical client launch ke liye team ko Saturday kaam karna padega.
+**❌ Normal banda:** "Sorry sorry guys, I know bahut bura hai, mujhe pata hai sab tired ho, really sorry, but kya hum... agar possible ho toh..."
+**✅ Pro aise bolta hai:** "Decision: is Saturday 10 se 4 hum kaam karenge. Why: bank ka go-live Monday hai aur ye contract hamari 30% revenue hai. Main jaanta hoon ye personal plans disturb karega. Next: sabko agle Friday comp-off milega, aur main khud Saturday poore time saath rahunga."
+**Kyun kaam karta hai:** Baar-baar sorry decision ko weak banata hai. Empathy + compensation + khud saath rehna = respect.
+
+### Scenario 4: Client Ka Request Reject Karna
+**Situation:** Client free mein ek extra module maang raha hai.
+**❌ Normal banda:** "Sir, try karte hain... dekhte hain... team se baat karke batata hoon..." (aur 2 hafte latkana)
+**✅ Pro aise bolta hai:** "Is phase mein hum extra module free mein nahi kar payenge. Kyunki isme 3 weeks ka engineering effort hai jo current scope mein nahi hai. Main samajhta hoon ye aapke users ke liye important hai. Option: hum ise phase 2 mein 15% discount ke saath add kar sakte hain — kal tak proposal bhej deta hoon."
+**Kyun kaam karta hai:** Clear "no" + reason + empathy + alternative. Latkana relationship ko zyada damage karta hai.
+
+### Scenario 5: Startup Mein Office Shift / Remote Policy Change
+**Situation:** Founder ke roop mein tumne decide kiya ki ab hafte mein 3 din office aana hoga.
+**❌ Normal banda:** "Guys ek chhota sa update hai, investors chahte hain... toh shayad hum thoda office aana start karein... dekhte hain kaisa jaata hai..."
+**✅ Pro aise bolta hai:** "Decision: 1 Feb se Mon-Wed-Thu office mandatory. Why: pichhle quarter cross-team bugs 40% badhe aur in-person collaboration se ye kam hote hain. Main jaanta hoon commute bada adjustment hai. Next: travel allowance milega, aur 30 din baad hum feedback lekar review karenge. Ab questions lete hain."
+**Kyun kaam karta hai:** "Investors chahte hain" = blame-shift. "Hum decide kar rahe hain" = leadership.
 
 ---
 
@@ -1205,6 +1488,42 @@ Audience ko brain-map de do taaki unhe pata ho kitna time lagega aur kya milega:
 
 ---
 
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Quarterly Review Presentation
+**Situation:** Leadership ke saamne Q3 results present karne hain.
+**❌ Normal banda:** "Good morning everyone, mera naam Rahul hai, main sales team se hoon, aaj main Q3 ke baare mein thoda bataunga, toh chaliye start karte hain..."
+**✅ Pro aise bolta hai (H.M.P.):** "Q3 mein humne target 112% achieve kiya — par ek region 40% neeche raha. Aaj 3 cheezein: kya kaam kiya, kya fail hua, aur Q4 ka plan. 10 minute ke end tak aapko pata hoga ki Q4 mein kahan invest karna hai."
+**Kyun kaam karta hai:** Hook = surprising number, Map = 3 points, Promise = audience ka faayda. Naam toh slide par likha hi hai.
+
+### Scenario 2: Tech Talk / Lunch & Learn
+**Situation:** Tum team ko "Docker basics" par 20 minute ka talk de rahe ho.
+**❌ Normal banda:** "Hi all, toh aaj hum Docker ke baare mein baat karenge. Docker ek containerization tool hai jo 2013 mein launch hua tha..."
+**✅ Pro aise bolta hai:** "Kitne logon ne ye bola hai — 'mere laptop par toh chal raha tha'? (pause) Aaj 3 cheezein: Docker kya solve karta hai, live demo, aur kal se use kaise karein. 20 minute baad tum apna pehla container chala loge."
+**Kyun kaam karta hai:** Question hook audience ko involve karta hai; Wikipedia history se koi jagta nahi.
+
+### Scenario 3: Investor Pitch
+**Situation:** Startup founder ke roop mein 5 minute pitch.
+**❌ Normal banda:** "Thank you for having us. Hamari company 2022 mein start hui thi, hum 4 co-founders hain, hum log IIT se hain..."
+**✅ Pro aise bolta hai:** "India mein har saal 2 crore kisan galat price par fasal bechte hain. (pause) Main 3 cheezein dikhaunga: problem, hamara solution, aur traction. 5 minute ke end tak aap dekhenge ki hum 6 mahine mein 10,000 kisano tak kaise pahunche."
+**Kyun kaam karta hai:** Investors pehle problem ka size sunna chahte hain, team history baad mein.
+
+### Scenario 4: College / Seminar Presentation
+**Situation:** Final year project presentation, examiners ke saamne.
+**❌ Normal banda:** "Respected sir and ma'am, good morning, aaj hum apna project present karne ja rahe hain jiska naam hai..."
+**✅ Pro aise bolta hai:** "Mumbai mein ek ambulance traffic mein average 18 minute phansti hai. (pause) Hamara project ye time aadha karta hai. Main dikhaunga: problem, hamara system, aur test results — aur end mein aap live demo dekhenge."
+**Kyun kaam karta hai:** Examiner ne 30 same openings suni hain. Real-world stat se tum alag dikhte ho.
+
+### Scenario 5: Naye Process Ki All-Hands Announcement
+**Situation:** Tumhe sabko naya expense tool use karne ke liye convince karna hai.
+**❌ Normal banda:** "Hi everyone, finance team ki taraf se ek naya tool aaya hai, please sab log use karna start karo."
+**✅ Pro aise bolta hai:** "Pichhle mahine aap sab ne milkar expense forms par 400 ghante lagaye. (pause) Aaj 3 cheezein: naya tool, 2 minute ka demo, aur rollout date. Iske baad reimbursement 15 din ki jagah 3 din mein aayega."
+**Kyun kaam karta hai:** Promise = "tumhe kya milega". Log process tab apnate hain jab unka faayda dikhe.
+
+---
+
 ## Action Arena — Chapter 8 (Page 1: Reflect & Script)
 
 ### Part A: Quick Reflection
@@ -1350,6 +1669,42 @@ Chahe tum **KT session** le rahe ho, **kisi microservice / program ko padha rahe
 
 * Tumhare KT sessions log **record karke naye joiners ko onboard** karne ke liye use karne lagte hain.
 * Business teams aur engineering teams dono ko lagta hai ki tum **dono duniya ki bhasha samajhte ho** — jo Tech Lead, Director, aur CTO/CEO banne ka sabse bada superpower hai.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Naye Joiner Ko Microservice Ka KT
+**Situation:** Tumhe naye engineer ko "Order Service" samjhani hai.
+**❌ Normal banda:** (seedha IDE kholke) "Toh ye OrderController hai, isme ye method hai, ye repository call karta hai, ye DTO hai..."
+**✅ Pro aise bolta hai (B.F.T.W.):** "Pehle why: ye service customer ka order lekar payment aur delivery tak pahunchati hai — ye down hui toh revenue zero. Flow 3 box mein: order aata hai → validate + payment → delivery queue. Trade-off: async queue ne scale diya, par debugging mushkil hui. Code mein jaane se pehle — yahan tak clear?"
+**Kyun kaam karta hai:** Zoom-out → zoom-in. Naya banda context ke bina code mein kho jaata hai.
+
+### Scenario 2: Business Requirement Discussion
+**Situation:** Product manager ke saath "Refund feature" requirement discuss karni hai, tech + business log hain.
+**❌ Normal banda:** "Isme hum ek naya table banayenge, refund_status column hoga, aur ek cron job chalega..."
+**✅ Pro aise bolta hai:** "Business problem: abhi refund mein 7 din lagte hain aur 30% complaints yahi hain. Flow: customer request → auto-check → bank refund. Trade-off: full automation mein fraud risk hai, isliye 5,000 se upar manual approval rakha hai. Kya ye business rule sabko theek lagta hai?"
+**Kyun kaam karta hai:** Non-tech log bhi pehle 60 second mein samajh gaye. Tables ki baat baad mein.
+
+### Scenario 3: Project Retrospective — Kya Kaam Kiya, Kya Fail Hua
+**Situation:** Leadership ko 6-mahine ka project ka retro dena hai.
+**❌ Normal banda:** "Project bahut achha gaya, team ne bahut mehnat ki, sab smooth tha." (aur failures chhupa dena)
+**✅ Pro aise bolta hai:** "Jo kaam kiya: weekly demos se client ke changes jaldi pakde gaye. Jo fail hua: humne load testing launch se sirf 3 din pehle ki, isliye 2 din downtime aaya. Seekh: agle project mein load testing sprint 2 mein hi hogi."
+**Kyun kaam karta hai:** Failure honestly batana credibility badhata hai. Sab-perfect story par koi yakeen nahi karta.
+
+### Scenario 4: Leave Se Pehle Handover KT
+**Situation:** Tum 2 hafte chhutti par ja rahe ho, colleague ko apna kaam handover karna hai.
+**❌ Normal banda:** "Sab document mein likha hai, dekh lena, koi problem ho toh WhatsApp kar dena."
+**✅ Pro aise bolta hai:** "3 cheezein tumhe own karni hain: daily report job, client X ki weekly call, aur open bug #212. Sabse risky: report job — fail ho toh ye 2 commands chalana. Docs link chat mein hai. Ab tum mujhe bata do ki report fail hone par kya karoge?"
+**Kyun kaam karta hai:** Priority + risk + teach-back. "Document dekh lena" se handover nahi hota.
+
+### Scenario 5: Non-Tech Stakeholder Ko Tech Issue Samjhana
+**Situation:** Sales head pooch rahe hain: "App slow kyun hai?"
+**❌ Normal banda:** "Sir, database indexing issue hai, N+1 queries ho rahi hain aur cache invalidation sahi nahi hai."
+**✅ Pro aise bolta hai:** "Sir, socho ek library jahan har kitaab dhoondhne ke liye poori shelf check karni pade — hamara app abhi wahi kar raha hai. Hum ek 'index' bana rahe hain. Friday tak search 3x fast hogi."
+**Kyun kaam karta hai:** Analogy + impact + date. Jargon se sirf tum smart lagte ho; analogy se dono samajhte hain.
 
 ---
 
@@ -1507,6 +1862,42 @@ Har sawaal par autopilot mein **P.V.A.C.** chalao:
 
 * Audience tumhare sessions mein **actively participate** karti hai kyunki unhe pata hai unke sawaal ki izzat hogi.
 * Seniors tumhari **intellectual honesty** (fact vs. doubt clearly alag karna) par 100% bharosa karne lagte hain.
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: Sawaal Jiska Jawab 100% Pata Hai
+**Situation:** Demo ke baad: "Ye system kitne users handle kar sakta hai?"
+**❌ Normal banda:** "Achha question hai... dekhiye ye depend karta hai bahut cheezon par, jaise server, load, traffic pattern, aur humne kuch testing bhi ki thi jisme..." (2 minute)
+**✅ Pro aise bolta hai (Case 1):** (2 sec pause) "Great question — scaling hi asli test hai. 50,000 concurrent users tak humne test kiya hai, latency 200ms ke andar rahi. Kya isse aapka doubt clear hua?"
+**Kyun kaam karta hai:** Jawab pehli line mein, ek proof, phir ruk jao. Rambling se pata hone par bhi unsure lagte ho.
+
+### Scenario 2: Aadha Pata Hai (Partial Doubt)
+**Situation:** "Kya ye feature iOS 15 par bhi chalega?"
+**❌ Normal banda:** "Haan haan, bilkul chalega." (guess kiya — baad mein galat nikla)
+**✅ Pro aise bolta hai (Case 2):** "Confirmed part: iOS 16 aur upar par fully tested hai. iOS 15 par mujhe halka doubt hai — guess nahi karunga. Aaj 5 baje tak QA se verify karke thread par confirm karta hoon."
+**Kyun kaam karta hai:** Ek galat confident jawab 10 sahi jawabon ki credibility khatam kar deta hai.
+
+### Scenario 3: Bilkul Nahi Pata
+**Situation:** CFO ne pucha: "Is feature ka per-user cloud cost kya hai?"
+**❌ Normal banda:** "Umm... sir... approx... shayad 2-3 rupees... ya thoda zyada... exact toh nahi pata..."
+**✅ Pro aise bolta hai (Case 3):** "Honest answer — exact per-user cost abhi mere paas nahi hai, aur main bluff nahi karunga. Kal 11 baje tak DevOps se data lekar aapko bhejta hoon. Ya — Karan cloud billing dekhte hain, Karan, koi rough estimate hai?"
+**Kyun kaam karta hai:** "I don't know" + kab tak + kaun = CEO jaisa jawab. Fumbling = weak.
+
+### Scenario 4: Hostile / Aggressive Sawaal
+**Situation:** Senior manager: "Ye toh poora waste of time lag raha hai, 3 mahine mein bas itna?"
+**❌ Normal banda:** (defensive) "Nahi sir, aisa nahi hai, humne bahut kaam kiya hai, aapko pata nahi hai kitni problems thi..."
+**✅ Pro aise bolta hai:** (pause) "Fair pushback. Agar main sahi samjha, aapka core concern speed hai — 3 mahine mein visible output. Do cheezein: pehle 6 hafte humne foundation banaya jo ab har naya feature 2x fast banayega. Aur agle 4 hafte mein 3 features live honge. Kya ye timeline aapke concern ko address karti hai?"
+**Kyun kaam karta hai:** Negative words repeat nahi kiye, reframe kiya. Calmness hi sabse strong jawab hai.
+
+### Scenario 5: Off-Topic / Bahut Deep Follow-Up
+**Situation:** Ek engineer 10-minute ke architecture debate mein le jaana chahta hai, baaki 20 log wait kar rahe hain.
+**❌ Normal banda:** (15 minute tak usi ek bande se behas — baaki sab bore)
+**✅ Pro aise bolta hai:** "Bahut solid follow-up hai — isme 10 minute ka deep dive lagega. Kya hum call ke turant baad 15 minute alag baith sakte hain? Taaki baaki sab ka time bache. Next question?"
+**Kyun kaam karta hai:** Sawaal ki respect + room ke time ki respect. Leader poore room ka dhyan rakhta hai.
 
 ---
 
@@ -1669,6 +2060,42 @@ Bahut baar presenter tumhare sawaal ka adhoora ya gol-mol jawab de deta hai. Log
 * Tum bina presenter bane hi har KT, design review, aur business meeting mein **visible aur respected** ho jaate ho.
 * Tumhara basic sawaal 5 aur silent logon ki madad karta hai — aur teams mein **psychological safety** badhti hai.
 * Managers aur VPs notice karte hain: *"Ye banda sirf suntā nahi, ye critical thinking karta hai."*
+
+---
+
+## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
+
+> **Kaise practice karein (5–10 min):** Har scenario mein pehle *Situation* aur *Normal banda* wali line padho → Pro version dekhne se **pehle** framework use karke apna version **zor se bolo** (ya likho) → phir Pro version se compare karo. Yahan **unlimited takes** allowed hain — Max-3-Takes rule sirf final chapter video ke liye hai.
+
+### Scenario 1: "Dumb" Question Puchna (KT Session)
+**Situation:** KT mein tumhe samajh nahi aaya ki cache kab clear hota hai; sab samajhte hue lag rahe hain.
+**❌ Normal banda:** "Sorry, shayad stupid question hai, maybe maine miss kar diya, par ye cache wala..."
+**✅ Pro aise bolta hai:** "Quick sanity check taaki mera mental model clear ho — jab product price update hota hai, kya cache turant clear hota hai ya TTL ke baad?"
+**Kyun kaam karta hai:** Same sawaal, par high-status framing. Aadha room tumhe dil mein thanks bolega.
+
+### Scenario 2: Vague Sawaal vs Context + Crisp Sawaal
+**Situation:** Architecture review mein tumhe scaling par doubt hai.
+**❌ Normal banda:** "Ye scale kaise karega?"
+**✅ Pro aise bolta hai (C.Q.):** "Aapne bataya notifications ek single queue se jaate hain. Agar Diwali sale mein traffic 10x ho jaye, toh kya queue ko horizontally scale kar sakte hain ya woh bottleneck banega?"
+**Kyun kaam karta hai:** 1 line context = presenter ko exact pata ki kya poochha. Tum sharp sound karte ho.
+
+### Scenario 3: Gol-Mol Jawab Par Follow-Up
+**Situation:** Presenter ne tumhare sawaal ka adhoora jawab diya.
+**❌ Normal banda:** "Okay... thanks." (doubt wahi reh gaya)
+**✅ Pro aise bolta hai:** "Got it — retry wala part clear ho gaya, thanks. Usi se juda ek chhota follow-up: agar 3 retries ke baad bhi fail ho, toh customer ko refund auto hota hai ya support ticket banta hai?"
+**Kyun kaam karta hai:** Acknowledge → bridge → narrow. Rude nahi, par jawab lekar hi jaate ho.
+
+### Scenario 4: Town Hall Mein CEO Se Sawaal
+**Situation:** Company town hall, CEO ne Q&A khola, 500 log hain.
+**❌ Normal banda:** "Sir, mera sawaal ye tha ki... matlab... aajkal market mein jo ho raha hai, layoffs etc, toh hamara kya... matlab aap kya sochte ho overall?"
+**✅ Pro aise bolta hai:** "Hi, main Neha, payments team se. Aapne bataya ki is saal focus profitability par hai. Mera sawaal: kya iska matlab hai ki new market expansion next year tak pause hai?"
+**Kyun kaam karta hai:** Naam + team + context + ek crisp sawaal. Bade audience mein yahi tumhe visible banata hai.
+
+### Scenario 5: Presenter Ko Jawab Nahi Pata
+**Situation:** Tumhare follow-up par presenter bola: "Mujhe verify karna padega."
+**❌ Normal banda:** "Arre, ye toh basic hai, aapko pata hona chahiye tha..." (sabke saamne corner karna)
+**✅ Pro aise bolta hai:** "No rush at all — jab verify ho jaye toh Slack thread par drop kar dena. Thanks for walking us through this!"
+**Kyun kaam karta hai:** Classy audience member = future leader. Kisi ko public mein chhota dikhakar tum bade nahi bante.
 
 ---
 

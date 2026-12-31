@@ -1,21 +1,15 @@
 #!/usr/bin/env python3
 """
-Builds Speak Like a CEO deliverables from book/speak-like-a-ceo.md:
-  1. book/Speak-Like-a-CEO.epub  (strictly valid EPUB3)
-  2. js/chapters-data.js         (structured Course + Book data for the web app)
+Builds js/chapters-data.js (structured Course + Book data for the web app)
+from book/speak-like-a-ceo.md.
 """
 import html
 import json
-import os
 import re
-import uuid
-import zipfile
-from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC_MD = ROOT / "book" / "speak-like-a-ceo.md"
-OUT_EPUB = ROOT / "book" / "Speak-Like-a-CEO.epub"
 OUT_JS = ROOT / "js" / "chapters-data.js"
 
 
@@ -183,6 +177,29 @@ def extract_course_parts(body_md: str, ch_id: str):
     lesson_md = arena_split[0].strip()
     arena_md = arena_split[1].strip() if len(arena_split) > 1 else ""
 
+    # Split out the Normal-vs-Pro Practice Arena (own interactive step on the website)
+    scenarios = []
+    practice_split = re.split(r"(?=^##\s+\d+\.\s+Practice Arena)", lesson_md, maxsplit=1, flags=re.MULTILINE)
+    if len(practice_split) > 1:
+        lesson_md = practice_split[0].strip()
+        practice_md = practice_split[1]
+        for blk in re.split(r"(?=^###\s+Scenario\s+\d+)", practice_md, flags=re.MULTILINE)[1:]:
+            title_m = re.match(r"###\s+Scenario\s+\d+:\s*(.+)", blk)
+
+            def field(pattern):
+                m = re.search(pattern + r"\s*(.+)", blk)
+                return clean_plain(m.group(1)) if m else ""
+
+            scenarios.append({
+                "title": clean_plain(title_m.group(1)) if title_m else "",
+                "situation": field(r"\*\*Situation:\*\*"),
+                "normal": field(r"\*\*❌ Normal banda[^*]*:\*\*"),
+                "pro": field(r"\*\*✅ Pro aise bolta hai[^*]*:\*\*"),
+                "proLabel": (re.search(r"\*\*✅ (Pro aise bolta hai[^*]*):\*\*", blk) or [None, "Pro aise bolta hai"])[1],
+                "why": field(r"\*\*Kyun kaam karta hai:\*\*"),
+            })
+        lesson_md = re.sub(r"(?:\n\s*---\s*)+$", "", lesson_md)
+
     # Extract Demo Script
     demo_md = ""
     m_demo = re.search(r"###\s+Part B:[^\n]*\n(.*?)(?=\n###\s+|\n##\s+|\Z)", arena_md, re.S)
@@ -275,6 +292,7 @@ def extract_course_parts(body_md: str, ch_id: str):
         "ytTitle": yt_title,
         "scorecard": scorecard,
         "microMission": micro_mission,
+        "scenarios": scenarios,
         "hasExercise": ch_id != "appendix",
     }
 
