@@ -277,7 +277,7 @@ Jab tum 20% slow bolte ho, fillers ki jagah pauses use karte ho, aur sentences k
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Daily Standup Update
 **Situation:** Standup mein Scrum Master ne pucha: "Tumhara kal ka update?"
@@ -449,7 +449,7 @@ Jab koi meeting mein achanak puch le *"Tumhara kya view hai is par?"*, toh panic
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Boss Ne Pucha "Project Kahan Tak Pahuncha?"
 **Situation:** Corridor mein boss ne achanak status pucha.
@@ -646,7 +646,7 @@ Aadhi meetings ab screen par hoti hain — wahan presence ke rules alag hain:
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Weekly Team Sync
 **Situation:** Tum host ho, 6 log join ho chuke hain, 2 abhi baaki hain.
@@ -834,7 +834,7 @@ Disagreement tabhi kaam karta hai jab saamne wale ko lage ki tumne unhe **sach m
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Boss Ki Unrealistic Deadline
 **Situation:** Boss: "Ye feature 1 week mein launch karna hai."
@@ -1029,7 +1029,7 @@ Aaj aadhi leadership communication likh kar hoti hai. Har important message ka f
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Client Meeting Ke Baad Team Huddle
 **Situation:** Client ne 3 changes maange; tumhe 5 minute mein team ko brief karna hai.
@@ -1225,7 +1225,7 @@ Hard feedback hamesha **1-on-1 (private)** mein do — kabhi sabke saamne nahi! 
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Team Member Baar-Baar Late Deliver Karta Hai
 **Situation:** Vikas ne pichhle 3 sprints mein apne tasks late diye.
@@ -1404,7 +1404,7 @@ Chahe project band karna ho, deadline change karni ho, kisi ka proposal reject k
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Project Band Karna
 **Situation:** Team 3 mahine se ek feature bana rahi thi; tumne use cancel karne ka decision liya.
@@ -1597,7 +1597,7 @@ Audience ko brain-map de do taaki unhe pata ho kitna time lagega aur kya milega:
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Quarterly Review Presentation
 **Situation:** Leadership ke saamne Q3 results present karne hain.
@@ -1782,7 +1782,7 @@ Chahe tum **KT session** le rahe ho, **kisi microservice / program ko padha rahe
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Naye Joiner Ko Microservice Ka KT
 **Situation:** Tumhe naye engineer ko "Order Service" samjhani hai.
@@ -1986,7 +1986,7 @@ Har sawaal par autopilot mein **P.V.A.C.** chalao:
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Sawaal Jiska Jawab 100% Pata Hai
 **Situation:** Demo ke baad: "Ye system kitne users handle kar sakta hai?"
@@ -2185,7 +2185,7 @@ Bahut baar presenter tumhare sawaal ka adhoora ya gol-mol jawab de deta hai. Log
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: "Dumb" Question Puchna (KT Session)
 **Situation:** KT mein tumhe samajh nahi aaya ki cache kab clear hota hai; sab samajhte hue lag rahe hain.
@@ -2357,7 +2357,7 @@ Har business story mein sirf **4 beats** hote hain (Nancy Duarte ka *What Is vs.
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Tech Debt Ke Liye Time Maangna
 **Situation:** Product manager sirf naye features chahta hai; tumhe 1 sprint tech debt clean karne ke liye chahiye.
@@ -2531,7 +2531,7 @@ Skip-level, VP review, client steering committee, ya board update — hamesha ye
 
 ## 6. Practice Arena — Normal vs Pro (5 Real Scenarios)
 
-> **Kaise practice karein (4-Step Loop — Video Enforced):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par video record karo** (mandatory — unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
+> **Kaise practice karein (4-Step Loop):** (1) *Situation* aur *Normal banda* padho → (2) Framework use karke **camera par practice video record karo** (unlimited takes) → (3) *Pro version* dekho → (4) Pro version chhupakar **firse bina dekhe likho** aur Pro version se compare karo.
 
 ### Scenario 1: Skip-Level 1-on-1 Mein "How Are Things Going?"
 **Situation:** Director ke saath 15-min skip-level call; unhone pucha: "Kaisa chal raha hai sab?"

@@ -180,12 +180,11 @@
     const scriptDone = (chState.script || "").trim().length >= 20;
     const videoDone = !!Store.extractYouTubeId(chState.youtubeUrl) || !!chState.recordedLocally;
     const checkedCount = ch.scorecard.filter((_, i) => chState.scorecard[i]).length;
-    const MIN_PRACTICE_VIDEOS = 2;
     const isScenarioVideoDone = (ps) => !!(ps && (ps.videoRecorded || Store.extractYouTubeId(ps.youtubeUrl)));
     const hasPractice = Array.isArray(ch.scenarios) && ch.scenarios.length > 0;
     const practiceState = chState.practice || {};
     const practiceCount = hasPractice ? ch.scenarios.filter((_, i) => isScenarioVideoDone(practiceState[i])).length : 0;
-    const practiceDone = hasPractice && practiceCount >= MIN_PRACTICE_VIDEOS;
+    const practiceDone = hasPractice && practiceCount === ch.scenarios.length;
     const step = (rawStep === "practice" && !hasPractice) ? "read" : rawStep;
 
     mainEl.innerHTML = `
@@ -275,8 +274,8 @@
             <div class="row-between" style="margin-bottom:6px;">
               <p class="kicker" style="margin:0;">Scenario ${i + 1}</p>
               <div class="pill-row">
-                <span class="status-pill ${vidDone ? "pill-ok" : "pill-req"}" data-vid-pill="${i}">
-                  ${vidDone ? `🎥 Video Recorded${takesLabel} ✓` : "🎥 Video Required"}
+                <span class="status-pill ${vidDone ? "pill-ok" : "hidden"}" data-vid-pill="${i}">
+                  ${vidDone ? `🎥 Video Recorded${takesLabel} ✓` : ""}
                 </span>
                 ${recallDone ? `<span class="status-pill pill-ok" data-rec-pill="${i}">✍️ Bina-Dekhe Likha ✓</span>` : `<span class="status-pill pill-muted hidden" data-rec-pill="${i}"></span>`}
               </div>
@@ -293,10 +292,9 @@
             </div>
 
             <div class="practice-video-bar">
-              <button type="button" class="btn ${vidDone ? "" : "btn-primary"} btn-sm open-sc-cam" data-idx="${i}">
-                ${vidDone ? "🎥 Re-record Video" : "🎥 Record Video to Practice (Mandatory)"}
+              <button type="button" class="btn btn-sm open-sc-cam" data-idx="${i}">
+                ${vidDone ? "🎥 Re-record Video" : "🎥 Record Video to Practice"}
               </button>
-              <span class="panel-desc" style="margin:0; font-size:12.5px;">Min 5 sec recording required — bina video record kiye practice count nahi hogi.</span>
             </div>
             <div class="sc-studio-mount hidden" data-studio-mount="${i}"></div>
 
@@ -350,11 +348,11 @@
       stepBody.innerHTML = `
         <div class="panel">
           <div class="row-between" style="margin-bottom:6px;">
-            <h2 class="panel-title" style="margin:0;">Practice Arena — Normal vs Pro (Video Enforced)</h2>
-            <span id="practiceProgressBadge" class="progress-text">${practiceCount}/${ch.scenarios.length} videos recorded (min ${MIN_PRACTICE_VIDEOS} required)</span>
+            <h2 class="panel-title" style="margin:0;">Practice Arena — Normal vs Pro</h2>
+            <span id="practiceProgressBadge" class="progress-text">${practiceCount}/${ch.scenarios.length} recorded</span>
           </div>
           <p class="panel-desc" style="margin-bottom:10px;">
-            <strong>4-Step Loop:</strong> (1) Normal line padho → (2) <strong>Camera par apna video record karo</strong> (mandatory, unlimited takes) → (3) Pro version dekho → (4) <strong>Firse bina dekhe likho</strong> aur Pro version se compare karo!
+            <strong>4-Step Loop:</strong> (1) Normal line padho → (2) Camera par practice video record karo (unlimited takes) → (3) Pro version dekho → (4) <strong>Firse bina dekhe likho</strong> aur Pro version se compare karo!
           </p>
           <div class="btn-row">
             <button type="button" id="goDailyDrillBtn" class="btn btn-sm">🎲 Open Daily Drill Gym &rarr;</button>
@@ -378,9 +376,9 @@
         const curP = Store.getChapter(ch.id).practice || {};
         const cnt = ch.scenarios.filter((_, idx) => isScenarioVideoDone(curP[idx])).length;
         const badge = document.getElementById("practiceProgressBadge");
-        if (badge) badge.textContent = `${cnt}/${ch.scenarios.length} videos recorded (min ${MIN_PRACTICE_VIDEOS} required)`;
+        if (badge) badge.textContent = `${cnt}/${ch.scenarios.length} recorded`;
         const stepBtnNum = mainEl.querySelector('.step-btn[data-step="practice"] .step-num');
-        if (stepBtnNum) stepBtnNum.textContent = `Step 2 ${cnt >= MIN_PRACTICE_VIDEOS ? "· ✓" : `· ${cnt}/${ch.scenarios.length}`}`;
+        if (stepBtnNum) stepBtnNum.textContent = `Step 2 ${cnt >= ch.scenarios.length ? "· ✓" : `· ${cnt}/${ch.scenarios.length}`}`;
       };
 
       const markVideoDoneUI = (idx, ps) => {
@@ -546,12 +544,6 @@
         renderCourse();
       });
       document.getElementById("nextToScriptP").addEventListener("click", () => {
-        const curP = Store.getChapter(ch.id).practice || {};
-        const cnt = ch.scenarios.filter((_, idx) => isScenarioVideoDone(curP[idx])).length;
-        if (cnt < MIN_PRACTICE_VIDEOS) {
-          showToast(`Pehle kam se kam ${MIN_PRACTICE_VIDEOS} scenarios video par record karo (${cnt}/${MIN_PRACTICE_VIDEOS} done)!`);
-          return;
-        }
         Recorder.cleanup();
         Store.setPref("activeStep", "script");
         renderCourse();
@@ -853,14 +845,7 @@
         const hasVideo = !!Store.extractYouTubeId(latest.youtubeUrl) || !!latest.recordedLocally;
         const hasScript = (latest.script || "").trim().length >= 10;
         const scDone = ch.scorecard.filter((_, i) => latest.scorecard[i]).length;
-        const practiceDoneCount = hasPractice
-          ? ch.scenarios.filter((_, i) => isScenarioVideoDone((latest.practice || {})[i])).length
-          : MIN_PRACTICE_VIDEOS;
 
-        if (hasPractice && practiceDoneCount < MIN_PRACTICE_VIDEOS) {
-          showToast(`Step 2 (Practice) mein kam se kam ${MIN_PRACTICE_VIDEOS} scenarios video par record karo (${practiceDoneCount}/${MIN_PRACTICE_VIDEOS} done)!`);
-          return;
-        }
         if (!hasScript && !hasVideo) {
           showToast("Accountability Check: Kam se kam apni script likho aur video record/attach karo!");
           return;
@@ -1258,12 +1243,12 @@
         <div class="lesson-header">
           <p class="kicker">Daily 5-Minute Gym · ${todayReps} reps today · ${totalReps} total reps</p>
           <h1 class="page-title">Daily Drill &amp; Progress</h1>
-          <p class="page-sub">Roz 5 minute impromptu practice (video recording mandatory — unlimited private takes), objective metrics chart, 8-week plan, aur real-world log.</p>
+          <p class="page-sub">Roz 5 minute impromptu practice (unlimited private camera takes), objective metrics chart, 8-week plan, aur real-world log.</p>
         </div>
 
         <div class="panel">
           <div class="row-between" style="margin-bottom:10px;">
-            <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → Video Record)</h2>
+            <h2 class="panel-title" style="margin:0;">1. Impromptu Random Prompt (10s Think → 60s Speak)</h2>
             <div class="btn-row">
               <select id="drillPoolSel" class="select" style="width:auto; padding:5px 10px; font-size:12.5px;">
                 <option value="unlocked" ${drillPoolMode === "unlocked" ? "selected" : ""}>Unlocked (${unlockedScenarios.length})</option>
@@ -1277,14 +1262,14 @@
             <div class="drill-prompt-box">
               <div class="row-between" style="margin-bottom:6px;">
                 <p class="kicker" style="margin:0;">${escapeHtml(p.badge)} · ${escapeHtml(p.title)}</p>
-                <span id="drillVidPill" class="status-pill pill-req">🎥 Video Required (min 5s)</span>
+                <span id="drillVidPill" class="status-pill hidden"></span>
               </div>
               <p style="margin:0 0 8px;"><strong>Situation:</strong> ${escapeHtml(p.situation)}</p>
               <p class="normal-line" style="margin:0 0 12px;"><strong>❌ Normal banda:</strong> ${escapeHtml(p.normal)}</p>
               <div class="row-between" style="margin-bottom:12px;">
                 <div class="btn-row">
                   <button type="button" id="thinkTimerBtn" class="btn btn-sm">⏱ Start 10s Think Timer</button>
-                  <button type="button" id="markDrillBtn" class="btn btn-sm">🎥 Record Video First to Log Rep</button>
+                  <button type="button" id="markDrillBtn" class="btn btn-primary btn-sm">✓ Mark Drill Done (+1 Rep)</button>
                 </div>
                 <span id="thinkTimerStatus" class="progress-text"></span>
               </div>
@@ -1554,19 +1539,13 @@
     const markBtn = document.getElementById("markDrillBtn");
     if (markBtn) {
       markBtn.addEventListener("click", () => {
-        if (!drillVideoRecorded) {
-          showToast("Enforced: Pehle neeche Camera Studio mein kam se kam 5 second ka video record karo!");
-          const mount = document.getElementById("drillStudioMount");
-          if (mount) mount.scrollIntoView({ behavior: "smooth", block: "center" });
-          return;
-        }
         Store.logDrill({
           badge: p ? p.badge : "",
           title: p ? p.title : "",
           wpm: lastDrillStats ? lastDrillStats.wpm : "",
           fillersPerMin: lastDrillStats ? lastDrillStats.fillersPerMin : ""
         });
-        showToast("Video drill rep logged! Consistency wins.");
+        showToast("Drill rep logged! Consistency wins.");
         currentDrillPrompt = null;
         Recorder.cleanup();
         renderDrill();
